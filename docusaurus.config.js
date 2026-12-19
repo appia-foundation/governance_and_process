@@ -46,7 +46,7 @@ const config = {
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
         title: 'Governance and Process',
-        logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, target: '_self' },
+        logo: { alt: 'Governance and Process home', src: LOGO_WHITE, href: '/' },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/templates', label: 'Templates', position: 'left' },
