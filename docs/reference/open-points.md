@@ -16,7 +16,7 @@ These are the proposals in this guide that need a WG decision before it is adopt
 | The basis for comment disposition, and competing drafts | [Review and disposition](../contributions/review-and-disposition.md): outcomes with reasons; competing proposals taken together |
 | Who decides the base text for the working draft, and how it is recorded | [The baseline](../governance/baseline.md): the WG decides; the Chair records the version |
 | How the agenda is set and amended | [Setting the agenda](../meetings/agenda.md): the Chair proposes; the WG adopts; changes made if nobody objects |
-| Where feedback is given (repository or email) | [Where things live](../github/overview.md): the repository; email for notification only |
+| Where feedback is given (repository or email) | [Where things live](../github/overview.md) and [Reviews and votes in GitHub issues](../governance/review-issues.md): on the issue; email carries the link only; the issue is locked at the close |
 
 ## Decisions needed
 
