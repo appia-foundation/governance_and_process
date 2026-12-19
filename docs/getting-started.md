@@ -9,6 +9,8 @@ Appia Working Groups (WGs) develop specifications by consensus. That only works 
 
 It turns the rules in the Appia **Working Group Charter, Appendix A (Traditional Mode Governance)** into day-to-day practice, and adds working conventions where the Charter is silent. Where a rule comes from the Charter, the page says so. Where it is a proposal for the WG to adopt, it is marked **[TO CONFIRM]**.
 
+If you are here because of `core-specifications` issue #56, start with the one-page [Process note](process-note.md).
+
 ## Who this is for
 
 - **Participants** in any Appia WG, task force or ad hoc group who want to propose, comment on or review text.
