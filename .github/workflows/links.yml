@@ -1,0 +1,40 @@
+name: Check links
+
+# Builds the site and checks every link in it: internal links and anchors (Docusaurus fails
+# the build on any broken one) and every external link (lychee). Runs on each push to main,
+# weekly, and on demand from the Actions tab.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install
+      - run: npm run build
+      - name: Check external links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --max-retries 3
+            --retry-wait-time 5
+            --timeout 30
+            --accept 200,203,206,429
+            --exclude 'github\.com/appia-foundation/(core-specifications|TF-Conformity-Assessment|tf-conformity-assessment)'
+            --exclude 'appia-foundation\.github\.io/governance_and_process'
+            'build/**/*.html'

@@ -51,14 +51,14 @@ const config = {
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/templates', label: 'Templates', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
-          { href: SITE, label: 'Appia Foundation', position: 'right' },
+          { href: SITE, label: 'Appia Foundation', position: 'right', target: '_blank', rel: 'noopener noreferrer' },
           { href: REPO, position: 'right', className: 'header-github-link', 'aria-label': 'GitHub repository' },
           { to: '/docs/contributions/submitting', label: 'Make a contribution', position: 'right', className: 'navbar-cta' },
         ],
       },
       footer: {
         style: 'dark',
-        logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, width: 180 },
+        logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, width: 180, target: '_blank' },
         links: [
           {
             title: 'Guide',
