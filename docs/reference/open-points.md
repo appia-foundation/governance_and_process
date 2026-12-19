@@ -1,0 +1,45 @@
+---
+sidebar_position: 4
+title: Points to Confirm
+---
+
+## In short
+
+These are the proposals in this guide that need a WG decision before it is adopted. They respond to the points in `core-specifications` issue #56 (Clarify governance and process for submitting, reviewing and dispositioning contributions).
+
+## Issue #56 points and where they are answered
+
+| Point raised in #56 | Answer in this guide |
+| --- | --- |
+| How contributions are submitted, and the deadline | [Submitting](../contributions/submitting.md): GitHub issue; 7 calendar days before the meeting |
+| How contributions are prioritised and placed on the agenda, including advance versus in-meeting | [Setting the agenda](../meetings/agenda.md): every on-time contribution listed; advance contributions before in-meeting material; late items for information |
+| The basis for comment disposition, and competing drafts | [Review and disposition](../contributions/review-and-disposition.md): outcomes with reasons; competing proposals taken together |
+| Who decides the base text for the working draft, and how it is recorded | [The baseline](../governance/baseline.md): the WG decides; the Chair records the version |
+| How the agenda is set and amended | [Setting the agenda](../meetings/agenda.md): the Chair proposes; the WG adopts; changes made if nobody objects |
+| Where feedback is given (repository or email) | [Where things live](../github/overview.md): the repository; email for notification only |
+
+## Decisions needed
+
+| # | Proposal | Page |
+| --- | --- | --- |
+| 1 | Contribution deadline of **7 calendar days** before the meeting for decision items; 14 days for in-person meetings | [Submitting](../contributions/submitting.md) |
+| 2 | Draft agenda at the deadline; final agenda **2 working days** before | [Meeting cycle](../meetings/cycle.md) |
+| 3 | Late items for information only, unless the WG agrees at the start of the meeting and nobody asks for more time | [Submitting](../contributions/submitting.md) |
+| 4 | Draft minutes within **2 working days**; approved at the next meeting | [Minutes](../meetings/minutes.md) |
+| 5 | Editors' role as set out, including that a new editors' draft is a contribution | [Editors](../contributions/editors.md) |
+| 6 | Outcomes for contributions and comments, each with a reason | [Review and disposition](../contributions/review-and-disposition.md) |
+| 7 | Call for consensus on GitHub with a **7-day** review period | [Decision-making](../governance/decision-making.md) |
+| 8 | Add a Contribution issue form, and `contribution` and `late` labels, to each specification repository | [Contribution template](../templates/contribution.md) |
+| 9 | Where agendas, minutes, the decision log and the current baseline version are kept | [Agenda](../meetings/agenda.md), [Minutes](../meetings/minutes.md), [Baseline](../governance/baseline.md) |
+| 10 | Whether editors are designated by WG decision, recorded in the minutes | [Roles](../governance/structure.md) |
+| 11 | Whether task forces may take any decisions themselves | [Roles](../governance/structure.md) |
+| 12 | Antitrust reminder wording, checked with the JDF and LF project team | [Running the meeting](../meetings/running.md) |
+| 13 | Whether the SC adopts this guide as a binding procedure under Project Charter §6.7 | [Getting started](../getting-started.md) |
+| 14 | Whether this site is made public, or kept for members only (GitHub Pages on a private repository needs a paid GitHub plan) | |
+
+## Suggested route to adoption
+
+1. Share this draft with WG participants and spec editors, as a contribution, before the January follow-up meeting.
+2. Take comments on the `governance_and_process` repository issues.
+3. Agree the decisions above at the January meeting, and record them.
+4. Update the repositories (issue form, labels, links from `CONTRIBUTING.md`) and remove the draft banner.

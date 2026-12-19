@@ -1,0 +1,49 @@
+---
+sidebar_position: 1
+title: Where Things Live
+---
+
+## In short
+
+The specification repository on GitHub is the record: contributions, comments, decisions, the working draft and the baseline. Email and chat are for telling people something has happened, with a link.
+
+## Which tool for what
+
+| I want to... | Use | Not |
+| --- | --- | --- |
+| Propose a change, structure or draft | A **Contribution** issue, with a document or pull request | An email attachment to the list or to individuals |
+| Comment on a contribution | A comment on its **issue** | A private email to the editors |
+| Comment on specific text | A **Review comment** issue, or a review comment on the **pull request** | A marked-up copy sent by email |
+| Ask a general question | A **General question** issue | |
+| Propose exact wording | A **pull request** against the spec branch, or suggested changes on an existing pull request | |
+| Ask the WG to approve a spec branch | A **Request WG approval** issue and pull request into `dev` (editors) | |
+| See what will be decided | The **agenda** and the **WG agenda** view of the project board | |
+| Find the minutes and decisions | The minutes in the repository, and the decision on each issue | Someone's inbox |
+| Tell people something is ready | The **WG mailing list** or channel, with a link | |
+
+## Repositories
+
+| Repository | Holds |
+| --- | --- |
+| `core-specifications` | The six Appia core specifications, their issues, pull requests, project board and the repository's own `GOVERNANCE.md`, `CONTRIBUTING.md` and guides |
+| `governance_and_process` | This guide |
+| `demo_repository` | A sandbox to practise issues, branches and pull requests, with a glossary and FAQ |
+| `Membership-Support` | How organisations join Appia |
+
+Specification repositories are **private** until the Project decides to make them public. This is a Project decision, not an administrator's (Project Charter §14).
+
+## New to GitHub?
+
+You do not need to install anything; everything can be done in the browser.
+
+1. Practise in the `demo_repository` sandbox.
+2. Set notifications to something manageable: **Watch**, then **Participating and @mentions**, plus any custom events you want.
+3. Not comfortable with GitHub yet? Raise a Review comment issue, or ask an editor to raise one for you, and comment there. The editors will take it from there.
+4. Ask the repository administrator for access or help.
+
+## Why GitHub and not email
+
+- **Everyone sees the same thing.** No one is left out of a side conversation.
+- **There is a trail.** Each contribution has a number, an author, a date and a history of comments and decisions, which is what due process needs.
+- **Text changes are exact.** A pull request shows exactly what changes, line by line, and against which version.
+- **Decisions can be found later**, by searching the repository, not by searching inboxes.
