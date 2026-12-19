@@ -36,10 +36,11 @@ Specification repositories are **private** until the Project decides to make the
 
 You do not need to install anything; everything can be done in the browser.
 
-1. Practise in the `demo_repository` sandbox.
-2. Set notifications to something manageable: **Watch**, then **Participating and @mentions**, plus any custom events you want.
-3. Not comfortable with GitHub yet? Raise a Review comment issue, or ask an editor to raise one for you, and comment there. The editors will take it from there.
-4. Ask the repository administrator for access or help.
+- **Step by step:** the [Step-by-step GitHub guide](how-to.md) shows the clicks to raise an issue from a template, comment, propose a change to the baseline text, and review a pull request, with a section for editors.
+- **GitHub's own tutorial:** [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) takes about 15 minutes and covers branches, commits and pull requests.
+- **Notifications:** click **Watch**, then **Participating and @mentions**.
+- **Not comfortable with GitHub yet?** Raise a Review comment issue, or ask an editor to raise one for you, and comment there.
+- **Access or help:** ask the repository administrator.
 
 ## Why GitHub and not email
 
