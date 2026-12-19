@@ -24,25 +24,25 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 **In the GitHub repository for the specification, as an issue.** For the core specifications that is the `appia-foundation/core-specifications` repository.
 
-- Use the **Meeting contribution** issue form. Choose who it is **Submitted to** (the Working Group or a task force) and **which specification** it is made against. The labels and the right editors follow automatically. The form is live in `core-specifications`.
+- Use the **Contribution** issue form. Choose **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to Working Group members for review. The form is live in `core-specifications`.
 - Put the material in the issue, in a linked pull request, or in an attached document (Markdown, Word or PDF). A pull request against the spec branch is best for text changes, because the change is exact and reviewable line by line.
 - Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record.
 
 ## What to include
 
+The form asks for:
+
 | Field | Why |
 | --- | --- |
-| **Title** | Short and specific: "Spec 06: Restructure clause 5 by control family" |
-| **Submitted to** | The Working Group, or the task force or ad hoc group that will consider it. Only Working Group decision items go on the WG agenda; task force items go to that group's lead and meeting |
-| **Specification and clauses** | Which specification and text it is made against, or "not one specification's text" for a task force work item |
-| **Baseline version** | The version, commit or Draft Deliverable it is made against, so nothing is lost when the text moves on |
-| **Type** | Text change, structural proposal, candidate draft, discussion paper, review comment |
-| **Action sought** | Decision, discussion or for information |
-| **Target meeting** | The meeting at which you want it considered |
-| **Summary and rationale** | What changes and why, in a few paragraphs |
-| **Proposed text** | The exact wording, or a pull request |
-| **Related contributions** | Any open contribution on the same text, and how yours relates to it |
-| **Contribution rights** | Confirmation that you own the material or have the right to contribute it, and any other known copyright owners (Project Charter §10) |
+| **Title** | Short and specific: "Spec 06: Restructure section 5 by control family" |
+| **Which specification?** | Assigns the specification's lead and notifies them |
+| **Section being updated** | Which part of the text it changes |
+| **Summary and rationale** | What changes and why, **including the baseline version** you are working from, so nothing is lost when the text moves on |
+| **Proposed text, or link** | The exact wording, or a linked document or pull request |
+| **Related contributions** | Any open contribution on the same text (optional) |
+| **Type of change** | Substantive or editorial |
+
+By submitting, you confirm you have the right to contribute the material (Project Charter §10).
 
 ## Deadlines
 

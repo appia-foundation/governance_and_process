@@ -5,126 +5,73 @@ title: Contribution
 
 ## Contribution text (for any issue)
 
-Until each repository has a Contribution issue form, paste this into a new issue titled `[Contribution] [short title]`.
+If a repository does not have the Contribution form yet, paste this into a new issue titled `[Contribution] [short title]`.
 
 ```markdown
-**Submitted to:** [Working Group / task force or ad hoc group name]
-**Specification and clauses:** [e.g. 06 AI System Technical Requirements, clause 5]
-**Baseline version:** [version, commit or branch and date the contribution is made against]
-**Type:** Text change | Structural proposal | Candidate draft | Discussion paper | Review comment
-**Action sought:** Decision | Discussion | Information
-**Target meeting:** [date]
-**Related contributions:** [#NN, and how this relates to them, or "none"]
+**Which specification?** [e.g. 06 AI System Technical Requirements]
+**Section being updated:** [e.g. Section 5, Requirements]
 
-## Summary
-[What changes, in a few sentences.]
+## Summary and rationale
+[What changes and why. Include the baseline version you are working from.]
 
-## Rationale
-[Why the change is needed.]
+## Proposed text, or link to the material
+[Exact wording, or a link to the document or pull request.]
 
-## Proposed text
-[Exact wording, a "current text / proposed text" table, or a link to the pull request.]
-
-## Material
-[Links to attached documents or the pull request.]
-
-## Contribution rights
-- [ ] I own this material, or have the right to contribute it under the Project Charter,
-      and I have listed any other known copyright owners: [names or "none"]
+**Related contributions:** [#NN, or none]
+**Type of change:** Substantive | Editorial | Not sure
 ```
 
 ## Issue form for repositories
 
-For the repository administrator: save as `.github/ISSUE_TEMPLATE/contribution.yml` in each specification repository, and adjust the specification list. **[TO CONFIRM]**
+The form used in `core-specifications`, at `.github/ISSUE_TEMPLATE/contribution.yml`. To reuse it in another repository, change the specification list. The routing workflow there assigns each specification's lead from `.github/spec-editors.yml`.
 
 ```yaml
 name: Contribution
-description: Propose text, a structure or a draft for the Working Group to consider
+description: Submit a contribution to a Core Specification, for circulation to Working Group members
 title: "[Contribution] "
-labels: ["contribution", "status:new"]
+labels: ["contribution"]
 body:
   - type: markdown
     attributes:
       value: |
-        Submit by the contribution deadline (7 calendar days before the meeting) if you want a decision.
-        See the Governance and Process guide for how contributions are handled.
-  - type: dropdown
-    id: submitted-to
-    attributes:
-      label: Submitted to
-      description: The group that will consider this contribution.
-      options:
-        - "Working Group"
-        - "Task force: [name]"
-        - "Ad hoc group: [name]"
-        - "Other group (say which in the summary)"
-    validations:
-      required: true
+        - Contributions for discussion must be submitted at least **7 calendar days before the meeting**, so they can be circulated to members.
+        - Make your contribution against the **current baseline** of the specification, and say which version in the summary.
+        - Once submitted, this issue is circulated to the Working Group for review. Members comment here, not by email.
+
+        How contributions are handled: [Governance and Process guide](https://appia-foundation.github.io/governance_and_process/docs/contributions/submitting)
   - type: dropdown
     id: spec
     attributes:
       label: Which specification?
+      description: The specification's lead is assigned automatically.
       options:
-        - "00 Core Specification (front cover and shared terms)"
         - "01 Typology of Objects of Conformity"
         - "02 Responsibilities and Interface Agreements"
         - "03 Organizational Risk Management"
         - "04 AI System Risk Management"
         - "05 Management System"
         - "06 AI System Technical Requirements"
-        - "Not one specification's text (task force or WG work item)"
     validations:
       required: true
   - type: input
-    id: clauses
+    id: section
     attributes:
-      label: Clauses affected
-      placeholder: e.g. 5, 5.2, Table 3, or "whole document"
+      label: Section being updated
+      placeholder: e.g. Section 5, Requirements
     validations:
       required: true
-  - type: input
-    id: baseline
-    attributes:
-      label: Baseline version this is made against
-      description: Version, commit or branch and date.
-    validations:
-      required: true
-  - type: dropdown
-    id: type
-    attributes:
-      label: Type
-      options:
-        - "Text change"
-        - "Structural proposal"
-        - "Candidate draft"
-        - "Discussion paper"
-    validations:
-      required: true
-  - type: dropdown
-    id: action
-    attributes:
-      label: Action sought from the WG
-      options:
-        - "Decision"
-        - "Discussion"
-        - "Information"
-    validations:
-      required: true
-  - type: input
-    id: meeting
-    attributes:
-      label: Target meeting
-      placeholder: e.g. 13 January 2027
   - type: textarea
     id: summary
     attributes:
       label: Summary and rationale
+      description: What changes and why. Include the baseline version you are working from.
     validations:
       required: true
   - type: textarea
-    id: text
+    id: proposal
     attributes:
-      label: Proposed text, or link to the pull request or document
+      label: Proposed text, or link to the material
+      description: Paste the wording, or attach or link a document (Word, PDF or Google Doc) or pull request.
     validations:
       required: true
   - type: input
@@ -132,11 +79,15 @@ body:
     attributes:
       label: Related contributions
       placeholder: "#NN, or none"
-  - type: checkboxes
-    id: rights
+  - type: dropdown
+    id: changetype
     attributes:
-      label: Contribution rights
+      label: Type of change
+      description: Editorial means typos, formatting or links, with no change to meaning, requirements or terms.
       options:
-        - label: I own this material or have the right to contribute it under the Project Charter, and I have disclosed any other known copyright owners
-          required: true
+        - "Substantive (changes meaning, a requirement or a term)"
+        - "Editorial (no change to meaning)"
+        - "Not sure"
+    validations:
+      required: true
 ```
