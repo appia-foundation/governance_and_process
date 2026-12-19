@@ -8,7 +8,7 @@ title: Membership Agreement Package
 Every Appia member signs the same **Membership Agreement Package**. It is the source of the binding rules in this guide: who may take part, how decisions are made, how deliverables are approved, and the intellectual property terms that apply to contributions. This page summarises the parts that matter for day-to-day Working Group and task force work, clause by clause, so other pages can link to the exact clause.
 
 :::caution Summary, not the agreement
-This page is a plain-English summary of the **non-executable preview** of the package (**JDF v6.0, APPIA 1.0, dated 2 April 2026**). It is not legal advice. If the executed documents differ, they control. Ask your own legal team about anything that affects your organisation.
+This page is a plain-English summary of the Appia Membership Agreement Package (**JDF v6.0, APPIA 1.0, dated 2 April 2026**), including the options selected in it. It is not legal advice. If the executed documents differ, they control. Ask your own legal team about anything that affects your organisation.
 :::
 
 **Where to read the full text**
@@ -27,7 +27,7 @@ This page is a plain-English summary of the **non-executable preview** of the pa
 | [Appendix A: Traditional Mode Governance](#appendix-a-traditional-mode-governance) | WG chair, decision-making, notice, appeals and the deliverable approval path | WG Participants |
 | [Appendix B: IP Policy Options](#appendix-b-intellectual-property-policy-options) | Copyright and patent terms for contributions | WG Participants |
 | [Appendix C: Non-Member Agreement](#appendix-c-non-member-agreement) | Terms for non-members the WG allows to give feedback or take part | Non-members who sign it |
-| Appendix D: Patent exclusion notice form | Form for excluding specific patent claims from licensing commitments | WG Participants who use it |
+| Appendix D: Patent claim exclusion notice form | Form for excluding patent claims; for RAND-RF, Open Web Foundation and W3C patent modes only, so **not used by this WG**, which uses International Mode | n/a |
 | Project Sponsorship Agreement | Fees for Steering and General Members, with the Linux Foundation | Steering and General Members |
 
 ### Order of precedence
@@ -47,6 +47,10 @@ If the documents conflict, they apply in this order, highest first: the **Member
 
 The Project develops and maintains an internationally aligned framework of AI conformity specifications, grounded in international standards, with modular conformity assessment schemes mapped to roles across the AI value chain.
 
+### §4 Project sponsorship {#pc-4}
+
+**Selected: Financial Support of the Project.** Steering and General Members need a separate Linux Foundation membership and must sign the Project Sponsorship Agreement with the Linux Foundation. Fees can change for later terms on 90 days' notice. Fee levels and invoicing are on [Membership Support](https://appia-foundation.github.io/Membership-Support/docs/reference/membership-levels).
+
 ### §5 Membership levels {#pc-5}
 
 - **Steering Members** may take part in every WG and the Steering Committee.
@@ -56,6 +60,7 @@ The Project develops and maintains an internationally aligned framework of AI co
 ### §6 Organisation and the Steering Committee {#pc-6}
 
 - **§6.1** The Steering Committee governs the Project, including approving Final Deliverables.
+- **§6.3** **Selected: Designated by Steering Member.** Each Steering Member designates one Steering Committee participant.
 - **§6.2** The Chairperson leads the Steering Committee, organises meetings and votes, identifies new WGs, tracks WG progress and may delegate.
 - **§6.4** The Steering Committee decides by Consensus, or by Supermajority Vote if Consensus cannot be reached.
 - **§6.5** Steering Members may appeal procedural errors in writing to the Chairperson within 30 days.
@@ -134,8 +139,9 @@ An affirmative vote of at least **75% of all Active Voting Members** of the body
 
 - **Name:** Architecture and Foundational Specifications Working Group.
 - **Scope:** develops and maintains the overall project architecture and related specifications, supporting trust across the AI supply chain, accommodating sector-specific aspects, and forming the basis for conformity-assessment-related specifications, including evaluation criteria.
-- **Mode:** Traditional Mode, governed by [Appendix A](#appendix-a-traditional-mode-governance).
-- **Copyright and patents:** as selected in the Charter. The `core-specifications` repository summarises the selections as Copyright Grant to Project (Appendix B, Option 1) with outbound CC BY-ND 4.0 by default, and International Mode for patents. **[TO CONFIRM against the executed Charter]**
+- **Deliverables (selected):** **Specifications**, in **Traditional Mode**, governed by [Appendix A](#appendix-a-traditional-mode-governance). Source code and datasets are **not** selected, so the Developer Certificate of Origin and dataset licences do not apply.
+- **Copyright (selected):** **Copyright Grant to Project** (Appendix B, Copyright Option 1). See [Appendix B](#appendix-b-intellectual-property-policy-options).
+- **Patents (selected):** **International Mode** (Appendix B, Patent Option 2). The patent-exclusion restrictions in §5 of the Charter apply only to the other patent modes, so none is selected.
 - **Non-members:** with WG approval, non-members may give feedback or take part after signing the Non-Member Agreement (Appendix C).
 - **Joining:** by making a Contribution or adding its name to the WG member list, a Member agrees to the Working Group Charter.
 
@@ -203,7 +209,9 @@ Appendix B sets out the copyright and patent options a WG can choose in its Char
 - the copyright in the collective work belongs to the Project;
 - approved public releases are distributed under CC BY-ND 4.0 unless the Steering Committee designates another licence.
 
-For patents, see the option selected in the Working Group Charter, and Appendix D for the form to exclude specific claims.
+**Patents: International Mode (Option 2).** Final Deliverables are subject to the current Common Patent Policy for ITU-T/ITU-R/ISO/IEC, its implementation guidelines, and the Patent Statement and Licensing Declaration Form, with "the Project" read in place of ITU, ISO and IEC. Working Groups prefer technology with no known patent claims, or covered by declarations under Clause 1 (free of charge) of that form. The Patent Exclusion Rules in Appendix B §B.3 and the Appendix D form are for the other patent modes and do not apply.
+
+**§B.2 For all patent modes**, patent commitments bind the Participant and anyone the patents are later transferred to.
 
 ## Appendix C: Non-Member Agreement
 
