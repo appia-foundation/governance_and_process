@@ -11,7 +11,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
   goal="An agenda that lists every on-time contribution, so participants know what will be decided and can prepare"
   steps={[
     {text: 'Start from the last meeting\'s actions and deferred items.'},
-    {text: 'Add every contribution received by the deadline, with its issue link and the action sought.', email: {label: 'Agenda template', to: '/docs/templates/agenda'}},
+    {text: 'Add every contribution received by the deadline, with its issue link, marked for decision, discussion or information.', email: {label: 'Agenda template', to: '/docs/templates/agenda'}},
     {text: 'Group contributions on the same text into one item. Time-box each item.'},
     {text: 'Circulate the draft agenda to the WG list and post it in the repository.', email: {label: 'Email E2', to: '/docs/templates/emails#e2-draft-agenda-and-contributions'}},
     {text: 'Issue the final agenda 2 working days before. Mark late items "for information".'},
@@ -38,7 +38,7 @@ Every agenda has these standing items:
 9. Any other business
 10. Next meeting and contribution deadline
 
-Each contribution item shows: the issue number and title, the contributor, the specification and clauses, the action sought (decision, discussion, information) and the time allowed.
+Each contribution item shows: the issue number and title, the contributor, the specification and clauses, whether a decision is sought or it is for discussion or information (the Chair decides this from the summary, and the contributor can ask for a change), and the time allowed.
 
 ## Rules for the Chair
 

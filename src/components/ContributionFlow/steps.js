@@ -18,9 +18,9 @@ export const STEPS = [
     actor: 'contrib',
     summary: 'Open a Contribution issue against the current baseline.',
     todo: [
-      'Open a Contribution issue in the specification repository and attach or link the material.',
-      'Say which baseline (branch and commit, or Draft Deliverable version) it changes, and what you want the WG to do: decide, discuss or note.',
-      'Confirm you have the right to contribute the material.',
+      'Open a Contribution issue, choose the specification, and attach or link the material.',
+      'In the summary, say which baseline version it changes, and if you want a decision rather than discussion.',
+      'The specification lead is assigned automatically. By submitting, you confirm you have the right to contribute the material.',
     ],
     links: [
       {label: 'Submitting a contribution', to: `${C}/submitting`},
@@ -30,10 +30,10 @@ export const STEPS = [
   {
     title: 'Meet the deadline',
     actor: 'contrib',
-    summary: 'Seven calendar days before the meeting for anything needing a decision.',
+    summary: 'Seven calendar days before the meeting, so it can be circulated.',
     todo: [
       'Submit by the contribution deadline (proposed: 7 calendar days before the meeting).',
-      'Ask the Chair to add it to the agenda in the issue itself.',
+      'The issue is circulated to members for review. Check it appears on the draft agenda; if not, comment on the issue.',
       'Late? It can still be presented for information, but the WG does not decide on it at that meeting unless nobody objects.',
     ],
     links: [
@@ -45,7 +45,7 @@ export const STEPS = [
     actor: 'chair',
     summary: 'Every contribution received by the deadline is listed on the draft agenda.',
     todo: [
-      'List every on-time contribution on the draft agenda, with a link and the action sought.',
+      'List every on-time contribution on the draft agenda, with a link, marked for decision, discussion or information.',
       'Circulate the draft agenda at the deadline, so participants have the full set to read.',
       'If time is short, say which items are deferred and why. Do not drop an item silently.',
     ],

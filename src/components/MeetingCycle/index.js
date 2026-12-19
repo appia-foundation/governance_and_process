@@ -5,8 +5,8 @@ import styles from './styles.module.css';
 // The standard meeting cycle. Edit the timings here and on docs/meetings/cycle.md together.
 const CYCLE = [
   {when: 'At least 7 days before', label: 'Meeting notice', who: 'Chair', text: 'Meeting called (30 days for in-person). Recurring calls need notice of the first one only.', tag: 'Charter'},
-  {when: '7 calendar days before', label: 'Contribution deadline', who: 'Contributors', text: 'Contributions that need a decision are submitted as GitHub issues against the current baseline.', tag: 'Proposed'},
-  {when: '7 calendar days before', label: 'Draft agenda out', who: 'Chair', text: 'Draft agenda lists every on-time contribution, with links and the action sought.', tag: 'Proposed'},
+  {when: '7 calendar days before', label: 'Contribution deadline', who: 'Contributors', text: 'Contributions to be discussed are submitted as Contribution issues against the current baseline, and circulated to members.', tag: 'Proposed'},
+  {when: '7 calendar days before', label: 'Draft agenda out', who: 'Chair', text: 'Draft agenda lists every on-time contribution, with links, marked for decision, discussion or information.', tag: 'Proposed'},
   {when: 'Before the meeting', label: 'Review', who: 'Everyone', text: 'Participants read and comment on the issues. Editors flag overlaps and conflicts.', tag: 'Proposed'},
   {when: '2 working days before', label: 'Final agenda', who: 'Chair', text: 'Final agenda and any revised contributions posted. Late items marked "for information".', tag: 'Proposed'},
   {when: 'Meeting', label: 'Present, discuss, decide', who: 'Working Group', text: 'Agenda adopted, contributions presented, decisions taken by consensus or vote.', tag: 'Charter'},
@@ -21,7 +21,7 @@ export default function MeetingCycle({compact}) {
         {!compact && <h2 className={styles.heading}>The meeting cycle</h2>}
         {!compact && (
           <p className={styles.lede}>
-            Every contribution that needs a decision is on the agenda and in participants' hands
+            Every contribution to be discussed is on the agenda and in participants' hands
             a week before the meeting. Tags show whether a timing comes from the Charter or is proposed here.
           </p>
         )}

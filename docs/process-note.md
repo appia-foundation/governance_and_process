@@ -11,17 +11,18 @@ Rules taken from the Working Group Charter, Appendix A, are marked **(Charter)**
 
 ## 1. How contributions are submitted, and the deadline
 
-- **Every contribution is registered as a GitHub issue** in `core-specifications`, using the Contribution template. The issue gives it a number, an author, a date and a place for comments. **(Proposed)**
+- **Every contribution is registered as a GitHub issue** using the **Contribution** form: in `core-specifications` for the core specifications, or in the task force's repository (for example `TF-Conformity-Assessment`). The issue gives it a number, an author, a date and a place for comments. **(Proposed)**
+- **The form asks only for the essentials**: the specification (or task force document), the section being updated, a summary and rationale, the proposed text or a link, related contributions and the type of change. The specification's lead (or the task force leads) is assigned automatically, and the issue is circulated to members for review.
 - **The material can be in any usable form**: text in the issue, a pull request against the spec branch, or a linked Word or Google document. If it is a document, the issue links to it and says which version is being proposed. A document shared only on the drive or by email, with no issue, is not on the record.
-- **The contribution says which baseline it changes**: the version, commit or dated draft it is made against.
-- **Deadline:** contributions that need a decision are submitted **7 calendar days before the meeting**. Revised versions, with changes marked, can follow up to 2 working days before. **(Proposed)**
+- **The contribution says which baseline it changes**, in the summary: the version, commit or dated draft it is made against.
+- **Deadline:** contributions for discussion at a meeting, including any that need a decision, are submitted **7 calendar days before the meeting**, so they can be circulated to members. Revised versions, with changes marked, can follow up to 2 working days before. **(Proposed)**
 - Anything presented in a meeting with the intent of inclusion in a deliverable may count as a Contribution for IP purposes, unless it is marked "not a Contribution" in writing. **(Charter, App. A §6.3)**
 
 Detail: [Submitting a contribution](contributions/submitting.md).
 
 ## 2. How contributions are prioritised and placed on the agenda
 
-- **Every contribution received by the deadline is listed on the draft agenda**, with a link and the action sought (decision, discussion or information). The Chair circulates the draft agenda at the deadline. **(Proposed)**
+- **Every contribution received by the deadline is listed on the draft agenda**, with a link. The Chair notes on the agenda whether a decision is sought or the item is for discussion or information, and circulates the draft agenda at the deadline. **(Proposed)**
 - The Chair may group, order and time-box items, but **does not leave an on-time contribution off the agenda**. If an item cannot be reached, the agenda says which meeting it moves to and why.
 - **Contributions circulated in advance take priority** over material presented for the first time in the meeting. Contributions on the same text are taken together.
 - **Late or in-meeting material** is taken for information and discussion. It is decided at that meeting only if the WG agrees at the start of the meeting and nobody asks for more time to review it. Otherwise it goes to the next meeting.

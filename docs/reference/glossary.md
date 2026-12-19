@@ -11,7 +11,7 @@ title: Glossary
 | **Comment** | A concern to be considered. It may be addressed or, with a reason, not taken up. |
 | **Consensus** | General agreement and the absence of sustained opposition, as judged by the Chair. Not unanimity. |
 | **Contribution** | Material a Member submits for inclusion in a deliverable, including changes to existing work, unless marked "not a Contribution". |
-| **Contribution deadline** | The time by which a contribution needing a decision must be submitted: proposed 7 calendar days before the meeting. |
+| **Contribution deadline** | The time by which a contribution to be discussed at a meeting must be submitted: proposed 7 calendar days before the meeting. |
 | **Disposition** | The recorded outcome for a contribution or comment, with a reason. |
 | **Draft Deliverable** | A version of a deliverable approved by the WG as the basis for further work. |
 | **Editor** | The person the WG designates to maintain a specification's text and implement WG decisions. |

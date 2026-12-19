@@ -63,7 +63,7 @@ If consensus cannot be reached, the WG decides by a **Supermajority Vote** of th
 | In-person meeting | 30 days, in writing | App. A §3.3 |
 | Teleconference | 7 days, in writing (for recurring calls, the first meeting of the series only) | App. A §3.3 |
 | Electronic vote | None, but open at least 7 days with a yes/no ballot | App. A §3.3 |
-| Contribution needing a decision | Submitted by the contribution deadline: proposed 7 calendar days before the meeting | This guide **[TO CONFIRM]** |
+| Contribution for discussion or decision at a meeting | Submitted by the contribution deadline: proposed 7 calendar days before the meeting | This guide **[TO CONFIRM]** |
 
 The notice rules can be overridden only by unanimous consent of all Steering and General Members that have attended at least 50% of the last 4 WG meetings (App. A §3.3).
 

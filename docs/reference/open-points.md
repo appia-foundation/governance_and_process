@@ -31,7 +31,7 @@ The short answer to each point is in the [Process note](../process-note.md).
 | 5 | Editors' role as set out, including that a new editors' draft is a contribution | [Editors](../contributions/editors.md) |
 | 6 | Outcomes for contributions and comments, each with a reason | [Review and disposition](../contributions/review-and-disposition.md) |
 | 7 | Call for consensus on GitHub with a **7-day** review period | [Decision-making](../governance/decision-making.md) |
-| 8 | Meeting contribution, Review and Vote issue forms and labels: **done in `core-specifications`** (#57). To add to other repositories, such as `TF-Conformity-Assessment` | [Contribution template](../templates/contribution.md) |
+| 8 | Contribution, Review and Vote issue forms and labels: **done in `core-specifications`** (#57, streamlined in #58). Contribution form for `TF-Conformity-Assessment` in its PR #15 | [Contribution template](../templates/contribution.md) |
 | 9 | Where agendas, minutes, the decision log and the current baseline version are kept | [Agenda](../meetings/agenda.md), [Minutes](../meetings/minutes.md), [Baseline](../governance/baseline.md) |
 | 10 | Whether editors are designated by WG decision, recorded in the minutes | [Roles](../governance/structure.md) |
 | 11 | Whether task forces may take any decisions themselves | [Roles](../governance/structure.md) |

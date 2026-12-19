@@ -7,7 +7,7 @@ import MeetingCycle from '@site/src/components/MeetingCycle';
 
 ## In short
 
-A week before every WG meeting, participants have the agenda and every contribution that needs a decision. Two working days after, they have the draft minutes. The same rhythm applies to WGs, task forces and specification meetings.
+A week before every WG meeting, participants have the agenda and every contribution to be discussed. Two working days after, they have the draft minutes. The same rhythm applies to WGs, task forces and specification meetings.
 
 <MeetingCycle compact />
 
@@ -16,8 +16,8 @@ A week before every WG meeting, participants have the agenda and every contribut
 | When | What | Who | Source |
 | --- | --- | --- | --- |
 | At least **30 days** before (in person) or **7 days** before (teleconference) | Meeting notice in writing: date, time with time zone, joining details, contribution deadline | Chair | App. A §3.3 |
-| **7 calendar days** before | Contribution deadline for anything needing a decision | Contributors | Proposed **[TO CONFIRM]** |
-| **7 calendar days** before | Draft agenda circulated: every on-time contribution listed with a link and the action sought | Chair | Proposed **[TO CONFIRM]** |
+| **7 calendar days** before | Contribution deadline for contributions to be discussed, including any needing a decision | Contributors | Proposed **[TO CONFIRM]** |
+| **7 calendar days** before | Draft agenda circulated: every on-time contribution listed with a link, and marked for decision, discussion or information | Chair | Proposed **[TO CONFIRM]** |
 | Before the meeting | Review and comments on the GitHub issues; editors' analysis posted | Everyone | Proposed |
 | **2 working days** before | Final agenda; revised contributions with changes marked | Chair, contributors | Proposed **[TO CONFIRM]** |
 | Meeting | Agenda adopted; contributions presented; decisions taken | WG | App. A §3.1 |

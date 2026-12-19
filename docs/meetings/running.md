@@ -21,7 +21,7 @@ Open with attendance and the antitrust reminder, adopt the agenda, take contribu
 
 ## Taking a contribution
 
-1. The Chair introduces the item and the action sought.
+1. The Chair introduces the item and says whether a decision is sought.
 2. The contributor presents briefly. Participants are expected to have read the material.
 3. The editors give their analysis, if any.
 4. Discussion. The Chair makes sure the contributor can respond to points raised, and that objections are heard.
