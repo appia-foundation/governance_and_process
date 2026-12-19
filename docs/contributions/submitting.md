@@ -24,7 +24,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 **In the GitHub repository for the specification, as an issue.** For the core specifications that is the `appia-foundation/core-specifications` repository.
 
-- Use the **Meeting contribution** issue form. Choose who it is **Submitted to** (the Working Group or a task force) and **which specification** it is made against. The labels and the right editors follow automatically. **[TO CONFIRM: form proposed for `core-specifications` in pull request #57.]**
+- Use the **Meeting contribution** issue form. Choose who it is **Submitted to** (the Working Group or a task force) and **which specification** it is made against. The labels and the right editors follow automatically. The form is live in `core-specifications`.
 - Put the material in the issue, in a linked pull request, or in an attached document (Markdown, Word or PDF). A pull request against the spec branch is best for text changes, because the change is exact and reviewable line by line.
 - Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record.
 
