@@ -38,7 +38,7 @@ Broken internal links fail the build.
 
 ## Link checking
 
-`.github/workflows/links.yml` builds the site and checks every internal link, anchor and external link with lychee, on each push to `main`, weekly, and on demand from the Actions tab. Private Appia repositories, and sites that block automated checkers (iso.org, github.com/signup), are excluded.
+`.github/workflows/links.yml` builds the site and checks every internal link, anchor and external link with lychee, on each push to `main`, weekly, and on demand from the Actions tab. Private Appia repositories, and sites that block automated checkers (iso.org, ansi.org, github.com/signup), are excluded.
 
 ## Publishing
 

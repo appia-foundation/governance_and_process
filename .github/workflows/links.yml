@@ -3,7 +3,7 @@ name: Check links
 # Builds the site and checks every link in it with lychee: internal links, anchors and
 # external links. Docusaurus also fails the build on any broken internal link.
 # Excluded: private Appia repositories (need sign-in), and sites that block automated
-# checkers but work in a browser (iso.org, github.com/signup). Runs on each push to main,
+# checkers but work in a browser (iso.org, ansi.org, github.com/signup). Runs on each push to main,
 # weekly, and on demand from the Actions tab.
 on:
   push:
@@ -44,6 +44,7 @@ jobs:
             --exclude 'github\.com/appia-foundation/(core-specifications|TF-Conformity-Assessment|tf-conformity-assessment)'
             --exclude 'appia-foundation\.github\.io/governance_and_process'
             --exclude '^https://www\.iso\.org/'
+            --exclude '^https://(www\.)?ansi\.org/'
             --exclude '^https://github\.com/signup'
             --exclude '^mailto:'
             'site/**/*.html'

@@ -18,7 +18,7 @@ GitHub revises its UI periodically, so labels may differ slightly from those giv
 1. **Create a GitHub account** if you do not have one, at [github.com/signup](https://github.com/signup). Use your work email.
 2. **Ask for access.** Send your GitHub username to the repository administrator, who will add you to the right team. You will get an email invitation: accept it.
 3. **Set your notifications** so you are not flooded. Open the repository, click **Watch** (top right), and choose **Participating and @mentions**.
-4. **Practise** (optional) in a repository of your own, or in the Appia sandbox repository.
+4. **Practise** (optional) in the [Member Test Repository](member-test-repository.md), the Appia sandbox.
 
 ## Terminology
 

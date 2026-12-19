@@ -29,7 +29,7 @@ The Repository Administrator looks after the GitHub organisation and its reposit
 
 ### Support
 
-- Help participants use GitHub: access problems, training for editors and task force leads, and the practice repository.
+- Help participants use GitHub: access problems, training for editors and task force leads, and the [Member Test Repository](../github/member-test-repository.md).
 - Answer General question issues about the tools.
 
 ## Limits
