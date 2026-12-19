@@ -263,7 +263,11 @@ The Members acknowledge that export and/or re-export of technical data, computer
 
 ### §18 Code of Conduct {#pc-18}
 
-The JDF Code of Conduct (available at https://jointdevelopmentfoundation.org/policies/code-of-conduct) shall apply. Exceptions may be approved in limited circumstances by the JDF Manager. To report an issue or concern under this Code of Conduct, unless the Project’s policies and procedures provide different reporting procedures, contact the Project Chairperson or the JDF Manager.
+The JDF Code of Conduct (available at `https://jointdevelopmentfoundation.org/policies/code-of-conduct`) shall apply. Exceptions may be approved in limited circumstances by the JDF Manager. To report an issue or concern under this Code of Conduct, unless the Project’s policies and procedures provide different reporting procedures, contact the Project Chairperson or the JDF Manager.
+
+:::note Editorial note
+The Code of Conduct address printed in the agreement no longer resolves. JDF policies, including the Code of Conduct, are listed at [jointdevelopment.org/policies](https://jointdevelopment.org/policies/).
+:::
 
 ### §19 New Versions of Agreement {#pc-19}
 
@@ -784,7 +788,7 @@ By signing below, you acknowledge and agree that, when signed and accepted by us
 
 | Topic in this guide | Clauses |
 | --- | --- |
-| [Roles and structure](structure.md) | [PC §5](#pc-5), [PC §22.1](#pc-22-1), [PC §22.9](#pc-22-9), [App. A §1](#app-a-1), [§2](#app-a-2) |
+| [Governance structure](structure.md) | [PC §5](#pc-5), [PC §22.1](#pc-22-1), [PC §22.9](#pc-22-9), [App. A §1](#app-a-1), [§2](#app-a-2) |
 | [Decision-making](decision-making.md) | [App. A §3.1](#app-a-3-1), [§3.2](#app-a-3-2), [§3.3](#app-a-3-3), [PC §8](#pc-8), [PC §22.5](#pc-22-5), [§22.15](#pc-22-15) |
 | [The baseline and approval path](baseline.md) | [App. A §4.1](#app-a-4-1) to [§4.6](#app-a-4-6), [§6.9](#app-a-6-9) |
 | [Contributions](../contributions/overview.md) | [App. A §6.3](#app-a-6-3), [PC §10](#pc-10), [Appendix B](#app-b-1) |

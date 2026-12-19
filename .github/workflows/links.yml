@@ -1,7 +1,9 @@
 name: Check links
 
-# Builds the site and checks every link in it: internal links and anchors (Docusaurus fails
-# the build on any broken one) and every external link (lychee). Runs on each push to main,
+# Builds the site and checks every link in it with lychee: internal links, anchors and
+# external links. Docusaurus also fails the build on any broken internal link.
+# Excluded: private Appia repositories (need sign-in), and sites that block automated
+# checkers but work in a browser (iso.org, github.com/signup). Runs on each push to main,
 # weekly, and on demand from the Actions tab.
 on:
   push:
@@ -24,17 +26,24 @@ jobs:
           cache: npm
       - run: npm install
       - run: npm run build
-      - name: Check external links
+      # Serve the build under its base path so root-relative links (/governance_and_process/...) resolve.
+      - run: mkdir -p site && cp -r build site/governance_and_process
+      - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
           fail: true
           args: >-
             --no-progress
-            --scheme https --scheme http
+            --root-dir ${{ github.workspace }}/site
+            --fallback-extensions html
+            --include-fragments
             --max-retries 3
             --retry-wait-time 5
             --timeout 30
             --accept 200,203,206,429
             --exclude 'github\.com/appia-foundation/(core-specifications|TF-Conformity-Assessment|tf-conformity-assessment)'
             --exclude 'appia-foundation\.github\.io/governance_and_process'
-            'build/**/*.html'
+            --exclude '^https://www\.iso\.org/'
+            --exclude '^https://github\.com/signup'
+            --exclude '^mailto:'
+            'site/**/*.html'

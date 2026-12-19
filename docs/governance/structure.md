@@ -1,50 +1,56 @@
 ---
 sidebar_position: 1
-title: Roles and Structure
+title: Governance Structure
 ---
 
 ## In short
 
-The Steering Committee governs the Project. Working Groups develop the specifications and decide by consensus. A Chair runs each WG; editors maintain the text; participants contribute. Nobody, including a Chair or an editor, decides the content of a specification on their own.
+The Steering Committee governs the Project. Working Groups develop the specifications and decide by Consensus. Task forces prepare material for a Working Group but do not decide on its behalf. No individual, including a Chair or an editor, decides the content of a specification. Each role's responsibilities are set out in [Roles and Responsibilities](../roles/index.md).
 
 ## Bodies
 
-| Body | What it does | Source |
+| Body | Function | Source |
 | --- | --- | --- |
-| **Steering Committee (SC)** | Governs the Project. Approves policies and procedures, WG Charters and changes to them. Gives Final Approval of deliverables. Hears appeals from WG participants. Approves any submission to another standards body. | [Project Charter §6](membership-agreement.md#pc-6), §9; [App. A §3.2](membership-agreement.md#app-a-3-2), §4.3, §4.5 |
-| **Working Group (WG)** | Develops deliverables within its Scope. Approves the baseline (Draft Deliverable) and the WG Approved Deliverable. Needs at least 2 participants. | WG Charter; [App. A §2](membership-agreement.md#app-a-2), §4.1, §4.2 |
-| **Task force or ad hoc group** | Set up by a WG to work on a defined question. Prepares material and recommendations for the WG. Does not approve specification text on the WG's behalf. | WG practice **[TO CONFIRM]** |
+| **Steering Committee (SC)** | Governs the Project. Approves binding policies and procedures, Working Group Charters and changes to them. Gives Final Approval of deliverables. Hears procedural appeals from WG Participants. Approves any submission to another standards body. | [Project Charter §6](membership-agreement.md#pc-6), [§9](membership-agreement.md#pc-9); [Appendix A §3.2](membership-agreement.md#app-a-3-2), [§4.3](membership-agreement.md#app-a-4-3), [§4.5](membership-agreement.md#app-a-4-5) |
+| **Working Group (WG)** | Develops deliverables within its Scope. Approves the baseline (Draft Deliverable) and the WG Approved Deliverable. MUST have at least 2 Participants. | [Working Group Charter](membership-agreement.md#working-group-charter); [Appendix A §2](membership-agreement.md#app-a-2), [§4.1](membership-agreement.md#app-a-4-1), [§4.2](membership-agreement.md#app-a-4-2) |
+| **Task force or ad hoc group** | Set up by a WG to work on a defined question. Prepares material and recommendations, which it brings to the WG as a contribution. MUST NOT approve specification text on the WG's behalf. | Working practice **[TO CONFIRM]** |
 
 ## Roles
 
-Each role's full responsibilities are set out in [Roles and Responsibilities](../roles/index.md). In summary:
-
-| Role | Responsibilities | Does not |
+| Role | Summary | Details |
 | --- | --- | --- |
-| **WG Chair** (and Vice Chair) | Issues meeting notices and calls votes ([App. A §3.3](membership-agreement.md#app-a-3-3)). Sets and circulates the agenda. Judges consensus ([Project Charter §22.5](membership-agreement.md#pc-22-5)). Makes sure every on-time contribution is heard. Records decisions. Merges approved changes. Reports to the SC. Acts impartially. | Decide content alone. Drop agenda items without saying so. |
-| **Editor** (and co-editor) | Maintains the working draft of one specification. Prepares the text for discussion. Triages issues and comments. Implements WG decisions faithfully. Makes editorial corrections. | Make substantive changes without a WG decision. Replace the baseline with a new draft. Disposition another member's substantive contribution outside the meeting. See [Editors](../contributions/editors.md). |
-| **Contributor** (any WG Participant) | Submits contributions against the baseline, by the deadline. Presents them. Responds to comments. Confirms they have the right to contribute the material ([Project Charter §10](membership-agreement.md#pc-10)). | Expect a decision on material others have not had time to read. |
-| **Participant** | Reads contributions before meetings. Comments on the GitHub issue. Takes part in consensus. Raises objections openly and explains them. | Hold objections back until after a decision. |
-| **Task force lead** | Runs the task force, reports its recommendations to the WG as a contribution. | Present a task force recommendation as a WG decision. |
-| **Repository administrator** | Maintains repositories, templates, labels and automation. Helps participants use GitHub. | Take content or approval decisions. |
-| **Project Chairperson** | Presents WG Approved Deliverables to the SC and publishes Final Deliverables ([App. A §4.3](membership-agreement.md#app-a-4-3), §4.4). May delegate. | |
+| Steering Committee and Project Chairperson | Governance, Final Approval, publication, appeals | [Steering Committee](../roles/steering-committee.md) |
+| WG Chair | Notice, agenda, consensus assessment, decision records, merges | [WG Chair](../roles/wg-chair.md) |
+| WG Vice Chair | Deputises for the Chair and shares the workload | [WG Vice Chair](../roles/vice-chair.md) |
+| Task Force Lead | Runs a task force and reports its output to the WG | [Task Force Leads](../roles/task-force-leads.md) |
+| Editor | Maintains a specification's text and implements WG decisions | [Editors](../roles/editors.md) |
+| Contributor / Participant | Submits and reviews contributions, takes part in decisions | [Contributors and Participants](../roles/contributors.md) |
+| Repository Administrator | Maintains repositories, forms, labels and automation | [Repository Administrator](../roles/repository-administrator.md) |
 
-## Who can take part, and who votes
+The [responsibility matrix](../roles/index.md#who-does-what) shows who is responsible, accountable, consulted and informed for each activity.
 
-| Membership level | Take part in the WG | Vote in a Supermajority Vote |
+## Participation and voting
+
+| Membership level | Participates in the WG | Votes in a Supermajority Vote |
 | --- | --- | --- |
 | Steering Member | Yes | Yes, if an Active Voting Member |
 | General Member | Yes | Yes, if an Active Voting Member |
 | Contributor Member | Only in WGs the SC designates | No |
-| Non-member | Only if the WG approves, after signing the [Non-Member Agreement](membership-agreement.md#appendix-c-non-member-agreement) | No |
+| Non-member | Only with WG Approval, after signing the [Non-Member Agreement](membership-agreement.md#appendix-c-non-member-agreement) | No |
 
-- Nobody participates before **Joining** the WG, by making a Contribution or adding their name to the WG's member list ([App. A §2](membership-agreement.md#app-a-2); [Project Charter §22.9](membership-agreement.md#pc-22-9)).
-- An **Active Voting Member** is a Steering or General Member that, in the last 3 months, attended or took part in at least 1 meeting, 1 electronic vote or 1 consensus decision, or proposed a Contribution ([Project Charter §22.1](membership-agreement.md#pc-22-1)). This is why [attendance is recorded](../meetings/minutes.md) at every meeting.
-- **One Member, one vote.** A Member and its Affiliates have one vote, however many people attend.
-- Everyone in the WG, whatever their level, can make contributions, comment and object. Consensus is not a vote: the Chair weighs the views of all participants.
+Sources: [Project Charter §5](membership-agreement.md#pc-5), [Working Group Charter](membership-agreement.md#wgc-non-member).
 
-## Chairs and editors are chosen by the WG
+- **Joining.** No one participates before their Member **Joins** the WG, by making a Contribution or adding its name to the WG's member list ([Appendix A §2](membership-agreement.md#app-a-2); [Project Charter §22.9](membership-agreement.md#pc-22-9)).
+- **Active Voting Member.** A Steering or General Member that, in the last 3 months, attended or took part in at least 1 meeting, 1 electronic vote or 1 Consensus decision, or proposed a Contribution ([Project Charter §22.1](membership-agreement.md#pc-22-1)). This is why [attendance is recorded](../meetings/minutes.md#what-the-minutes-record) at every meeting.
+- **One Member, one vote.** A Member and its Affiliates have one vote, however many representatives attend.
+- **Consensus is not a vote.** Every participant, whatever their membership level, can contribute, comment and object, and the Chair weighs all views when assessing Consensus. See [Decision-making](decision-making.md).
 
-- Each WG designates a Chair and may select a new one with WG Approval ([App. A §1](membership-agreement.md#app-a-1)).
-- Editors are designated by the WG for each specification. A change of editor is a WG decision, recorded in the minutes. **[TO CONFIRM]**
-- Current Chairs and editors for the core specifications are listed in the `core-specifications` repository (`README.md` and `docs/roles-and-contacts.md`).
+## Appointments
+
+| Role | Appointed by | Source |
+| --- | --- | --- |
+| WG Chair | The WG; replaced with WG Approval | [Appendix A §1](membership-agreement.md#app-a-1) |
+| Vice Chair, Task Force Lead, Editor | The WG, by decision recorded in the minutes | Working practice **[TO CONFIRM]** |
+| Project Chairperson | The Steering Committee | [Project Charter §6.2](membership-agreement.md#pc-6-2) |
+
+Current office holders for the core specifications are listed in the `core-specifications` repository (`README.md` and `docs/roles-and-contacts.md`).

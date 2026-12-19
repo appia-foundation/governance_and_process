@@ -3,7 +3,7 @@ sidebar_position: 6
 title: Comment Resolution Table
 ---
 
-Use for a formal review of a whole draft, for example before WG approval. Keep it as a spreadsheet or a Markdown table in the repository, and circulate it with the revised draft.
+Use for a formal review of a whole draft, for example before WG approval. Keep it as a spreadsheet or a Markdown table in the repository, and circulate it with the revised draft. The columns follow the ISO commenting template ("Template for comments and secretariat observations"); see ISO's [commenting template guidelines](https://helpdesk-docs.iso.org/article/299-commenting-template-guidelines). The process is described in [Review and disposition](../contributions/review-and-disposition.md#comment-resolution-for-formal-reviews).
 
 ## Columns
 

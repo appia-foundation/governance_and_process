@@ -116,7 +116,7 @@ export const STEPS = [
       'Editorial tidy-ups are fine. Any substantive change goes back to the WG.',
     ],
     links: [
-      {label: 'What editors may and may not do', to: `${C}/editors`},
+      {label: 'What editors may and may not do', to: '/docs/roles/editors'},
     ],
   },
   {

@@ -13,7 +13,7 @@ No, not until the WG agrees. A new draft from the editors is a contribution like
 
 ### My contribution was discussed by the editors before I could present it. Is that allowed?
 
-Editors can and should look at contributions in advance, and may recommend an outcome. But their analysis goes on the issue, before the meeting, so you can respond, and the decision is taken by the WG after you have presented. Editors do not disposition a member's substantive contribution among themselves. See [Editors](../contributions/editors.md).
+Editors can and should look at contributions in advance, and may recommend an outcome. But their analysis goes on the issue, before the meeting, so you can respond, and the decision is taken by the WG after you have presented. Editors do not disposition a member's substantive contribution among themselves. See [Editors](../roles/editors.md).
 
 ### Who decides which text is the baseline?
 
@@ -61,7 +61,7 @@ No. A show of hands or a poll helps the Chair understand the room. A formal vote
 
 ### Can I appeal a decision?
 
-Yes, on procedural grounds only (for example notice, the agenda, or not being heard), in writing to the Steering Committee within 30 days ([Charter App. A §3.2](../governance/membership-agreement.md#app-a-3-2)). A technical disagreement is handled by a new contribution, not an appeal.
+Yes, on procedural grounds only (for example notice, the agenda, or not being heard), in writing to the Steering Committee within 30 days ([Appendix A §3.2](../governance/membership-agreement.md#app-a-3-2)). A technical disagreement is handled by a new contribution, not an appeal.
 
 ### Does this apply to task forces?
 

@@ -36,9 +36,9 @@ Specification repositories are **private** until the Project decides to make the
 
 ## New to GitHub?
 
-You do not need to install anything; everything can be done in the browser.
+Every task can be done in the browser; no local tooling is required.
 
-- **Step by step:** the [Step-by-step GitHub guide](how-to.md) shows the clicks to raise an issue from a template, comment, propose a change to the baseline text, and review a pull request, with a section for editors.
+- **Quick reference:** the [GitHub quick reference](how-to.md) gives the UI paths to raise an issue from a form, comment, propose a change to the baseline text and review a pull request, with sections for editors and Chairs.
 - **GitHub's own tutorial:** [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) takes about 15 minutes and covers branches, commits and pull requests.
 - **Notifications:** click **Watch**, then **Participating and @mentions**.
 - **Not comfortable with GitHub yet?** Raise a Review comment issue, or ask an editor to raise one for you, and comment there.

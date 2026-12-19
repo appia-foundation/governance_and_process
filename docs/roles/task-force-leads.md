@@ -39,7 +39,9 @@ Task Force Leads follow the same process as the WG Chair, for their task force:
 - Bring the task force's output to the WG **as a contribution**, by the WG's contribution deadline, with a summary of what was agreed and any points on which the task force did not agree.
 - Raise anything that affects a Core Specification as a cross-spec issue, so the specification editors are involved.
 
-## What a Task Force Lead may not do
+## Limits
+
+A Task Force Lead MUST NOT:
 
 - Take decisions on the WG's behalf, or present a task force recommendation as a WG decision.
 - Change a Core Specification directly: changes go through the specification's editors and the WG.

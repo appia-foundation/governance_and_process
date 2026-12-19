@@ -13,11 +13,12 @@ The site uses the same Docusaurus setup and look as [Membership-Support](https:/
 | Path | Contents |
 | --- | --- |
 | `src/pages/index.js` | Home page: hero, section cards, situations, contribution lifecycle and meeting cycle |
-| `docs/getting-started.md` | The ten rules and where they come from |
-| `docs/governance/` | Roles and structure, decision-making, the baseline and approval path |
-| `docs/contributions/` | Overview, submitting, review and disposition, editors |
+| `docs/getting-started.md` | Conventions (BCP 14 key words), the rules, reading path, and where the rules come from |
+| `docs/governance/` | Governance structure, decision-making, the baseline and approval path, reviews and votes in GitHub issues, the full Membership Agreement Package |
+| `docs/roles/` | Roles and responsibilities: responsibility matrix and one page per role |
+| `docs/contributions/` | Overview, submitting, review and disposition |
 | `docs/meetings/` | Meeting cycle, agenda, running the meeting, minutes |
-| `docs/github/` | Where things live; issues, labels and branches |
+| `docs/github/` | Where things live; GitHub quick reference; issues, labels and branches |
 | `docs/templates/` | Agenda, minutes, contribution (including an issue form), comment resolution table, emails |
 | `docs/reference/` | FAQ, sources and rule map, glossary, points to confirm |
 | `src/components/ContributionFlow/steps.js` | The nine contribution steps shown on the home page |
@@ -35,6 +36,10 @@ npm run build   # static output in build/
 
 Broken internal links fail the build.
 
+## Link checking
+
+`.github/workflows/links.yml` builds the site and checks every internal link, anchor and external link with lychee, on each push to `main`, weekly, and on demand from the Actions tab. Private Appia repositories, and sites that block automated checkers (iso.org, github.com/signup), are excluded.
+
 ## Publishing
 
 Every push to `main` builds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`. In the repository settings, under Pages, set the source to **GitHub Actions**. The site is then at https://appia-foundation.github.io/governance_and_process/.
@@ -43,7 +48,8 @@ GitHub Pages is only available for a private repository on a paid GitHub plan. W
 
 ## Conventions
 
-- British English and UK date formats (for example, 19 December 2026).
+- British English and UK date formats (for example, 19 December 2026). Meeting times in UTC.
+- Requirement key words (MUST, SHOULD, MAY) follow BCP 14 (RFC 2119, RFC 8174) when in capitals.
 - Roles, not names: do not add the names of individual participants to these pages.
 - Clause references are to the non-executable preview of the agreement package (JDF v6.0, Appia 1.0). The executed documents control.
 - The draft banner is added by `src/theme/DocItem/Content/index.js`. Remove it there when the WG adopts the guide.

@@ -32,7 +32,9 @@ The Repository Administrator looks after the GitHub organisation and its reposit
 - Help participants use GitHub: access problems, training for editors and task force leads, and the practice repository.
 - Answer General question issues about the tools.
 
-## What the Repository Administrator may not do
+## Limits
+
+The Repository Administrator MUST NOT:
 
 - Merge content into `dev` or `main`, unless acting on a recorded WG or Steering Committee decision at a Chair's request.
 - Change a repository's visibility, or publish material, without a Project decision.

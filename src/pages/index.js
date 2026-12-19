@@ -12,10 +12,10 @@ import styles from './index.module.css';
 const SITUATIONS = [
   { icon: '📝', accent: 'navy', title: 'I want to propose a change to a specification', cta: 'Raise a contribution against the baseline', to: '/docs/contributions/submitting' },
   { icon: '📅', accent: 'blue', title: 'I am chairing a meeting next week', cta: 'Build and circulate the agenda', to: '/docs/meetings/agenda' },
-  { icon: '✏️', accent: 'teal', title: 'I am an editor with contributions and comments to handle', cta: 'What editors may and may not do', to: '/docs/contributions/editors' },
+  { icon: '✏️', accent: 'teal', title: 'I am an editor with contributions and comments to handle', cta: 'What editors may and may not do', to: '/docs/roles/editors' },
   { icon: '⚖️', accent: 'amber', title: 'There are two competing drafts for the same text', cta: 'Agree the baseline first', to: '/docs/governance/baseline' },
   { icon: '🙋', accent: 'navy', title: 'I think the process was not followed', cta: 'Raise it, then appeal if needed', to: '/docs/governance/decision-making#if-you-think-the-process-was-not-followed' },
-  { icon: '🧭', accent: 'teal', title: 'I have never used GitHub', cta: 'Step-by-step clicks for issues and edits', to: '/docs/github/how-to' },
+  { icon: '🧭', accent: 'teal', title: 'I am new to GitHub\'s web workflow', cta: 'GitHub quick reference for issues and edits', to: '/docs/github/how-to' },
   { icon: '📋', accent: 'blue', title: 'I need a template', cta: 'Agenda, minutes, contribution, emails', to: '/docs/templates' },
 ];
 
@@ -25,7 +25,7 @@ const SECTIONS = [
   { title: 'Roles and responsibilities', description: 'What the Chair, Vice Chair, task force leads, editors and contributors each do.', to: '/docs/roles' },
   { title: 'Contributions', description: 'How to submit, how contributions are reviewed, and how comments are dispositioned.', to: '/docs/contributions/overview' },
   { title: 'Meetings', description: 'The meeting cycle, setting the agenda, running the meeting and taking minutes.', to: '/docs/meetings/cycle' },
-  { title: 'Working in GitHub', description: 'Step-by-step clicks for issues, edits and pull requests, plus where things live.', to: '/docs/github/how-to' },
+  { title: 'Working in GitHub', description: 'Quick reference for issues, edits and pull requests, plus where things live.', to: '/docs/github/how-to' },
   { title: 'Templates', description: 'Copy-ready agenda, minutes, contribution, comment resolution and email templates.', to: '/docs/templates' },
   { title: 'FAQ', description: 'Short answers to the questions that come up most.', to: '/docs/reference/faq' },
   { title: 'Sources', description: 'Which rule comes from the Charter, and how other standards bodies do it.', to: '/docs/reference/sources' },

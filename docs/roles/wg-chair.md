@@ -81,7 +81,9 @@ See [Reviews and votes in GitHub issues](../governance/review-issues.md).
 - **Be transparent.** Discuss substance on the GitHub issue or in the meeting, not one-to-one.
 - **Be consistent.** Apply the same deadlines and rules to everyone, including the editors and yourself.
 
-## What the Chair may not do
+## Limits
+
+The Chair MUST NOT:
 
 - Decide the content of a specification alone.
 - Overrule a sustained objection outside the WG.

@@ -1,16 +1,16 @@
 ---
 sidebar_position: 2
-title: Step-by-step GitHub Guide
+title: GitHub Quick Reference
 ---
 
 ## In short
 
-Everything you need to take part can be done in your web browser. You do not need to install anything or know any code. This page shows the clicks for the things you will do most: raise an issue, comment, propose a change to the baseline text, and review a change.
+Every participation task can be completed in GitHub's web interface; no local tooling is required. This page gives the exact UI paths for the operations used in Appia's process: raising an issue from a form, commenting, responding to a review or vote, proposing a change to the baseline, and reviewing a pull request, plus the operations editors and Chairs need. Participants who already use `git` and GitHub locally can use their usual workflow; the branch and approval rules in [Issues, labels and branches](workflow.md) still apply.
 
-**New to GitHub?** Start with GitHub's own 15-minute tutorial, [Hello World](https://docs.github.com/en/get-started/using-github/hello-world). It walks you through the same ideas used here (branch, commit, pull request) in a practice repository of your own.
+If GitHub's collaboration model is unfamiliar, GitHub's 15-minute [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) tutorial covers the same concepts (branch, commit, pull request) in a sandbox repository.
 
 :::tip Button names change
-GitHub updates its screens from time to time, so a button may look slightly different from the description here. If you cannot find something, the links at the end of each section go to GitHub's own help page for that task.
+GitHub revises its UI periodically, so labels may differ slightly from those given here. Each section links to GitHub's own documentation for that task.
 :::
 
 ## Before you start
@@ -18,16 +18,16 @@ GitHub updates its screens from time to time, so a button may look slightly diff
 1. **Create a GitHub account** if you do not have one, at [github.com/signup](https://github.com/signup). Use your work email.
 2. **Ask for access.** Send your GitHub username to the repository administrator, who will add you to the right team. You will get an email invitation: accept it.
 3. **Set your notifications** so you are not flooded. Open the repository, click **Watch** (top right), and choose **Participating and @mentions**.
-4. **Practise** if you want to, in a repository of your own (see Hello World above) or in an Appia practice repository if there is one.
+4. **Practise** (optional) in a repository of your own, or in the Appia sandbox repository.
 
-## Words you will see
+## Terminology
 
-| Word | What it means here |
+| Term | Meaning in this process |
 | --- | --- |
-| **Repository** ("repo") | The project folder on GitHub. It holds the specification text, the issues and the history of every change. |
+| **Repository** ("repo") | The version-controlled project: specification source, issues and full change history. |
 | **Issue** | A numbered page for one topic: a contribution, a comment, a question or a request. Everyone can see it and comment on it. |
-| **Template** | A ready-made form you fill in when you open an issue, so nothing important is missed. |
-| **Branch** | A separate copy of the text where changes are made without affecting the agreed text. Each specification has its own working branch. |
+| **Issue form** | A structured template used when opening an issue; its fields drive labels and assignment. |
+| **Branch** | An independent line of development. Each specification has a working branch; `dev` holds approved text and `main` releases. |
 | **Baseline** | The version of the text the Working Group has agreed to work from. See [The baseline](../governance/baseline.md). |
 | **Commit** | A saved change, with a short message saying what changed and why. |
 | **Pull request** ("PR") | A proposal to move changes from one branch into another. It shows exactly what would change, line by line, and people can comment on it before anything is accepted. |
@@ -119,7 +119,7 @@ GitHub help: [Pull request reviews](https://docs.github.com/en/pull-requests/ref
 
 ## For editors
 
-Editors do everything above, plus the following. See also [what editors may and may not do](../contributions/editors.md).
+Editors do everything above, plus the following. See also [what editors may and may not do](../roles/editors.md).
 
 ### Edit your specification's working draft
 

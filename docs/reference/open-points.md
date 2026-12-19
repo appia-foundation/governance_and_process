@@ -26,7 +26,7 @@ These are the proposals in this guide that need a WG decision before it is adopt
 | 2 | Draft agenda at the deadline; final agenda **2 working days** before | [Meeting cycle](../meetings/cycle.md) |
 | 3 | Late items for information only, unless the WG agrees at the start of the meeting and nobody asks for more time | [Submitting](../contributions/submitting.md) |
 | 4 | Draft minutes within **2 working days**; approved at the next meeting | [Minutes](../meetings/minutes.md) |
-| 5 | Editors' role as set out, including that a new editors' draft is a contribution | [Editors](../contributions/editors.md) |
+| 5 | Editors' role as set out, including that a new editors' draft is a contribution | [Editors](../roles/editors.md) |
 | 6 | Outcomes for contributions and comments, each with a reason | [Review and disposition](../contributions/review-and-disposition.md) |
 | 7 | Call for consensus on GitHub with a **7-day** review period | [Decision-making](../governance/decision-making.md) |
 | 8 | Contribution, Review and Vote issue forms and labels: **done in `core-specifications`** (#57, streamlined in #58). Contribution form for `TF-Conformity-Assessment` in its PR #15 | [Contribution template](../templates/contribution.md) |

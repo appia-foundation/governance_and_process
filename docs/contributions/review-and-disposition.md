@@ -16,28 +16,28 @@ import QuickGuide from '@site/src/components/QuickGuide';
     {text: 'The Chair proposes an outcome and checks for consensus.'},
     {text: 'The outcome and reason are recorded in the minutes and on the issue, with a status label.'},
   ]}
-  next={{label: 'What editors may and may not do', to: '/docs/contributions/editors'}}
+  next={{label: 'What editors may and may not do', to: '/docs/roles/editors'}}
 />
 
 ## Before the meeting
 
-- **Comment on the issue.** Questions, concerns and support go on the GitHub issue, so the contributor and everyone else can see them and respond. Side conversations are fine for understanding a proposal, but anything that should influence the decision is put on the issue.
-- **Editors' analysis.** Editors may analyse a contribution and recommend an outcome. They post that analysis on the issue before the meeting, so the contributor can respond. Their recommendation is input to the WG, not a decision.
-- **Comments made in a shared document** (for example Google Docs comments on a linked draft) are summarised on the issue before the meeting, by the commenter or the editors, so they are on the record.
-- **Spot overlaps early.** If two contributions change the same text, the editors link them and tell the Chair, so they can be taken together.
+- **Comment on the issue.** Questions, concerns and support MUST be posted on the GitHub issue, so the contributor and everyone else can see and respond to them. Side conversations MAY be used to understand a proposal, but anything intended to influence the decision MUST be put on the issue.
+- **Editors' analysis.** Editors MAY analyse a contribution and recommend an outcome. They MUST post that analysis on the issue before the meeting, so the contributor can respond. The recommendation is input to the WG, not a decision. See [Editors](../roles/editors.md).
+- **Comments made in a shared document** (for example Google Docs comments on a linked draft) MUST be summarised on the issue before the meeting, by the commenter or the editors, so they are on the record.
+- **Identify overlaps early.** If two contributions change the same text, the editors link them and notify the Chair, so they are taken together.
 
 ## In the meeting
 
-1. **The contributor presents**, briefly: what, why, and the proposed text. Participants are assumed to have read it.
+1. **The contributor presents**, briefly: what, why, and the proposed text. Participants are expected to have read it.
 2. **Questions and discussion.** The editors give their analysis. The contributor responds.
 3. **The Chair proposes an outcome** and asks for objections. See [Decision-making](../governance/decision-making.md).
 4. **The Chair states the decision** in words that can be minuted, including any conditions ("agreed, subject to the editors aligning terminology with clause 3").
 
-Contributions on the same subject are taken together where possible. The Chair makes sure progress is not held up by a contribution or contributor that is not available, for example by deferring that item rather than the whole topic.
+Contributions on the same subject SHOULD be taken together. The Chair SHOULD ensure progress is not held up by a contribution or contributor that is unavailable, for example by deferring that item rather than the whole topic.
 
 ## Outcomes
 
-Every contribution and every review comment gets one of these outcomes. Each is recorded with a reason.
+Every contribution and every review comment MUST receive one of these outcomes, recorded with a reason.
 
 | Outcome | Meaning | GitHub label |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Every contribution and every review comment gets one of these outcomes. Each is 
 | **Deferred** | Not considered or not concluded at this meeting. Carried to a named later meeting. | `status:needs-wg-decision` |
 | **Noted** | A discussion paper or information item. No decision needed. | closed, or `question` |
 
-"Not agreed" always has a reason that the contributor can understand and respond to. "Out of scope", "conflicts with clause 4.2 as agreed on 12 January", and "insufficient support; objections from three members on testability" are reasons. "The editors preferred a different approach" is not, unless the WG agreed it.
+"Not agreed" MUST carry a reason the contributor can understand and respond to. "Out of scope", "conflicts with clause 4.2 as agreed on 12 January", and "insufficient support; objections from three members on testability" are reasons. "The editors preferred a different approach" is not, unless the WG agreed it.
 
 ## Competing proposals
 
@@ -59,24 +59,24 @@ When two or more contributions, or a contribution and an editors' draft, propose
 2. **Each author presents** on an equal footing, with equal time.
 3. **Identify what they agree on** and what really differs. Often the differences are smaller than they look.
 4. **The WG chooses**: one of them, one with parts of another, a merge done by named people, or a structure first and text later.
-5. **If there is no consensus**, the Chair may set up a short task force with the authors to produce a merged proposal, give it more time, or, as a last resort, put the alternatives to a Supermajority Vote ("Shall the WG adopt contribution #A as the baseline for clause 5?").
+5. **If there is no Consensus**, the Chair MAY set up a short task force with the authors to produce a merged proposal, give it more time, or, as a last resort, put the alternatives to a Supermajority Vote ("Shall the WG adopt contribution #A as the baseline for clause 5?").
 
 Which text becomes the baseline is a WG decision. See [The baseline](../governance/baseline.md).
 
 ## Comment resolution for formal reviews
 
-For a formal review of a whole draft (for example before WG approval), use a **comment resolution table** instead of one issue per comment, as ISO and other standards bodies do:
+For a formal review of a whole draft (for example before WG approval), a **comment resolution table** SHOULD be used instead of one issue per comment. Its columns follow the ISO [commenting template](https://helpdesk-docs.iso.org/article/299-commenting-template-guidelines) ("Template for comments and secretariat observations"), which participants from national bodies will recognise:
 
 - Each comment has an ID, the commenter, clause, type (technical, editorial, general), comment and proposed change.
 - The editors propose a resolution for each: accepted, accepted in principle (with how), not accepted (with reason).
-- Technical comments are resolved by the WG. Editorial comments can be resolved by the editors, and are visible in the table so anyone can object.
+- Technical and general comments MUST be resolved by the WG. Editorial comments MAY be resolved by the editors, and remain visible in the table so anyone can object.
 - The completed table is circulated with the revised draft and kept with the minutes.
 
 A template is on [Comment resolution](../templates/comment-resolution.md).
 
 ## Afterwards
 
-- The Chair records the decision on the issue (outcome, reason, date, link to minutes) and sets the label.
-- For accepted contributions, the editors open a pull request that says "Implements #NN" and ask the contributor to check it reflects the decision.
+- The Chair records the decision on the issue (outcome, reason, date, link to minutes) and sets the [status label](../github/workflow.md#issue-status).
+- For accepted contributions, the editors open a pull request that references the issue ("Implements #NN") and ask the contributor to confirm it reflects the decision.
 - The issue is closed when the pull request is merged into the working draft, or with the outcome if not accepted.
 - **Comments carry forward.** When a contribution is revised or merged with another, or the text is restructured, comments already made on it are carried forward and answered, not lost. A restructured draft shows where earlier accepted changes and open contributions ended up (see [The baseline](../governance/baseline.md#a-new-draft-from-the-editors)).

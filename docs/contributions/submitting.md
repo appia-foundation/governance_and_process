@@ -22,11 +22,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## Where to submit
 
-**In the GitHub repository for the specification, as an issue.** For the core specifications that is the `appia-foundation/core-specifications` repository.
+**In the GitHub repository for the specification, as an issue.** For the core specifications that is `appia-foundation/core-specifications`; for a task force, the task force's repository (for example `appia-foundation/TF-Conformity-Assessment`).
 
-- Use the **Contribution** issue form. Choose **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to Working Group members for review. The form is live in `core-specifications`.
-- Put the material in the issue, in a linked pull request, or in an attached document (Markdown, Word or PDF). A pull request against the spec branch is best for text changes, because the change is exact and reviewable line by line.
-- Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record. A document shared only on a drive or by email, with no issue, is not on the record and is not a contribution for the meeting.
+- Contributions MUST use the **Contribution** issue form. Select **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to members for review. See the [GitHub quick reference](../github/how-to.md#raise-an-issue-using-a-template).
+- The material MAY be in the issue, in a linked pull request, or in an attached or linked document (Markdown, Word, PDF or Google Doc). For text changes a pull request against the specification branch is RECOMMENDED, because the change is exact and reviewable line by line.
+- Announce it to the WG list with a link. The contribution itself MUST NOT be sent only by email or to individuals: email is for notification, the repository is the record. A document shared only on a drive or by email, with no issue, is not on the record and is not a contribution for the meeting.
 
 ## What to include
 
@@ -53,24 +53,24 @@ By submitting, you confirm you have the right to contribute the material ([Proje
 | Contribution submitted **after the deadline** | Taken as a late item, for information only | |
 | **In-person meeting** | Contributions by **14 calendar days** before the meeting | **[TO CONFIRM]** |
 
-Times are 23:59 in the Chair's time zone unless the meeting notice says otherwise. Meeting notices give the deadline as a date and time with the time zone.
+Meeting notices MUST state the deadline as a date and time in UTC. If no time is stated, the deadline is 23:59 UTC on the deadline date. See [The meeting cycle](../meetings/cycle.md).
 
 ### Late contributions
 
 A contribution submitted after the deadline:
 
-- Is listed on the agenda as a **late item**, for presentation and discussion only.
-- Is **not decided** at that meeting, unless the WG agrees at the start of the meeting that it may be (no objection from any participant). Any participant can ask for more time to review, and that request is granted.
+- MUST be listed on the agenda as a **late item**, for presentation and discussion only.
+- MUST NOT be decided at that meeting unless the WG agrees, at the start of the meeting and with no participant objecting, that it may be. A request from any participant for more review time MUST be granted.
 - Otherwise rolls to the next meeting, where it counts as on time.
 
-This is why an on-time contribution cannot simply be overtaken by a late draft presented in the meeting.
+This prevents an on-time contribution being displaced by a late draft presented in the meeting.
 
 ## Size and form
 
-- **One topic per contribution.** Several unrelated changes should be separate contributions, so each can be decided on its merits.
-- **Show the change.** Use a pull request, tracked changes, or a "current text / proposed text" table, against the stated baseline.
-- **Long or restructuring proposals** include a short summary and a mapping from the current structure to the new one.
+- **One topic per contribution.** Unrelated changes SHOULD be separate contributions, so each can be decided on its merits.
+- **Show the delta.** Use a pull request, tracked changes, or a "current text / proposed text" table, against the stated baseline.
+- **Restructuring proposals** MUST include a summary and a mapping from the current structure to the proposed one.
 
 ## Withdrawing or revising
 
-You can revise or withdraw your contribution at any time before the decision, by commenting on the issue. A revision says what changed since the last version. After the WG has decided, a new proposal on the same text is a new contribution.
+A contributor MAY revise or withdraw a contribution at any time before the decision, by commenting on the issue. A revision MUST state what changed since the previous version. After the WG has decided, a new proposal on the same text is a new contribution.
