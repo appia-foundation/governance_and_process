@@ -17,6 +17,8 @@ The Steering Committee governs the Project. Working Groups develop the specifica
 
 ## Roles
 
+Each role's full responsibilities are set out in [Roles and Responsibilities](../roles/index.md). In summary:
+
 | Role | Responsibilities | Does not |
 | --- | --- | --- |
 | **WG Chair** (and Vice Chair) | Issues meeting notices and calls votes ([App. A §3.3](membership-agreement.md#app-a-3-3)). Sets and circulates the agenda. Judges consensus ([Project Charter §22.5](membership-agreement.md#pc-22-5)). Makes sure every on-time contribution is heard. Records decisions. Merges approved changes. Reports to the SC. Acts impartially. | Decide content alone. Drop agenda items without saying so. |

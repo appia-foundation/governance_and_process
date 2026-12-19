@@ -22,6 +22,7 @@ const SITUATIONS = [
 const SECTIONS = [
   { title: 'Getting started', description: 'The rules every participant should know, and where they come from.', to: '/docs/getting-started' },
   { title: 'Governance', description: 'Who does what, how decisions are made, and what the baseline is.', to: '/docs/governance/structure' },
+  { title: 'Roles and responsibilities', description: 'What the Chair, Vice Chair, task force leads, editors and contributors each do.', to: '/docs/roles' },
   { title: 'Contributions', description: 'How to submit, how contributions are reviewed, and how comments are dispositioned.', to: '/docs/contributions/overview' },
   { title: 'Meetings', description: 'The meeting cycle, setting the agenda, running the meeting and taking minutes.', to: '/docs/meetings/cycle' },
   { title: 'Working in GitHub', description: 'Step-by-step clicks for issues, edits and pull requests, plus where things live.', to: '/docs/github/how-to' },

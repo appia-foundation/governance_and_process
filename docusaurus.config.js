@@ -64,6 +64,7 @@ const config = {
             title: 'Guide',
             items: [
               { label: 'Getting started', to: '/docs/getting-started' },
+              { label: 'Roles and responsibilities', to: '/docs/roles' },
               { label: 'Contributions', to: '/docs/contributions/overview' },
               { label: 'Meetings', to: '/docs/meetings/cycle' },
               { label: 'Membership Agreement Package', to: '/docs/governance/membership-agreement' },
