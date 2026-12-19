@@ -26,7 +26,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 - Use the **Contribution** issue form. Choose **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to Working Group members for review. The form is live in `core-specifications`.
 - Put the material in the issue, in a linked pull request, or in an attached document (Markdown, Word or PDF). A pull request against the spec branch is best for text changes, because the change is exact and reviewable line by line.
-- Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record.
+- Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record. A document shared only on a drive or by email, with no issue, is not on the record and is not a contribution for the meeting.
 
 ## What to include
 

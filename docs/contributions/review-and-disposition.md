@@ -23,6 +23,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 - **Comment on the issue.** Questions, concerns and support go on the GitHub issue, so the contributor and everyone else can see them and respond. Side conversations are fine for understanding a proposal, but anything that should influence the decision is put on the issue.
 - **Editors' analysis.** Editors may analyse a contribution and recommend an outcome. They post that analysis on the issue before the meeting, so the contributor can respond. Their recommendation is input to the WG, not a decision.
+- **Comments made in a shared document** (for example Google Docs comments on a linked draft) are summarised on the issue before the meeting, by the commenter or the editors, so they are on the record.
 - **Spot overlaps early.** If two contributions change the same text, the editors link them and tell the Chair, so they can be taken together.
 
 ## In the meeting
@@ -78,3 +79,4 @@ A template is on [Comment resolution](../templates/comment-resolution.md).
 - The Chair records the decision on the issue (outcome, reason, date, link to minutes) and sets the label.
 - For accepted contributions, the editors open a pull request that says "Implements #NN" and ask the contributor to check it reflects the decision.
 - The issue is closed when the pull request is merged into the working draft, or with the outcome if not accepted.
+- **Comments carry forward.** When a contribution is revised or merged with another, or the text is restructured, comments already made on it are carried forward and answered, not lost. A restructured draft shows where earlier accepted changes and open contributions ended up (see [The baseline](../governance/baseline.md#a-new-draft-from-the-editors)).

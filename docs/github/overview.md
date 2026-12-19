@@ -14,6 +14,7 @@ The specification repository on GitHub is the record: contributions, comments, d
 | Propose a change, structure or draft | A **Contribution** issue, with a document or pull request | An email attachment to the list or to individuals |
 | Comment on a contribution | A comment on its **issue** | A private email to the editors |
 | Comment on specific text | A **Review comment** issue, or a review comment on the **pull request** | A marked-up copy sent by email |
+| Comment on a linked Word or Google document | Comment in the document if you like, but **summarise your comments on the issue** before the meeting | Comments that exist only in the document |
 | Ask a general question | A **General question** issue | |
 | Propose exact wording | A **pull request** against the spec branch, or suggested changes on an existing pull request | |
 | Ask the WG to approve a spec branch | A **Request WG approval** issue and pull request into `dev` (editors) | |

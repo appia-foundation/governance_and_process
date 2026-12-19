@@ -9,8 +9,6 @@ These are the proposals in this guide that need a WG decision before it is adopt
 
 ## Issue #56 points and where they are answered
 
-The short answer to each point is in the [Process note](../process-note.md).
-
 | Point raised in #56 | Answer in this guide |
 | --- | --- |
 | How contributions are submitted, and the deadline | [Submitting](../contributions/submitting.md): GitHub issue; 7 calendar days before the meeting |
