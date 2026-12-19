@@ -58,7 +58,8 @@ Detail: [Setting the agenda](meetings/agenda.md), [The meeting cycle](meetings/c
 ## 6. How and where feedback and comments are given
 
 - **In the repository**: comments on the contribution's issue, review comments on a pull request, or a Review comment issue for specific text. Everyone can see and respond to them, and they are kept with the contribution. **(Proposed)**
-- **Email is for notification**: "contribution #NN is ready for review", with a link. Contributions and substantive comments are not sent only by email or to individuals.
+- **Every review is hosted in a GitHub issue with a closing date.** Email is for notification only: it carries the link and the closing date, and asks for no replies. Comments sent by email are not considered.
+- **At the closing date the issue is locked**, so no further comments can be added. The WG Chair, or the task force lead, then responds to each comment on the issue and records the outcome. See [Reviews and votes in GitHub issues](governance/review-issues.md).
 - Comments written in a shared document (for example, Google Docs comments) are summarised on the issue before the meeting, so they are on the record.
 
 Detail: [Where things live](github/overview.md).
@@ -70,6 +71,6 @@ Detail: [Where things live](github/overview.md).
 3. Recorded outcomes with reasons; editors recommend and the WG decides.
 4. The WG decides and records the baseline; a new draft is a contribution until it is agreed.
 5. The Chair proposes the agenda and the WG adopts it, with changes made if nobody objects.
-6. Feedback in the repository; email for notification.
+6. Every review hosted in a GitHub issue with a closing date; email carries the link only; the issue is locked at the close and the Chair or lead responds to each comment.
 
 Once agreed, the note is linked from `CONTRIBUTING.md` in `core-specifications`, and issue #56 can be closed.

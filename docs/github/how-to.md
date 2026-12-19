@@ -61,6 +61,17 @@ GitHub help: [Creating an issue](https://docs.github.com/en/issues/tracking-your
 
 Keep comments on the issue rather than in email, so everyone sees the same discussion.
 
+### Respond to a review or vote
+
+When the Chair or a task force lead emails a link to a **Review** or **Vote** issue:
+
+1. Click the link and read the material it points to.
+2. Check the **closing date** at the top of the issue.
+3. Post your comment in the box at the bottom and click **Comment**. One comment per point, saying whether it is a comment or an objection. For a vote, post one comment: **[Member organisation]: Yes** or **[Member organisation]: No**.
+4. Do not reply to the email with your comment: only comments on the issue are considered.
+
+After the closing date the issue is **locked** and you can no longer comment. The Chair or lead then replies to each comment on the issue.
+
 ### Propose a change to the baseline text
 
 Use this when you want to suggest exact wording. You do not need to be an editor: GitHub keeps your change separate until the Working Group agrees it.
@@ -138,6 +149,16 @@ When approved work from other specifications has been merged, bring it into your
 - Open the issue and click the gear next to **Labels** on the right to change its status label.
 - Click the gear next to **Assignees** to assign it.
 - Record any WG decision in a comment, with the date and a link to the minutes.
+
+### Run a review or vote (Chairs and task force leads)
+
+1. **Issues** tab, **New issue**, choose the **Review** or **Electronic vote** template (or use the text on [Review and vote issues](../templates/review-issue.md)).
+2. Fill in the material, the question and the **closing date and time**. Click **Create**.
+3. Email the WG list with the link (emails E4 or E5).
+4. At the closing time, post the closing comment, then in the right-hand sidebar click **Lock conversation** and confirm. Participants can no longer comment; you still can.
+5. Reply to each comment, post the outcome, change the label, and click **Close issue**.
+
+GitHub help: [Locking conversations](https://docs.github.com/en/communities/moderating-comments-and-conversations/locking-conversations).
 
 ### Ask the WG to approve the working draft as the new baseline
 

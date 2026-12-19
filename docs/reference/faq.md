@@ -31,6 +31,14 @@ Not normally. It can be presented and discussed as a late item. It is decided at
 
 Put them on the GitHub issue or pull request. Email is fine to point people to something, but the repository is the record, and comments there can be seen and answered by everyone.
 
+### Can I send my comments by email instead?
+
+No. Every review is hosted in a GitHub issue, and only comments posted on the issue before the closing date are considered. If you cannot use GitHub, ask an editor or the Chair to post your comment for you, in your name, before the close.
+
+### Why can't I comment on the issue any more?
+
+The review period has closed and the issue has been locked. The Chair or task force lead is now responding to the comments received. If you have something new, raise it as a new issue or contribution.
+
 ### What if a decision is taken while I am away?
 
 Decisions taken at a properly announced meeting stand. That is why contributions and agendas go out a week ahead: comment on the issues in advance if you cannot attend. If there is new information the WG did not have, you can ask the Chair to reopen the decision.

@@ -18,7 +18,7 @@ If you are here because of `core-specifications` issue #56, start with the one-p
 - **WG Chairs and Vice Chairs**, who call meetings, set agendas, judge consensus and merge approved changes.
 - **The Steering Committee**, which gives Final Approval and hears appeals.
 
-## The ten rules
+## The rules
 
 1. **Everything starts from an agreed baseline.** The WG approves the text that work proceeds from. Once approved as a Draft Deliverable, it is "the basis for all going forward work" (Charter App. A §4.1). Contributions propose changes to that baseline. See [The baseline](governance/baseline.md).
 2. **A new draft is a contribution, whoever writes it.** A restructured or rewritten draft from the editors, a member or a task force is proposed to the WG like any other contribution. It does not replace the baseline until the WG agrees.
@@ -28,8 +28,9 @@ If you are here because of `core-specifications` issue #56, start with the one-p
 6. **Contributors present their own proposals.** Discussion and analysis of a contribution happen in front of the group, with the contributor able to respond. Editors can analyse a contribution, but not decide its fate among themselves.
 7. **Decisions are taken by the WG, not by individuals.** The Chair judges consensus: general agreement with no sustained opposition. Without consensus, a Supermajority Vote decides (Charter App. A §3.1). See [Decision-making](governance/decision-making.md).
 8. **Every comment gets a recorded disposition.** Accepted, accepted with changes, not accepted (with a reason) or deferred. See [Review and disposition](contributions/review-and-disposition.md).
-9. **If it is not recorded, it was not decided.** Decisions go in the minutes and on the GitHub issue. Draft minutes go out within 2 working days. **[TO CONFIRM]** See [Minutes](meetings/minutes.md).
-10. **Process concerns are raised openly and can be appealed.** Raise them with the Chair first. A formal appeal on procedural grounds goes in writing to the Steering Committee within 30 days (Charter App. A §3.2).
+9. **Every governance item lives in a GitHub issue.** Reviews, calls for consensus and votes are hosted in an issue with a closing date. Email only carries the link. At the close the issue is locked, and the Chair or task force lead responds to each comment. See [Reviews and votes in GitHub issues](governance/review-issues.md).
+10. **If it is not recorded, it was not decided.** Decisions go in the minutes and on the GitHub issue. Draft minutes go out within 2 working days. **[TO CONFIRM]** See [Minutes](meetings/minutes.md).
+11. **Process concerns are raised openly and can be appealed.** Raise them with the Chair first. A formal appeal on procedural grounds goes in writing to the Steering Committee within 30 days (Charter App. A §3.2).
 
 ## Where the rules come from
 

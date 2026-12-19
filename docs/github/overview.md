@@ -19,7 +19,8 @@ The specification repository on GitHub is the record: contributions, comments, d
 | Ask the WG to approve a spec branch | A **Request WG approval** issue and pull request into `dev` (editors) | |
 | See what will be decided | The **agenda** and the **WG agenda** view of the project board | |
 | Find the minutes and decisions | The minutes in the repository, and the decision on each issue | Someone's inbox |
-| Tell people something is ready | The **WG mailing list** or channel, with a link | |
+| Ask the group to review, comment, object or vote | A **Review** or **Vote** issue with a closing date, then an email with the link | Collecting comments by email |
+| Tell people something is ready | The **WG mailing list** or channel, with a link to the issue | Attaching the material to the email |
 
 ## Repositories
 

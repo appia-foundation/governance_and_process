@@ -53,8 +53,8 @@ If consensus cannot be reached, the WG decides by a **Supermajority Vote** of th
 - **Who votes:** Steering and General Members that are Active Voting Members. Contributor Members and non-members do not vote.
 - **One vote per Member**, including its Affiliates.
 - **The question** is phrased so it can be answered yes or no, for example "Shall the WG adopt contribution #61 as the baseline for clause 5?"
-- **Electronic votes** need no advance notice, but must use a clear ballot with only "yes" and "no", and stay open for **at least 7 days** (App. A §3.3).
-- **The result** (votes for, against, abstentions, and who voted) is recorded in the minutes or a decision record. See the [e-vote email template](../templates/emails.md).
+- **Electronic votes** need no advance notice, but must use a clear ballot with only "yes" and "no", and stay open for **at least 7 days** (App. A §3.3). They are held in a GitHub vote issue, which is locked at the close. See [Reviews and votes in GitHub issues](review-issues.md#electronic-votes-in-an-issue).
+- **The result** (votes for, against, abstentions, and who voted) is recorded in the minutes or a decision record. See the [vote issue template](../templates/review-issue.md#electronic-vote-issue) and [email E5](../templates/emails.md#e5-electronic-vote).
 
 ## Notice
 
@@ -69,10 +69,12 @@ The notice rules can be overridden only by unanimous consent of all Steering and
 
 ## Decisions taken outside a meeting
 
-Not every decision needs a call. The WG can also decide:
+Not every decision needs a call. Outside a meeting, every decision is hosted in a **GitHub issue**, and email only carries the link:
 
-- **On a GitHub issue or pull request**, by a "call for consensus": the Chair posts the proposed decision, the review period (normally 7 days **[TO CONFIRM]**) and how to object. If nobody objects by the end, the Chair records consensus on the issue and in the next minutes.
-- **By electronic vote**, as above, when consensus cannot be reached.
+- **Call for consensus**: the Chair opens a review issue with the proposed decision and a closing date (normally 7 days **[TO CONFIRM]**), and emails the link. Participants comment or object on the issue. At the close the issue is locked, the Chair responds to each comment, and, if there are no sustained objections, records consensus on the issue and in the next minutes.
+- **Electronic vote**, as above, when consensus cannot be reached, held in a vote issue.
+
+See [Reviews and votes in GitHub issues](review-issues.md) for the full procedure.
 
 There is no difference in standing between a decision made in a meeting and one made this way, as long as it was properly announced and recorded.
 
