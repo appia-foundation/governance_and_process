@@ -11,10 +11,13 @@ Every Appia member signs the same **Membership Agreement Package**. It is the so
 This page is a plain-English summary of the Appia Membership Agreement Package (**JDF v6.0, APPIA 1.0, dated 2 April 2026**), including the options selected in it. It is not legal advice. If the executed documents differ, they control. Ask your own legal team about anything that affects your organisation.
 :::
 
-**Where to read the full text**
+**Read the full text**
 
-- **Members:** the preview is in the `core-specifications` repository, at `docs/appia-agreement-preview.pdf` (members only).
-- **Organisations joining:** see [Membership Support](https://appia-foundation.github.io/Membership-Support/) for how to obtain and sign the package.
+:::info Download
+[**Download the Appia Membership Agreement Package (PDF, 27 pages)**](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). JDF v6.0, APPIA 1.0, 2 April 2026. Blank, unsigned copy, as provided to organisations joining.
+:::
+
+- **Organisations joining:** see [Membership Support](https://appia-foundation.github.io/Membership-Support/) for how to sign the package.
 - JDF policies referred to below: [jointdevelopment.org/policies](https://jointdevelopment.org/policies/).
 
 ## The documents in the package

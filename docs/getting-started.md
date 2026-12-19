@@ -45,7 +45,7 @@ When documents conflict, the higher one wins:
 | 5 | **This guide**, once adopted by the WG | Draft |
 | 6 | Repository files such as `GOVERNANCE.md` and `CONTRIBUTING.md` in each specification repository | Working practice |
 
-This guide summarises the Charter. It does not replace it. Clause references are to the non-executable preview of the agreement package (JDF v6.0, Appia 1.0). If the executed text differs, the executed text controls. See [Sources and rule map](reference/sources.md).
+This guide summarises the Charter. It does not replace it. Clause references are to the Appia Membership Agreement Package (JDF v6.0, APPIA 1.0, 2 April 2026), which you can [download and read in summary](governance/membership-agreement.md). If an executed agreement differs, the executed text controls. See also [Sources and rule map](reference/sources.md).
 
 ## How this guide gets adopted
 

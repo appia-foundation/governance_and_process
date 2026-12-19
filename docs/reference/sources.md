@@ -5,7 +5,7 @@ title: Sources and Rule Map
 
 ## Appia agreement package
 
-Each clause is summarised on [Membership Agreement Package](../governance/membership-agreement.md). Clause references are to the **non-executable preview** of the Appia agreement package (JDF v6.0, Appia 1.0, dated 2 April 2026), held in the `core-specifications` repository (`docs/appia-agreement-preview.pdf`). If the executed documents differ, they control.
+Each clause is summarised on [Membership Agreement Package](../governance/membership-agreement.md). Clause references are to the Appia Membership Agreement Package (JDF v6.0, APPIA 1.0, dated 2 April 2026), which can be downloaded from that page. If an executed agreement differs, it controls.
 
 | Rule in this guide | Source | Type |
 | --- | --- | --- |
