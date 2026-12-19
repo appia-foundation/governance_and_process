@@ -9,12 +9,12 @@ Open with attendance and the antitrust reminder, adopt the agenda, take contribu
 
 ## Opening
 
-1. **Welcome and attendance.** Record who attends and for which Member organisation. Attendance determines who is an Active Voting Member (Project Charter §22.1), so the record must be complete.
-2. **Antitrust reminder.** Appia is a Joint Development Foundation project, and the JDF Antitrust Policy applies (Project Charter §16). Read or show a short reminder, for example (wording **[TO CONFIRM]** with the JDF and LF project team):
+1. **Welcome and attendance.** Record who attends and for which Member organisation. Attendance determines who is an Active Voting Member ([Project Charter §22.1](../reference/membership-agreement.md#pc-22-1)), so the record must be complete.
+2. **Antitrust reminder.** Appia is a Joint Development Foundation project, and the JDF Antitrust Policy applies ([Project Charter §16](../reference/membership-agreement.md#pc-16)). Read or show a short reminder, for example (wording **[TO CONFIRM]** with the JDF and LF project team):
 
    > This meeting is held under the Joint Development Foundation Antitrust Policy. Participants must not discuss prices, costs, bids, market allocation, product plans or other competitively sensitive information. Please raise any concerns with the Chair, and consult your own counsel on antitrust questions.
 
-3. **IP reminder.** Contributions are made under the Project Charter and Working Group Charter. Anything presented in this meeting with the intent of inclusion in a deliverable may be a Contribution (App. A §6.3). Material that is not a Contribution must be marked as such in writing.
+3. **IP reminder.** Contributions are made under the Project Charter and [Working Group Charter](../reference/membership-agreement.md#working-group-charter). Anything presented in this meeting with the intent of inclusion in a deliverable may be a Contribution ([App. A §6.3](../reference/membership-agreement.md#app-a-6-3)). Material that is not a Contribution must be marked as such in writing.
 4. **Recording.** If the meeting is recorded or transcribed, say so and how the recording will be used.
 5. **Adopt the agenda.** See [Setting the agenda](agenda.md).
 6. **Approve the previous minutes**, with any corrections.

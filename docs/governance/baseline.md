@@ -9,20 +9,20 @@ Every specification has one **baseline**: the version of the text the WG has agr
 
 ## Why it matters
 
-If people contribute against different versions, or a new draft appears without the WG agreeing it, contributions get lost and nobody can tell which text is current. The Charter avoids this: once the WG approves a document as a **Draft Deliverable**, it "becomes the basis for all going forward work on that deliverable" (App. A §4.1).
+If people contribute against different versions, or a new draft appears without the WG agreeing it, contributions get lost and nobody can tell which text is current. The Charter avoids this: once the WG approves a document as a **Draft Deliverable**, it "becomes the basis for all going forward work on that deliverable" ([App. A §4.1](../reference/membership-agreement.md#app-a-4-1)).
 
 ## The stages of a specification
 
 | Stage | What it is | Who decides | How it is recorded | Source |
 | --- | --- | --- | --- | --- |
 | **Pre-baseline proposals** | Outlines, structures and starting texts offered by contributors or editors | Nobody yet | Contribution issues | |
-| **Baseline (Draft Deliverable)** | The text the WG has agreed to work from. Updated each time the WG approves accepted contributions. | WG | WG decision in the minutes; merged into `dev`; version or commit recorded | App. A §4.1 |
+| **Baseline (Draft Deliverable)** | The text the WG has agreed to work from. Updated each time the WG approves accepted contributions. | WG | WG decision in the minutes; merged into `dev`; version or commit recorded | [App. A §4.1](../reference/membership-agreement.md#app-a-4-1) |
 | **Working draft** | The editors' current text: the baseline plus changes the WG has agreed but not yet approved as a new baseline | Editors, implementing WG decisions | Spec branch, for example `spec/06-...` | Working practice |
-| **WG Approved Deliverable** | The WG agrees the deliverable meets the objectives in its Scope | WG, on presentation by the Chair | WG decision; date recorded | App. A §4.2 |
-| **Final Deliverable** | Approved by the SC, **no sooner than 30 days** after WG approval | Steering Committee | SC decision; merged to `main`; release tag | App. A §4.3 |
-| **Publication** | Published with the licence terms and disclaimers | Project Chairperson | GitHub Release | App. A §4.4 |
+| **WG Approved Deliverable** | The WG agrees the deliverable meets the objectives in its Scope | WG, on presentation by the Chair | WG decision; date recorded | [App. A §4.2](../reference/membership-agreement.md#app-a-4-2) |
+| **Final Deliverable** | Approved by the SC, **no sooner than 30 days** after WG approval | Steering Committee | SC decision; merged to `main`; release tag | [App. A §4.3](../reference/membership-agreement.md#app-a-4-3) |
+| **Publication** | Published with the licence terms and disclaimers | Project Chairperson | GitHub Release | [App. A §4.4](../reference/membership-agreement.md#app-a-4-4) |
 
-Non-substantive changes (grammar, spelling, formatting, explanatory text that does not affect implementation) can be approved by the SC straight after WG approval, without the 30-day wait (App. A §4.6).
+Non-substantive changes (grammar, spelling, formatting, explanatory text that does not affect implementation) can be approved by the SC straight after WG approval, without the 30-day wait ([App. A §4.6](../reference/membership-agreement.md#app-a-4-6)).
 
 ## Setting the first baseline
 

@@ -74,6 +74,7 @@ const config = {
             items: [
               { label: 'Templates', to: '/docs/templates' },
               { label: 'FAQ', to: '/docs/reference/faq' },
+              { label: 'Membership Agreement Package', to: '/docs/reference/membership-agreement' },
               { label: 'Sources and rule map', to: '/docs/reference/sources' },
               { label: 'Points to confirm', to: '/docs/reference/open-points' },
             ],

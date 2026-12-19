@@ -96,7 +96,7 @@ Subject: [WG name] electronic vote: [question] (closes [date])
 
 Dear all,
 
-Consensus could not be reached on [topic] (see [issue link] and the minutes of [date]). Under Appendix A of the Working Group Charter, the WG will decide by Supermajority Vote.
+Consensus could not be reached on [topic] (see [issue link] and the minutes of [date]). Under Appendix A of the [Working Group Charter](../reference/membership-agreement.md#working-group-charter), the WG will decide by Supermajority Vote.
 
 Question: Shall the WG [proposal]?
 

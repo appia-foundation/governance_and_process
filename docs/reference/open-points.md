@@ -34,7 +34,7 @@ These are the proposals in this guide that need a WG decision before it is adopt
 | 10 | Whether editors are designated by WG decision, recorded in the minutes | [Roles](../governance/structure.md) |
 | 11 | Whether task forces may take any decisions themselves | [Roles](../governance/structure.md) |
 | 12 | Antitrust reminder wording, checked with the JDF and LF project team | [Running the meeting](../meetings/running.md) |
-| 13 | Whether the SC adopts this guide as a binding procedure under Project Charter §6.7 | [Getting started](../getting-started.md) |
+| 13 | Whether the SC adopts this guide as a binding procedure under [Project Charter §6.7](membership-agreement.md#pc-6-7) | [Getting started](../getting-started.md) |
 | 14 | Every review, call for consensus and vote hosted in a GitHub issue; locked at the close; Chair or lead responds to each comment. Labels `review-open`, `review-closed`, `vote`; Review and Vote issue forms | [Reviews and votes](../governance/review-issues.md) |
 | 15 | Whether electronic votes are cast as comments on the issue or through a separate ballot with the result posted on the issue | [Reviews and votes](../governance/review-issues.md#electronic-votes-in-an-issue) |
 | 16 | Whether this site is made public, or kept for members only (GitHub Pages on a private repository needs a paid GitHub plan) | |

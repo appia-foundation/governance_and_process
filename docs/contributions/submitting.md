@@ -42,7 +42,7 @@ The form asks for:
 | **Related contributions** | Any open contribution on the same text (optional) |
 | **Type of change** | Substantive or editorial |
 
-By submitting, you confirm you have the right to contribute the material (Project Charter §10).
+By submitting, you confirm you have the right to contribute the material ([Project Charter §10](../reference/membership-agreement.md#pc-10)).
 
 ## Deadlines
 

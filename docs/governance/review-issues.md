@@ -27,7 +27,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 **Every governance item is hosted in a GitHub issue.** That includes contributions, reviews of a draft, calls for consensus, electronic votes, proposed process changes and corrections to minutes. The issue is the record. Email is used only to tell people the issue exists and when it closes.
 
-This gives every participant the same view of the same comments, a fixed and visible review window, and a written trail of how each comment was handled, which is what due process needs: adequate notice and review periods, and fair consideration of views and objections (Project Charter §8).
+This gives every participant the same view of the same comments, a fixed and visible review window, and a written trail of how each comment was handled, which is what due process needs: adequate notice and review periods, and fair consideration of views and objections ([Project Charter §8](../reference/membership-agreement.md#pc-8)).
 
 ## The lifecycle of a review issue
 
@@ -46,7 +46,7 @@ This gives every participant the same view of the same comments, a fixed and vis
 | --- | --- |
 | Call for consensus on a decision | 7 calendar days **[TO CONFIRM]** |
 | Review of a contribution or draft | 7 calendar days; 14 for a full draft **[TO CONFIRM]** |
-| Electronic vote | At least 7 days, with a yes/no question (Charter App. A §3.3) |
+| Electronic vote | At least 7 days, with a yes/no question ([Charter App. A §3.3](../reference/membership-agreement.md#app-a-3-3)) |
 | Corrections to draft minutes | Until the next meeting |
 
 The closing date is set when the issue is opened and is not shortened. The Chair may extend it, for example if participants ask for more time, by posting a comment on the issue and emailing the list.
@@ -82,7 +82,7 @@ Task force leads report the outcome to the WG as a contribution. A task force re
 
 When consensus cannot be reached, the WG decides by Supermajority Vote, and an electronic vote can be held in a GitHub issue:
 
-- The issue states one **yes/no question**, the list of eligible Members (Active Voting Members, Steering and General), the threshold (75% of all Active Voting Members, Project Charter §22.15) and the closing date (at least 7 days, App. A §3.3).
+- The issue states one **yes/no question**, the list of eligible Members (Active Voting Members, Steering and General), the threshold (75% of all Active Voting Members, [Project Charter §22.15](../reference/membership-agreement.md#pc-22-15)) and the closing date (at least 7 days, [App. A §3.3](../reference/membership-agreement.md#app-a-3-3)).
 - Each Member's voting representative posts **one comment**: "**[Member organisation]: Yes**" or "**[Member organisation]: No**". If a Member posts more than once, the last vote before the close counts.
 - At the close, the Chair locks the issue, counts the votes, posts the result (yes, no, not voted, and whether the threshold was met) and records it in the minutes.
 
