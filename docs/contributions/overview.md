@@ -7,7 +7,7 @@ import ContributionFlow from '@site/src/components/ContributionFlow';
 
 ## In short
 
-A contribution is any material a member offers for inclusion in a specification: new text, a change to existing text, a new structure or a whole draft. Every contribution is written down, made against the current baseline, circulated before the meeting that decides it, presented by its author, and given a recorded outcome.
+A contribution is any material a member offers to the Working Group or one of its task forces for inclusion in a specification: new text, a change to existing text, a new structure or a whole draft. Every contribution is written down, made against the current baseline, circulated before the meeting that decides it, presented by its author, and given a recorded outcome.
 
 ## What counts as a contribution
 

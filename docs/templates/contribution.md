@@ -8,6 +8,7 @@ title: Contribution
 Until each repository has a Contribution issue form, paste this into a new issue titled `[Contribution] [short title]`.
 
 ```markdown
+**Submitted to:** [Working Group / task force or ad hoc group name]
 **Specification and clauses:** [e.g. 06 AI System Technical Requirements, clause 5]
 **Baseline version:** [version, commit or branch and date the contribution is made against]
 **Type:** Text change | Structural proposal | Candidate draft | Discussion paper | Review comment
@@ -48,6 +49,18 @@ body:
         Submit by the contribution deadline (7 calendar days before the meeting) if you want a decision.
         See the Governance and Process guide for how contributions are handled.
   - type: dropdown
+    id: submitted-to
+    attributes:
+      label: Submitted to
+      description: The group that will consider this contribution.
+      options:
+        - "Working Group"
+        - "Task force: [name]"
+        - "Ad hoc group: [name]"
+        - "Other group (say which in the summary)"
+    validations:
+      required: true
+  - type: dropdown
     id: spec
     attributes:
       label: Which specification?
@@ -59,6 +72,7 @@ body:
         - "04 AI System Risk Management"
         - "05 Management System"
         - "06 AI System Technical Requirements"
+        - "Not one specification's text (task force or WG work item)"
     validations:
       required: true
   - type: input

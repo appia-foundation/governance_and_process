@@ -24,7 +24,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 **In the GitHub repository for the specification, as an issue.** For the core specifications that is the `appia-foundation/core-specifications` repository.
 
-- Use the **Contribution** issue template. **[TO CONFIRM: template to be added to each specification repository. Until then, use the Spec change template and add the fields below.]**
+- Use the **Meeting contribution** issue form. Choose who it is **Submitted to** (the Working Group or a task force) and **which specification** it is made against. The labels and the right editors follow automatically. **[TO CONFIRM: form proposed for `core-specifications` in pull request #57.]**
 - Put the material in the issue, in a linked pull request, or in an attached document (Markdown, Word or PDF). A pull request against the spec branch is best for text changes, because the change is exact and reviewable line by line.
 - Email the WG list to say the contribution is there, with a link. **Do not send the contribution itself only by email or to individuals.** Email is for notification; the repository is the record.
 
@@ -33,7 +33,8 @@ import QuickGuide from '@site/src/components/QuickGuide';
 | Field | Why |
 | --- | --- |
 | **Title** | Short and specific: "Spec 06: Restructure clause 5 by control family" |
-| **Specification and clauses** | Which text it changes |
+| **Submitted to** | The Working Group, or the task force or ad hoc group that will consider it. Only Working Group decision items go on the WG agenda; task force items go to that group's lead and meeting |
+| **Specification and clauses** | Which specification and text it is made against, or "not one specification's text" for a task force work item |
 | **Baseline version** | The version, commit or Draft Deliverable it is made against, so nothing is lost when the text moves on |
 | **Type** | Text change, structural proposal, candidate draft, discussion paper, review comment |
 | **Action sought** | Decision, discussion or for information |
