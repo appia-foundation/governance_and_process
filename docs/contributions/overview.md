@@ -11,7 +11,7 @@ A contribution is any material a member offers to the Working Group or one of it
 
 ## What counts as a contribution
 
-The Charter defines a Contribution as material a Member submits for inclusion in a Draft or Final Deliverable, including changes to existing work. "Submit" covers any electronic, oral or written communication made to discuss and improve the deliverable ([App. A §6.3](../reference/membership-agreement.md#app-a-6-3)).
+The Charter defines a Contribution as material a Member submits for inclusion in a Draft or Final Deliverable, including changes to existing work. "Submit" covers any electronic, oral or written communication made to discuss and improve the deliverable ([App. A §6.3](../governance/membership-agreement.md#app-a-6-3)).
 
 Two things are **not** contributions:
 

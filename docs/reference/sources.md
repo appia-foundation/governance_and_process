@@ -5,27 +5,27 @@ title: Sources and Rule Map
 
 ## Appia agreement package
 
-Each clause is summarised on [Membership Agreement Package](membership-agreement.md). Clause references are to the **non-executable preview** of the Appia agreement package (JDF v6.0, Appia 1.0, dated 2 April 2026), held in the `core-specifications` repository (`docs/appia-agreement-preview.pdf`). If the executed documents differ, they control.
+Each clause is summarised on [Membership Agreement Package](../governance/membership-agreement.md). Clause references are to the **non-executable preview** of the Appia agreement package (JDF v6.0, Appia 1.0, dated 2 April 2026), held in the `core-specifications` repository (`docs/appia-agreement-preview.pdf`). If the executed documents differ, they control.
 
 | Rule in this guide | Source | Type |
 | --- | --- | --- |
-| Decisions by consensus; otherwise Supermajority Vote of Steering and General Members | [WG Charter App. A §3.1](membership-agreement.md#app-a-3-1) | Binding |
-| Consensus defined: general agreement, no sustained opposition, judged by the Chair, no unanimity needed | [Project Charter §22.5](membership-agreement.md#pc-22-5) | Binding |
-| Supermajority: at least 75% of all Active Voting Members | [Project Charter §22.15](membership-agreement.md#pc-22-15) | Binding |
-| Active Voting Member: took part in the last 3 months; one vote per Member and Affiliates | [Project Charter §22.1](membership-agreement.md#pc-22-1) | Binding |
-| Appeals: procedural only, to the SC within 30 days; resolved within 90 days | [WG Charter App. A §3.2](membership-agreement.md#app-a-3-2) | Binding |
-| Notice: 30 days in person, 7 days teleconference, e-votes yes/no open 7 days | [WG Charter App. A §3.3](membership-agreement.md#app-a-3-3) | Binding |
-| WG designates its Chair | [WG Charter App. A §1](membership-agreement.md#app-a-1) | Binding |
-| At least 2 participants; Join before participating | [WG Charter App. A §2](membership-agreement.md#app-a-2) | Binding |
-| WG-approved Draft Deliverable is the basis for all further work | [WG Charter App. A §4.1](membership-agreement.md#app-a-4-1) | Binding |
-| WG Approved Deliverable; Final Deliverable no sooner than 30 days later | [WG Charter App. A §4.2](membership-agreement.md#app-a-4-2), §4.3 | Binding |
-| Non-substantive changes approved without the 30-day wait | [WG Charter App. A §4.6](membership-agreement.md#app-a-4-6) | Binding |
-| What counts as a Contribution; "not a Contribution" markings | [WG Charter App. A §6.3](membership-agreement.md#app-a-6-3) | Binding |
-| Contribution rights and disclosure of copyright owners | [Project Charter §10](membership-agreement.md#pc-10) | Binding |
-| Due process: openness, balance, adequate notice and review, fair consideration of objections | [Project Charter §8](membership-agreement.md#pc-8) | Binding |
-| SC may approve binding policies and procedures | [Project Charter §6.7](membership-agreement.md#pc-6-7) | Binding |
-| No public disclosure of unpublished Project material without SC or WG approval | [Project Charter §14](membership-agreement.md#pc-14) | Binding |
-| JDF Antitrust Policy | [Project Charter §16](membership-agreement.md#pc-16) | Binding |
+| Decisions by consensus; otherwise Supermajority Vote of Steering and General Members | [WG Charter App. A §3.1](../governance/membership-agreement.md#app-a-3-1) | Binding |
+| Consensus defined: general agreement, no sustained opposition, judged by the Chair, no unanimity needed | [Project Charter §22.5](../governance/membership-agreement.md#pc-22-5) | Binding |
+| Supermajority: at least 75% of all Active Voting Members | [Project Charter §22.15](../governance/membership-agreement.md#pc-22-15) | Binding |
+| Active Voting Member: took part in the last 3 months; one vote per Member and Affiliates | [Project Charter §22.1](../governance/membership-agreement.md#pc-22-1) | Binding |
+| Appeals: procedural only, to the SC within 30 days; resolved within 90 days | [WG Charter App. A §3.2](../governance/membership-agreement.md#app-a-3-2) | Binding |
+| Notice: 30 days in person, 7 days teleconference, e-votes yes/no open 7 days | [WG Charter App. A §3.3](../governance/membership-agreement.md#app-a-3-3) | Binding |
+| WG designates its Chair | [WG Charter App. A §1](../governance/membership-agreement.md#app-a-1) | Binding |
+| At least 2 participants; Join before participating | [WG Charter App. A §2](../governance/membership-agreement.md#app-a-2) | Binding |
+| WG-approved Draft Deliverable is the basis for all further work | [WG Charter App. A §4.1](../governance/membership-agreement.md#app-a-4-1) | Binding |
+| WG Approved Deliverable; Final Deliverable no sooner than 30 days later | [WG Charter App. A §4.2](../governance/membership-agreement.md#app-a-4-2), §4.3 | Binding |
+| Non-substantive changes approved without the 30-day wait | [WG Charter App. A §4.6](../governance/membership-agreement.md#app-a-4-6) | Binding |
+| What counts as a Contribution; "not a Contribution" markings | [WG Charter App. A §6.3](../governance/membership-agreement.md#app-a-6-3) | Binding |
+| Contribution rights and disclosure of copyright owners | [Project Charter §10](../governance/membership-agreement.md#pc-10) | Binding |
+| Due process: openness, balance, adequate notice and review, fair consideration of objections | [Project Charter §8](../governance/membership-agreement.md#pc-8) | Binding |
+| SC may approve binding policies and procedures | [Project Charter §6.7](../governance/membership-agreement.md#pc-6-7) | Binding |
+| No public disclosure of unpublished Project material without SC or WG approval | [Project Charter §14](../governance/membership-agreement.md#pc-14) | Binding |
+| JDF Antitrust Policy | [Project Charter §16](../governance/membership-agreement.md#pc-16) | Binding |
 | Contribution deadline, agenda timing, minutes timing | This guide | Proposed |
 | Editors' role | This guide | Proposed |
 | Late items, comment outcomes, competing proposals | This guide | Proposed |

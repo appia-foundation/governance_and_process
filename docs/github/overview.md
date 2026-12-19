@@ -32,7 +32,7 @@ The specification repository on GitHub is the record: contributions, comments, d
 | `demo_repository` | A sandbox to practise issues, branches and pull requests, with a glossary and FAQ |
 | `Membership-Support` | How organisations join Appia |
 
-Specification repositories are **private** until the Project decides to make them public. This is a Project decision, not an administrator's ([Project Charter §14](../reference/membership-agreement.md#pc-14)).
+Specification repositories are **private** until the Project decides to make them public. This is a Project decision, not an administrator's ([Project Charter §14](../governance/membership-agreement.md#pc-14)).
 
 ## New to GitHub?
 

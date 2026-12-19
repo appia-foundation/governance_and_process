@@ -50,7 +50,7 @@ Each decision also appears where people will look for it:
 
 - Posted in the specification repository (for example `meetings/YYYY-MM-DD-wg.md`) or as a comment on the meeting's agenda issue. **[TO CONFIRM]**
 - Linked from the email to the WG list.
-- Kept private, like the repository, until the Project decides otherwise. Members must not disclose Project material that has not been made public without SC or WG approval ([Project Charter §14](../reference/membership-agreement.md#pc-14)).
+- Kept private, like the repository, until the Project decides otherwise. Members must not disclose Project material that has not been made public without SC or WG approval ([Project Charter §14](../governance/membership-agreement.md#pc-14)).
 
 ## Corrections
 

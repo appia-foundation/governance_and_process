@@ -49,7 +49,7 @@ Yes. Contributor Members in a WG the SC has designated can contribute, comment a
 
 ### What counts as "consensus"?
 
-General agreement with no sustained opposition, as judged by the Chair. It does not need unanimity ([Project Charter §22.5](membership-agreement.md#pc-22-5)). An objection that is withdrawn, or that the objector is content to have minuted, does not block it.
+General agreement with no sustained opposition, as judged by the Chair. It does not need unanimity ([Project Charter §22.5](../governance/membership-agreement.md#pc-22-5)). An objection that is withdrawn, or that the objector is content to have minuted, does not block it.
 
 ### How do I object properly?
 
@@ -61,7 +61,7 @@ No. A show of hands or a poll helps the Chair understand the room. A formal vote
 
 ### Can I appeal a decision?
 
-Yes, on procedural grounds only (for example notice, the agenda, or not being heard), in writing to the Steering Committee within 30 days ([Charter App. A §3.2](membership-agreement.md#app-a-3-2)). A technical disagreement is handled by a new contribution, not an appeal.
+Yes, on procedural grounds only (for example notice, the agenda, or not being heard), in writing to the Steering Committee within 30 days ([Charter App. A §3.2](../governance/membership-agreement.md#app-a-3-2)). A technical disagreement is handled by a new contribution, not an appeal.
 
 ### Does this apply to task forces?
 

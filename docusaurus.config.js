@@ -66,6 +66,7 @@ const config = {
               { label: 'Getting started', to: '/docs/getting-started' },
               { label: 'Contributions', to: '/docs/contributions/overview' },
               { label: 'Meetings', to: '/docs/meetings/cycle' },
+              { label: 'Membership Agreement Package', to: '/docs/governance/membership-agreement' },
               { label: 'Working in GitHub', to: '/docs/github/overview' },
             ],
           },
@@ -74,7 +75,6 @@ const config = {
             items: [
               { label: 'Templates', to: '/docs/templates' },
               { label: 'FAQ', to: '/docs/reference/faq' },
-              { label: 'Membership Agreement Package', to: '/docs/reference/membership-agreement' },
               { label: 'Sources and rule map', to: '/docs/reference/sources' },
               { label: 'Points to confirm', to: '/docs/reference/open-points' },
             ],
