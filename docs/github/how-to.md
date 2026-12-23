@@ -3,9 +3,11 @@ sidebar_position: 2
 title: GitHub Quick Reference
 ---
 
-## In short
+<Summary>
 
 Every task can be done in GitHub's web interface. Jump to the one you need:
+
+</Summary>
 
 | I want to… | Go to |
 | --- | --- |

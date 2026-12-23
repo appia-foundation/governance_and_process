@@ -3,9 +3,11 @@ sidebar_position: 7
 title: Emails
 ---
 
-## In short
+<Summary>
 
 Emails only point people to the GitHub issue where the item is hosted. They carry the link and the closing date, not the material, and they ask for comments **on the issue**, not by reply. See [Reviews and votes in GitHub issues](../governance/review-issues.md).
+
+</Summary>
 
 Each template has a **Copy email** button. Replace every [placeholder]. Give times in UTC and at least one local time.
 

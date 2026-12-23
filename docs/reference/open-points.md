@@ -3,9 +3,11 @@ sidebar_position: 4
 title: Points to Confirm
 ---
 
-## In short
+<Summary>
 
 These are the proposals in this guide, marked **[TO CONFIRM]**, that need a WG decision before it is adopted, and the common process questions the guide answers.
+
+</Summary>
 
 ## Common questions and where they are answered
 

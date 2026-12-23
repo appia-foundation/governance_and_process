@@ -1,0 +1,77 @@
+/* ---------- Summary ---------- */
+.summary {
+  display: block; margin: 0.25rem 0 1.5rem; padding: 0.9rem 1.2rem; border-radius: 12px;
+  background: color-mix(in srgb, var(--appia-blue) 8%, var(--ifm-background-surface-color));
+  border-left: 5px solid var(--appia-blue); font-size: 1rem;
+}
+.summary p { margin: 0 0 0.4rem; }
+.summary p:last-child { margin-bottom: 0; }
+.slabel { display: block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--appia-teal); margin-bottom: 0.25rem; }
+
+/* ---------- Flow ---------- */
+.flowWrap { margin: 1rem 0 1.75rem; }
+.flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 0.8rem; }
+.fstep { position: relative; margin: 0; }
+.fstep:not(:last-child)::after {
+  content: ''; position: absolute; top: 1.4rem; right: -0.6rem; z-index: 2; width: 0.55rem; height: 0.55rem;
+  border-top: 3px solid var(--stage); border-right: 3px solid var(--stage); transform: rotate(45deg); opacity: 0.8;
+}
+.flink {
+  display: flex; flex-direction: column; gap: 0.2rem; height: 100%;
+  padding: 0.75rem 0.85rem 0.85rem; border-radius: 12px;
+  background: color-mix(in srgb, var(--stage) 6%, var(--ifm-background-surface-color));
+  border: 1px solid color-mix(in srgb, var(--stage) 30%, var(--ifm-color-emphasis-200)); border-top: 5px solid var(--stage);
+  color: inherit !important; text-decoration: none !important; transition: transform 0.15s, box-shadow 0.15s;
+}
+a.flink:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 52, 108, 0.12); }
+.num { width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; color: #fff; background: var(--stage); margin-bottom: 0.2rem; }
+:global([data-theme='dark']) .num { color: #0b1220; }
+.ftitle { font-weight: 700; line-height: 1.25; font-size: 0.95rem; color: var(--ifm-font-color-base); }
+.who { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ifm-color-emphasis-700); }
+.ftext { font-size: 0.85rem; line-height: 1.4; color: var(--ifm-color-emphasis-800); }
+.role, .legend span { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.75rem; font-weight: 700; color: var(--rc); }
+.role i, .legend i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--rc); display: inline-block; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin-top: 0.7rem; }
+.legendTitle { font-size: 0.68rem !important; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600) !important; }
+@media (max-width: 700px) {
+  .flow { grid-template-columns: 1fr; }
+  .fstep:not(:last-child)::after { top: auto; bottom: -0.55rem; right: calc(50% - 0.3rem); transform: rotate(135deg); }
+}
+
+/* ---------- Cards ---------- */
+.cards { --cols: 3; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(100% / var(--cols) - 1rem)), 1fr)); gap: 0.8rem; margin: 1rem 0 1.75rem; }
+.card {
+  --accent: var(--appia-blue);
+  display: flex; flex-direction: column; gap: 0.25rem; padding: 0.9rem 1rem; border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-200); border-top: 4px solid var(--accent);
+  background: var(--ifm-background-surface-color); color: inherit !important; text-decoration: none !important;
+}
+.cardLink { transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+.cardLink:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 52, 108, 0.12); }
+.cicon { font-size: 1.3rem; line-height: 1; margin-bottom: 0.15rem; }
+.ctitle { font-weight: 700; color: var(--ifm-color-primary); }
+.ctext { font-size: 0.88rem; color: var(--ifm-color-emphasis-800); line-height: 1.45; }
+.cpoints { margin: 0.25rem 0 0; padding-left: 1.1rem; font-size: 0.86rem; }
+.cpoints li { margin-bottom: 0.1rem; }
+
+/* ---------- Facts ---------- */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; margin: 1rem 0 1.75rem; }
+.fact { display: flex; flex-direction: column; padding: 0.8rem 1rem; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200); border-left: 4px solid var(--accent); background: var(--ifm-background-surface-color); }
+.fvalue { font-size: 1.3rem; font-weight: 700; line-height: 1.2; color: var(--ifm-color-primary); }
+.flabel { font-size: 0.85rem; font-weight: 600; margin-top: 0.2rem; }
+.fnote { font-size: 0.78rem; color: var(--ifm-color-emphasis-700); margin-top: 0.15rem; }
+
+/* ---------- Decision ---------- */
+.decision { display: flex; flex-direction: column; align-items: center; margin: 1.25rem 0 1.75rem; padding: 1.25rem; border-radius: 14px; border: 1px dashed var(--ifm-color-emphasis-300); text-align: center; }
+.dstart, .dq { padding: 0.55rem 1rem; border-radius: 10px; font-weight: 600; max-width: 440px; }
+.dstart { background: var(--appia-gradient); color: #fff; }
+.dq { border: 2px solid var(--appia-blue); background: var(--ifm-background-surface-color); color: var(--ifm-color-primary); }
+.darrow { font-size: 1.15rem; color: var(--ifm-color-emphasis-600); line-height: 1.6; }
+.dbranches { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.75rem; width: 100%; max-width: 660px; align-items: start; }
+.dyes, .dno, .dfail { padding: 0.65rem 0.85rem; border-radius: 10px; font-size: 0.9rem; display: flex; flex-direction: column; align-items: center; }
+.dyes { background: color-mix(in srgb, var(--stage-5) 10%, var(--ifm-background-surface-color)); border: 1px solid var(--stage-5); }
+.dno { background: color-mix(in srgb, var(--stage-1) 10%, var(--ifm-background-surface-color)); border: 1px solid var(--stage-1); }
+.dfail { background: color-mix(in srgb, #9a5a5a 10%, var(--ifm-background-surface-color)); border: 1px solid #9a5a5a; }
+.dno .dbranches { max-width: none; }
+.dtag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.2rem; opacity: 0.8; }
+@media (max-width: 600px) { .dbranches { grid-template-columns: 1fr; } }

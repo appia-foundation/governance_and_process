@@ -3,9 +3,11 @@ sidebar_position: 4
 title: Member Test Repository
 ---
 
-## In short
+<Summary>
 
 The **[Member Test Repository](https://github.com/appia-foundation/member-test-repository)** is a sandbox where members can practise the Appia GitHub workflow before working in a specification repository. Nothing in it is a Contribution, and nothing done there affects any specification.
+
+</Summary>
 
 ## What to practise
 

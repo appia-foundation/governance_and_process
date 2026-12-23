@@ -7,7 +7,7 @@ const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Appia Foundation: Governance and Process',
+  title: 'Appia Foundation: Specification Collaboration and Governance',
   tagline: 'How Appia Working Groups make contributions, run meetings, take decisions and use GitHub',
   favicon: ICON_COLOUR,
 
@@ -59,17 +59,20 @@ const config = {
     ({
       image: ICON_COLOUR,
       // Sidebar sections start closed; opening one closes the others.
-      docs: { sidebar: { autoCollapseCategories: true } },
+      docs: { sidebar: { hideable: true, autoCollapseCategories: true } },
+      tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
-        title: 'Governance and Process',
-        logo: { alt: 'Governance and Process home', src: LOGO_WHITE, href: '/' },
+        title: 'Specification Collaboration and Governance',
+        logo: { alt: 'Specification Collaboration and Governance home', src: LOGO_WHITE, href: '/' },
         items: [
-          { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
-          { to: '/docs/templates', label: 'Templates', position: 'left' },
+          { to: '/docs/contributions/overview', label: 'Before', position: 'left', activeBaseRegex: '/docs/(contributions/(overview|submitting)|meetings/(cycle|agenda))' },
+          { to: '/docs/meetings/running', label: 'During', position: 'left', activeBaseRegex: '/docs/(meetings/running|contributions/review-and-disposition|governance/(decision-making|review-issues))' },
+          { to: '/docs/meetings/minutes', label: 'After', position: 'left', activeBaseRegex: '/docs/(meetings/minutes|governance/baseline)' },
+          { to: '/docs/governance/structure', label: 'Governance', position: 'left', activeBaseRegex: '/docs/(governance/(structure|membership-agreement)|roles)' },
+          { to: '/docs/github/overview', label: 'GitHub', position: 'left', activeBaseRegex: '/docs/github/' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
           { type: 'search', position: 'right' },
-          { href: SITE, label: 'Appia Foundation', position: 'right', target: '_blank', rel: 'noopener noreferrer' },
           { href: REPO, position: 'right', className: 'header-github-link', 'aria-label': 'GitHub repository' },
           { to: '/docs/contributions/submitting', label: 'Make a contribution', position: 'right', className: 'navbar-cta' },
         ],
@@ -79,12 +82,19 @@ const config = {
         logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, width: 180, target: '_blank' },
         links: [
           {
-            title: 'Guide',
+            title: 'The meeting cycle',
             items: [
-              { label: 'Getting started', to: '/docs/getting-started' },
+              { label: '1 · Before the meeting', to: '/docs/contributions/overview' },
+              { label: '2 · During the meeting', to: '/docs/meetings/running' },
+              { label: '3 · After the meeting', to: '/docs/meetings/minutes' },
+              { label: 'Make a contribution', to: '/docs/contributions/submitting' },
+            ],
+          },
+          {
+            title: 'How Appia is governed',
+            items: [
+              { label: 'Governance structure', to: '/docs/governance/structure' },
               { label: 'Roles and responsibilities', to: '/docs/roles' },
-              { label: 'Contributions', to: '/docs/contributions/overview' },
-              { label: 'Meetings', to: '/docs/meetings/cycle' },
               { label: 'Membership Agreement Package', to: '/docs/governance/membership-agreement' },
               { label: 'Working in GitHub', to: '/docs/github/overview' },
             ],
@@ -94,6 +104,7 @@ const config = {
             items: [
               { label: 'Templates', to: '/docs/templates' },
               { label: 'FAQ', to: '/docs/reference/faq' },
+              { label: 'Glossary', to: '/docs/reference/glossary' },
               { label: 'Sources and rule map', to: '/docs/reference/sources' },
               { label: 'Points to confirm', to: '/docs/reference/open-points' },
             ],

@@ -3,9 +3,11 @@ sidebar_position: 3
 title: Running the Meeting
 ---
 
-## In short
+<Summary>
 
 Open with attendance and the antitrust reminder, adopt the agenda, take contributions in order, state each decision so it can be minuted, and close with actions and the next deadline.
+
+</Summary>
 
 ## Opening
 

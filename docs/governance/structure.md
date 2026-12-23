@@ -3,9 +3,11 @@ sidebar_position: 1
 title: Governance Structure
 ---
 
-## In short
+<Summary>
 
 The Steering Committee governs the Project. Working Groups develop the specifications and decide by Consensus. Task forces prepare material for a Working Group but do not decide on its behalf. No individual, including a Chair or an editor, decides the content of a specification. Each role's responsibilities are set out in [Roles and Responsibilities](../roles/index.md).
+
+</Summary>
 
 ## Bodies
 

@@ -6,9 +6,11 @@ title: Roles and Responsibilities
 import {RoleCards, WhoDoesWhat} from '@site/src/components/Roles';
 import {ProcessSteps} from '@site/src/components/GitFlow';
 
-## In short
+<Summary>
 
 Every role has a colour, used throughout this section. Pick a role to see its responsibilities, what it may decide and what it may not.
+
+</Summary>
 
 <RoleCards only={['sc', 'pc', 'chair', 'vice', 'tf', 'editor', 'contrib', 'nonmember', 'admin']} />
 

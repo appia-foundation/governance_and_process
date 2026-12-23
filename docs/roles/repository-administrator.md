@@ -25,7 +25,7 @@ The Repository Administrator looks after the GitHub organisation and its reposit
 ### Releases and publishing
 
 - Support the Chairs with releases: tags, release builds (HTML, PDF, Word) and the notice and disclaimer in every release.
-- Maintain this Governance and Process site.
+- Maintain this Specification Collaboration and Governance site.
 
 ### Support
 

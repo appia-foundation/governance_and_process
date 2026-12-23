@@ -3,15 +3,26 @@ sidebar_position: 3
 title: The Baseline and Approval Path
 ---
 
-## In short
+<Summary>
 
 Every specification has exactly one **baseline**: the version of the text the WG has approved as the basis for further work. Contributions propose changes to it. The baseline changes only when the WG approves a new version. A draft prepared by anyone, including the editors, is a proposal until then.
+
+</Summary>
 
 ## Rationale
 
 If contributions target different versions, or a new draft supersedes the agreed text without a WG decision, contributions are lost and the current text becomes ambiguous. The Charter prevents this: once the WG approves a document as a **Draft Deliverable**, it "becomes the basis for all going forward work on that deliverable" ([Appendix A §4.1](membership-agreement.md#app-a-4-1)) **(Charter)**.
 
 ## Lifecycle of a specification
+
+<Flow label="Lifecycle of a specification" steps={[
+  {title: 'Proposals', role: 'contrib', text: 'Contributions, outlines and candidate drafts'},
+  {title: 'Baseline', role: 'wg', text: 'WG approves a Draft Deliverable; merged into dev'},
+  {title: 'Working draft', role: 'editor', text: 'Editors implement agreed changes'},
+  {title: 'WG Approved Deliverable', role: 'wg', text: 'The WG agrees it meets its Scope'},
+  {title: 'Final Deliverable', role: 'sc', text: 'Steering Committee, at least 30 days later'},
+  {title: 'Published', role: 'pc', text: 'With licence terms and disclaimers; merged into main'},
+]} />
 
 | Stage | Definition | Decided by | Record | Source |
 | --- | --- | --- | --- | --- |

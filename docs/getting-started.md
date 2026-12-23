@@ -1,48 +1,56 @@
 ---
 sidebar_position: 1
-title: Getting Started
+title: Start here
+description: 'How Appia Working Groups develop specifications, in three stages: before, during and after the meeting.'
 ---
 
-## What this guide is
+<Summary>
 
-Appia Working Groups develop specifications by consensus. This guide sets out how that works in practice: how contributions are made, how meetings and agendas run, how decisions are taken and recorded, and how GitHub is used. It applies to every Working Group (WG), task force and editing team.
+Appia Working Groups develop specifications by consensus. This guide sets out how that works in practice, for every Working Group (WG), task force and editing team: everyone can see what is proposed, has time to review it, and gets a fair hearing before anything is decided. It follows the meeting cycle in **three stages**.
 
-The aim is simple: everyone can see what is proposed, has time to review it, and gets a fair hearing before anything is decided.
+</Summary>
 
-## Who it is for
+## The meeting cycle {#meeting-cycle}
+
+<Cards cols={3} items={[
+  {icon: '📝', stage: 'before', title: '1 · Before the meeting', text: 'Register contributions in GitHub, circulate them and the agenda a week ahead.', points: ['Contributions overview', 'Submitting a contribution', 'The meeting cycle', 'Setting the agenda'], to: '/docs/contributions/overview'},
+  {icon: '🎤', stage: 'during', title: '2 · During the meeting', text: 'Contributors present, the WG discusses, the Chair judges consensus.', points: ['Running the meeting', 'Review and disposition', 'Decision-making', 'Reviews and votes in GitHub'], to: '/docs/meetings/running'},
+  {icon: '🗒️', stage: 'after', title: '3 · After the meeting', text: 'Record every decision, implement it, and approve it into the baseline.', points: ['Minutes and decision records', 'The baseline and approval path'], to: '/docs/meetings/minutes'},
+]} />
+
+## How a contribution moves {#how-a-contribution-moves}
+
+<Flow label="How a contribution moves" steps={[
+  {title: 'Register it', role: 'contrib', text: 'Contribution issue, 7 days before the meeting', to: '/docs/contributions/submitting'},
+  {title: 'On the agenda', role: 'chair', text: 'Every on-time contribution is listed', to: '/docs/meetings/agenda'},
+  {title: 'Present and decide', role: 'wg', text: 'Consensus, or a vote if needed', to: '/docs/governance/decision-making'},
+  {title: 'Record it', role: 'chair', text: 'Minutes and the issue', to: '/docs/meetings/minutes'},
+  {title: 'Into the baseline', role: 'editor', text: 'Implemented, approved, merged', to: '/docs/governance/baseline'},
+]} />
+
+## Ground rules {#ground-rules}
+
+<Cards cols={3} items={[
+  {icon: '§', title: 'The WG decides', text: 'Not individuals. Consensus first; a Supermajority Vote only if consensus cannot be reached.', to: '/docs/governance/decision-making'},
+  {icon: '📌', title: 'Work from the baseline', text: 'Every contribution says which approved version it changes. A new draft is a contribution too.', to: '/docs/governance/baseline'},
+  {icon: '⏱️', title: 'Circulate before deciding', text: 'Contributions in 7 days ahead. Late material is for discussion only unless nobody objects.', to: '/docs/contributions/submitting'},
+  {icon: '🗂️', title: 'GitHub is the record', text: 'Contributions, comments, reviews and votes live in issues. Email carries the link only.', to: '/docs/github/overview'},
+  {icon: '✍️', title: 'Recorded, or not decided', text: 'Every decision goes in the minutes and on its issue, with a reason.', to: '/docs/meetings/minutes'},
+  {icon: '©️', title: 'Contributing binds you', text: 'Material offered for a deliverable carries the Charter\'s copyright and patent terms.', to: '/docs/contributions/overview#why-contributions-matter'},
+]} />
+
+## Who it is for {#who-it-is-for}
 
 | You are… | Start with |
 | --- | --- |
-| A **participant** proposing or reviewing text | [Contributions](contributions/overview.md) |
+| A **participant** proposing or reviewing text | [Contributions overview](contributions/overview.md) |
 | An **editor** maintaining a specification | [Editors](roles/editors.md) |
 | A **Chair, Vice Chair or task force lead** | [WG Chair](roles/wg-chair.md) and [The meeting cycle](meetings/cycle.md) |
 | On the **Steering Committee** | [Steering Committee](roles/steering-committee.md) |
 
-## The rules in brief
-
-1. **Work from the approved baseline.** The WG approves the text that work proceeds from. Every contribution says which baseline version it changes. [The baseline](governance/baseline.md)
-2. **A new draft is a contribution.** A rewrite or restructure, from anyone, is decided by the WG before it replaces the baseline.
-3. **Register contributions in GitHub.** Use the Contribution issue form in the right repository. [Submitting a contribution](contributions/submitting.md)
-4. **Circulate before deciding.** Contributions for a meeting are in 7 calendar days before it. Late material is for discussion only unless nobody objects. [The meeting cycle](meetings/cycle.md)
-5. **Every on-time contribution is on the agenda.** [Setting the agenda](meetings/agenda.md)
-6. **Contributors present their own proposals**, and can answer analysis and objections.
-7. **The WG decides, not individuals.** Consensus first; a Supermajority Vote if consensus cannot be reached. [Decision-making](governance/decision-making.md)
-8. **Every contribution and comment gets a recorded outcome**, with a reason. [Review and disposition](contributions/review-and-disposition.md)
-9. **Reviews and votes happen in GitHub issues**, with a closing time. Email carries the link, not the comments. [Reviews and votes](governance/review-issues.md)
-10. **If it is not recorded, it was not decided.** Decisions go in the minutes and on the issue. [Minutes](meetings/minutes.md)
-11. **Concerns are raised openly.** A procedural appeal can go to the Steering Committee within 30 days. [Decision-making](governance/decision-making.md#if-you-think-the-process-was-not-followed)
-
-## Reading path
-
-1. [Governance structure](governance/structure.md): who decides what.
-2. [Roles and responsibilities](roles/index.md): what each role does.
-3. [Contributions](contributions/overview.md): how to propose and review text.
-4. [Meetings](meetings/cycle.md): the rhythm of notice, agenda, meeting and minutes.
-5. [Working in GitHub](github/overview.md): where things live and how changes reach the baseline.
-
 Use the **Search** box at the top of any page, or the [FAQ](reference/faq.md), for quick answers.
 
-## Where the rules come from
+## Where the rules come from {#where-the-rules-come-from}
 
 | Order | Document | What it covers |
 | --- | --- | --- |
@@ -52,9 +60,9 @@ Use the **Search** box at the top of any page, or the [FAQ](reference/faq.md), f
 | 4 | Policies and procedures approved by the Steering Committee | Including the Appia Working Group Procedures, once approved |
 | 5 | This guide | How to apply the above, day to day |
 
-Where documents conflict, they take precedence in this order ([Membership Agreement §3](governance/membership-agreement.md#ma-3); [Project Charter §20](governance/membership-agreement.md#pc-20)). This guide explains the rules; it does not change them. Items marked **[TO CONFIRM]** are working practice awaiting WG adoption, and are listed on [Points to confirm](reference/open-points.md).
+Where documents conflict, they take precedence in this order ([Membership Agreement §3](governance/membership-agreement.md#ma-3); [Project Charter §20](governance/membership-agreement.md#pc-20)). This guide explains the rules; it does not change them. Items marked **[TO CONFIRM]** are working practice awaiting WG adoption, listed on [Points to confirm](reference/open-points.md).
 
-## How this guide is adopted
+## How this guide is adopted {#how-this-guide-is-adopted}
 
 1. It is circulated to the WG in a [review issue](governance/review-issues.md), like any contribution.
 2. Comments receive a recorded outcome.

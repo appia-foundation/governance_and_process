@@ -5,9 +5,11 @@ title: The Meeting Cycle
 
 import MeetingCycle from '@site/src/components/MeetingCycle';
 
-## In short
+<Summary>
 
 Good decisions need notice. Participants, and the organisations behind them, need to know when meetings are, what will be discussed, and what they are being asked to decide, early enough to read, consult colleagues and prepare a view. Every WG therefore works to a predictable rhythm: a published calendar, a contribution deadline a week before each meeting, the agenda and every contribution circulated with it, and draft minutes within two working days.
+
+</Summary>
 
 ## Rhythm of business
 

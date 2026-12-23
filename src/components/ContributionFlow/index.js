@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import {ACTORS, STEPS} from './steps';
+import {ACTORS, STEPS, STAGES} from './steps';
 import styles from './styles.module.css';
 
 // Desktop grid position of each step (snaking left-right, right-left, left-right).
@@ -39,7 +39,7 @@ function Diagram({filter, onPick}) {
 }
 
 export default function ContributionFlow() {
-  const [open, setOpen] = useState(new Set([0]));
+  const [open, setOpen] = useState(new Set());
   const [filter, setFilter] = useState('all');
 
   const toggle = (i) => {
@@ -59,10 +59,10 @@ export default function ContributionFlow() {
   return (
     <section id="how-contributions-work" className={styles.flow}>
       <div className="container">
-        <h2 className={styles.heading}>How a contribution moves through the Working Group</h2>
+        <h2 className={styles.heading}>How a contribution moves</h2>
         <p className={styles.lede}>
-          Nine steps from a member's idea to agreed text in the baseline. Click a step to see what to do.
-          Pick a role to see only the steps that need you.
+          Nine steps in three stages: <strong>before</strong>, <strong>during</strong> and <strong>after</strong> the meeting.
+          Select a step to see what to do, or pick a role to see only its steps.
         </p>
 
         <div className={styles.controls}>
@@ -95,11 +95,10 @@ export default function ContributionFlow() {
           </button>
         </div>
 
-        <div className="progress-key" aria-hidden="true">
-          <span>Start</span>
-          <span className="progress-key__bar" />
-          <span>Finish</span>
-          <span style={{fontWeight: 400}}>· number colour shows progress; card edge colour shows who acts</span>
+        <div className={styles.stageBar} aria-hidden="true">
+          <span>1 · Before the meeting</span>
+          <span>2 · During</span>
+          <span>3 · After the meeting</span>
         </div>
         <Diagram filter={filter} onPick={pick} />
 
@@ -123,6 +122,7 @@ export default function ContributionFlow() {
                     aria-expanded={isOpen}
                     onClick={() => toggle(i)}>
                     <span className={styles.titleBlock}>
+                      <span className={styles.stage}>Stage {s.stage} · {STAGES[s.stage]}</span>
                       <span className={styles.stepTitle}>{s.title}</span>
                       <span className={styles.summary}>{s.summary}</span>
                     </span>

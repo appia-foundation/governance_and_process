@@ -1,212 +1,133 @@
-.heroBanner {
-  padding: 5rem 0 4rem;
-  text-align: center;
+/* ---------- Hero ---------- */
+.hero {
   position: relative;
   overflow: hidden;
+  padding: 4.5rem 0 4rem;
+  text-align: center;
   background: var(--appia-gradient);
   color: var(--appia-on-dark);
 }
-.heroBanner :global(.hero__title) { color: #ffffff; }
-.heroBanner :global(.hero__subtitle) {
-  color: var(--appia-on-dark-muted);
-  max-width: 760px;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: 1.2rem;
-}
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.85rem;
-  color: var(--appia-on-dark-muted);
-  margin-bottom: 0.75rem;
-}
-@media screen and (max-width: 996px) {
-  .heroBanner { padding: 3rem 1.5rem; }
-}
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  margin-top: 1.5rem;
-  flex-wrap: wrap;
-}
-.sections { padding: 3rem 0; }
-.sectionGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-.sectionCard {
-  display: block;
-  padding: 1.5rem;
-  border-radius: 12px;
-  border: 1px solid var(--ifm-color-emphasis-200);
-  text-decoration: none !important;
-  color: inherit !important;
-  transition: transform 0.15s ease, border-color 0.15s ease;
-}
-.sectionCard:hover { transform: translateY(-2px); border-color: var(--ifm-color-primary); }
-.step {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ifm-color-emphasis-600);
-  margin-bottom: 0.25rem;
-}
-.sectionCard h3 { margin-bottom: 0.5rem; color: var(--ifm-color-primary); }
-.sectionCard p { margin: 0; color: var(--ifm-color-emphasis-700); }
-
-.situations { padding: 3rem 0 1rem; }
-.lede { color: var(--ifm-color-emphasis-700); max-width: 720px; }
-.situationGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
-}
-.situationCard {
-  --accent: var(--appia-navy);
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  padding: 1.5rem;
-  border-radius: 14px;
-  border: 1px solid var(--ifm-color-emphasis-200);
-  border-top: 5px solid var(--accent);
-  text-decoration: none !important;
-  color: inherit !important;
-  background: var(--ifm-background-surface-color);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-.situationCard:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(37, 52, 108, 0.18); }
-.situationCard h3 { margin: 0; font-size: 1.15rem; }
-.navy { --accent: var(--appia-navy); }
-.blue { --accent: var(--appia-blue); }
-.teal { --accent: var(--appia-teal); }
-.amber { --accent: var(--appia-amber); }
-:global([data-theme='dark']) .navy { --accent: #8fb0e3; }
-.icon { font-size: 1.8rem; line-height: 1; }
-.cta { margin-top: auto; padding-top: 0.5rem; font-weight: 600; color: var(--ifm-color-primary); }
-
-.textButton {
-  color: #ffffff !important;
-  font-size: 1.1rem;
-  font-weight: 700;
-  padding: 0.6rem 1.2rem;
-  text-decoration: none !important;
-}
+.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; color: var(--appia-on-dark-muted); margin-bottom: 0.8rem; }
+.title { color: #fff; font-size: 2.9rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 0.9rem; }
+.subtitle { color: var(--appia-on-dark-muted); max-width: 740px; margin: 0 auto; font-size: 1.15rem; line-height: 1.55; }
+.textButton { display: inline-block; color: #fff !important; font-weight: 600; padding: 0.5rem 0.8rem; text-decoration: none !important; }
 .textButton:hover { text-decoration: underline !important; }
-.sectionCard { border-radius: 14px; border-width: 1px; }
-.sectionCard h3 { font-size: 1.35rem; }
 
-/* ---- Landing page layout: sticky "On this page" menu + content ---- */
-.layout {
-  display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
-  gap: 2rem;
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 0 1.5rem;
+/* Three stage cards in the hero: before, during, after */
+.journey { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 960px; margin: 2rem auto 0.8rem; text-align: left; }
+.journeyCard {
+  position: relative; display: flex; flex-direction: column; gap: 0.2rem;
+  padding: 1rem 1.1rem 1.05rem 3.4rem; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.97); color: #1b2750 !important; text-decoration: none !important;
+  border-top: 5px solid var(--c); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s, box-shadow 0.15s;
 }
+.journeyCard:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.26); }
+.journeyNum {
+  position: absolute; left: 0.95rem; top: 1rem; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; color: #fff; background: var(--c);
+}
+.journeyStage { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); }
+:global([data-theme='dark']) .journeyCard { --c-light: var(--c); }
+.journeyTitle { font-weight: 700; font-size: 1.02rem; color: #1b2750; }
+.journeyText { font-size: 0.88rem; color: #4a5675; }
+@media (max-width: 900px) { .journey { grid-template-columns: 1fr; } }
+@media screen and (max-width: 996px) { .hero { padding: 3rem 1.25rem 2.5rem; } .title { font-size: 2.2rem; } }
+
+/* ---------- Layout: sticky "On this page" menu + content ---------- */
+.layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; max-width: 1320px; margin: 0 auto; padding: 0 1.5rem 2rem; }
 .content { min-width: 0; }
 .content :global(.container) { max-width: none; padding-left: 0; padding-right: 0; }
-.content > section,
-.content :global(#how-contributions-work),
-.content :global(#meeting-cycle) { scroll-margin-top: 5rem; }
+.content > section, .content :global(#how-contributions-work), .content :global(#meeting-cycle) { scroll-margin-top: 5rem; }
 
 .toc {
-  position: sticky;
-  top: calc(var(--ifm-navbar-height) + 1.5rem);
-  align-self: start;
-  margin-top: 2rem;
-  padding: 1rem 0.75rem 1rem 1rem;
-  border-radius: 14px;
-  border: 1px solid var(--ifm-color-emphasis-200);
-  background: var(--ifm-background-surface-color);
+  position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; z-index: 3;
+  margin-top: -2rem; padding: 1rem 0.75rem 0.85rem;
+  border-radius: 14px; border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color); box-shadow: 0 10px 28px rgba(37, 52, 108, 0.14);
 }
-.tocTitle { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); margin: 0 0 0.6rem; }
-.tocList { list-style: none; margin: 0; padding: 0; position: relative; }
-.tocList::before {
-  content: '';
-  position: absolute;
-  left: 0.8rem;
-  top: 0.9rem;
-  bottom: 0.9rem;
-  width: 3px;
-  margin-left: -1.5px;
-  border-radius: 2px;
-  background: var(--stage-gradient);
-  opacity: 0.35;
-}
+.tocTitle { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--appia-navy); margin: 0 0.3rem 0.5rem; }
+:global([data-theme='dark']) .tocTitle { color: var(--ifm-color-primary); }
+.tocList { list-style: none; margin: 0; padding: 0; }
 .tocList li { margin: 0; }
 .tocLink {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.45rem 0.5rem 0.45rem 0;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--ifm-color-emphasis-700) !important;
-  text-decoration: none !important;
+  display: flex; align-items: center; gap: 0.55rem; padding: 0.42rem 0.5rem; border-radius: 8px;
+  font-size: 0.88rem; font-weight: 500; color: var(--ifm-color-emphasis-700) !important; text-decoration: none !important;
   transition: background 0.15s, color 0.15s;
 }
 .tocLink:hover { background: var(--ifm-color-emphasis-100); }
 .tocNum {
-  flex: 0 0 1.6rem;
-  height: 1.6rem;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.8rem;
-  font-weight: 800;
-  background: var(--ifm-background-surface-color);
-  border: 2px solid var(--stage);
-  color: var(--stage);
-  z-index: 1;
-  transition: background 0.15s, color 0.15s, transform 0.15s;
+  flex: 0 0 1.45rem; height: 1.45rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 0.74rem; font-weight: 700; color: var(--c); border: 2px solid var(--c); background: var(--ifm-background-surface-color);
 }
-.tocDone .tocNum { background: var(--stage); color: #fff; }
-.tocActive { color: var(--ifm-font-color-base) !important; background: var(--ifm-color-emphasis-100); }
-.tocActive .tocNum { background: var(--stage); color: #fff; transform: scale(1.15); box-shadow: 0 0 0 4px color-mix(in srgb, var(--stage) 25%, transparent); }
-:global([data-theme='dark']) .tocDone .tocNum,
+.tocDone .tocNum { background: color-mix(in srgb, var(--c) 15%, transparent); }
+.tocActive { color: var(--ifm-color-primary) !important; font-weight: 700; background: color-mix(in srgb, var(--c) 10%, transparent); box-shadow: inset 3px 0 0 var(--c); }
+.tocActive .tocNum { background: var(--c); color: #fff; }
 :global([data-theme='dark']) .tocActive .tocNum { color: #0b1220; }
 
-/* ---- Smaller cards so the page can be taken in at a glance ---- */
-.sections { padding: 2rem 0 1rem; }
-.sectionGrid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.8rem; margin-top: 1rem; }
-.sectionCard { padding: 0.85rem 1rem; border-radius: 12px; }
-.sectionCard h3 { font-size: 1.02rem; margin-bottom: 0.25rem; }
-.sectionCard p { font-size: 0.85rem; line-height: 1.4; }
-.situations { padding: 2rem 0 0.5rem; }
-.situationGrid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.8rem; margin-top: 1rem; }
-.situationCard { padding: 0.85rem 1rem; gap: 0.25rem; border-radius: 12px; border-top-width: 4px; }
-.situationCard h3 { font-size: 0.98rem; line-height: 1.3; }
-.icon { font-size: 1.25rem; }
-.cta { font-size: 0.85rem; padding-top: 0.3rem; }
+/* ---------- About strip, overlapping the hero, and the rule panel ---------- */
+.about { margin-top: -2rem; position: relative; z-index: 2; }
+.aboutGrid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  border: 1px solid var(--ifm-color-emphasis-200); border-radius: 14px; overflow: hidden;
+  background: var(--ifm-background-surface-color); box-shadow: 0 10px 28px rgba(37, 52, 108, 0.1);
+}
+.aboutItem { padding: 1rem 1.2rem; border-left: 4px solid var(--stage-1); }
+.aboutItem:nth-child(2) { border-left-color: var(--stage-4); }
+.aboutItem:nth-child(3) { border-left-color: var(--stage-6); }
+.aboutItem:nth-child(4) { border-left-color: var(--stage-9); }
+.aboutItem p { margin: 0.3rem 0 0; font-size: 0.9rem; line-height: 1.5; }
+.aboutLabel { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.rule {
+  display: flex; align-items: center; gap: 1.1rem; margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--appia-navy) 22%, transparent);
+  background: color-mix(in srgb, var(--appia-blue) 6%, var(--ifm-background-surface-color));
+}
+.ruleIcon { flex: none; width: 2.8rem; height: 2.8rem; border-radius: 12px; display: grid; place-items: center; font-size: 1.5rem; font-weight: 700; color: #fff; background: var(--appia-gradient); }
+.ruleTitle { margin: 0; font-weight: 700; font-size: 1.05rem; color: var(--ifm-color-primary); }
+.ruleText { margin: 0.2rem 0 0; color: var(--ifm-color-emphasis-800); font-size: 0.92rem; }
+.ruleLink { margin-left: auto; flex: none; font-weight: 700; }
+@media (max-width: 700px) { .rule { flex-wrap: wrap; } .ruleLink { margin-left: 0; } }
 
-/* ---- Small screens: the menu becomes a sticky strip of numbered chips ---- */
+/* ---------- Where are you? ---------- */
+.situations { padding: 2rem 0 0.5rem; }
+.lede { color: var(--ifm-color-emphasis-700); max-width: 720px; margin-bottom: 0; font-size: 0.95rem; }
+.stageGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stageCol { display: flex; flex-direction: column; gap: 0.55rem; }
+.stageHead { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.1rem; padding-bottom: 0.4rem; border-bottom: 3px solid var(--c); font-weight: 700; color: var(--c); font-size: 0.92rem; }
+.stageNum { width: 1.5rem; height: 1.5rem; border-radius: 50%; display: grid; place-items: center; font-size: 0.78rem; color: #fff; background: var(--c); }
+:global([data-theme='dark']) .stageNum { color: #0b1220; }
+.stageCard {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.5rem; padding: 0.7rem 0.85rem; border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200); border-left: 4px solid var(--c);
+  background: var(--ifm-background-surface-color); color: inherit !important; text-decoration: none !important;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.stageCard:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(37, 52, 108, 0.12); }
+.icon { font-size: 1.15rem; line-height: 1; }
+.stageCardTitle { flex: 1 1 0; min-width: 0; font-weight: 700; font-size: 0.9rem; line-height: 1.3; }
+.cta { flex-basis: 100%; font-weight: 600; font-size: 0.82rem; color: var(--ifm-color-primary); }
+@media (max-width: 900px) { .stageGrid { grid-template-columns: 1fr; } }
+
+/* ---------- Governance and reference ---------- */
+.sections { padding: 2rem 0 0.5rem; }
+.sectionGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.sectionCard {
+  display: block; padding: 0.8rem 1rem; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color); color: inherit !important; text-decoration: none !important;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.sectionCard:hover { transform: translateY(-2px); border-color: var(--ifm-color-primary); box-shadow: 0 6px 16px rgba(37, 52, 108, 0.1); }
+.kicker { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--appia-teal); }
+.sectionCard h3 { margin: 0.15rem 0 0.3rem; color: var(--ifm-color-primary); font-size: 1rem; }
+.sectionCard p { margin: 0; color: var(--ifm-color-emphasis-700); font-size: 0.85rem; line-height: 1.45; }
+
+/* ---------- Small screens: the menu becomes a sticky strip of numbered chips ---------- */
 @media (max-width: 996px) {
-  .layout { grid-template-columns: 1fr; gap: 0; padding: 0 1rem; }
-  .toc {
-    top: var(--ifm-navbar-height);
-    z-index: 5;
-    margin: 0 -1rem;
-    padding: 0.5rem 1rem;
-    border-radius: 0;
-    border-width: 0 0 1px;
-    overflow-x: auto;
-  }
+  .layout { grid-template-columns: 1fr; gap: 0; padding: 0 1rem 2rem; }
+  .toc { top: var(--ifm-navbar-height); margin: 0 -1rem 1rem; padding: 0.45rem 1rem; border-radius: 0; border-width: 0 0 1px; box-shadow: none; overflow-x: auto; }
   .tocTitle { display: none; }
-  .tocList { display: flex; gap: 0.4rem; }
-  .tocList::before { display: none; }
-  .tocLink { white-space: nowrap; padding: 0.3rem 0.6rem 0.3rem 0.3rem; font-size: 0.8rem; }
+  .tocList { display: flex; gap: 0.35rem; }
+  .tocLink { white-space: nowrap; padding: 0.3rem 0.6rem 0.3rem 0.3rem; font-size: 0.8rem; box-shadow: none; }
+  .about { margin-top: 0; }
 }

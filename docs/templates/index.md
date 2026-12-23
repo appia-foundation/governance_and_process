@@ -3,9 +3,11 @@ sidebar_position: 1
 title: Templates
 ---
 
-## In short
+<Summary>
 
 Copy-ready templates for the documents and emails in this guide. Code blocks have a copy button in the top right; emails have **Copy email** and **Copy subject** buttons.
+
+</Summary>
 
 Placeholders are in [square brackets] and must be replaced before use.
 

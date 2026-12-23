@@ -9,11 +9,19 @@ export const ACTORS = {
   editor: {label: 'Editors', person: ''},
 };
 
+// The three stages of the meeting cycle.
+export const STAGES = {
+  1: 'Before the meeting',
+  2: 'During the meeting',
+  3: 'After the meeting',
+};
+
 const C = '/docs/contributions';
 const M = '/docs/meetings';
 
 export const STEPS = [
   {
+    stage: 1,
     title: 'Raise the contribution',
     actor: 'contrib',
     summary: 'Open a Contribution issue against the current baseline.',
@@ -28,6 +36,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 1,
     title: 'Meet the deadline',
     actor: 'contrib',
     summary: 'Seven calendar days before the meeting, so it can be circulated.',
@@ -41,6 +50,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 1,
     title: 'Put it on the agenda',
     actor: 'chair',
     summary: 'Every contribution received by the deadline is listed on the draft agenda.',
@@ -55,6 +65,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 1,
     title: 'Review before the meeting',
     actor: 'wg',
     summary: 'Participants read the material and comment on the issue.',
@@ -68,6 +79,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 2,
     title: 'Present it',
     actor: 'contrib',
     summary: 'The contributor presents and answers questions.',
@@ -81,6 +93,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 2,
     title: 'Discuss and decide',
     actor: 'chair',
     summary: 'The Chair calls consensus, or the WG moves to a vote.',
@@ -94,6 +107,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 3,
     title: 'Record the decision',
     actor: 'chair',
     summary: 'Minutes and the issue say what was decided and why.',
@@ -107,6 +121,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 3,
     title: 'Implement in the working draft',
     actor: 'editor',
     summary: 'Editors make the agreed change by pull request.',
@@ -120,6 +135,7 @@ export const STEPS = [
     ],
   },
   {
+    stage: 3,
     title: 'Approve into the baseline',
     actor: 'wg',
     summary: 'The WG approves the updated draft; a Chair merges.',

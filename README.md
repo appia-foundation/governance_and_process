@@ -1,4 +1,4 @@
-# Appia Foundation: Governance and Process
+# Appia Foundation: Specification Collaboration and Governance
 
 > **Status: DRAFT for Working Group adoption, 19 December 2026.** Not yet agreed by any Appia Working Group or the Steering Committee. Items marked **[TO CONFIRM]** are proposals.
 

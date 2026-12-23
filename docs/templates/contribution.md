@@ -38,7 +38,7 @@ body:
         - Make your contribution against the **current baseline** of the specification, and say which version in the summary.
         - Once submitted, this issue is circulated to the Working Group for review. Members comment here, not by email.
 
-        How contributions are handled: [Governance and Process guide](https://appia-foundation.github.io/governance_and_process_guidelines/docs/contributions/submitting)
+        How contributions are handled: [Specification Collaboration and Governance guide](https://appia-foundation.github.io/governance_and_process_guidelines/docs/contributions/submitting)
   - type: dropdown
     id: spec
     attributes:

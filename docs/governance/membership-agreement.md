@@ -4,9 +4,11 @@ title: Membership Agreement Package
 toc_max_heading_level: 3
 ---
 
-## In short
+<Summary>
 
 Every Appia member signs the same **Membership Agreement Package**. It is the source of the binding rules in this guide: who may take part, how decisions are made, how deliverables are approved, the intellectual property terms that apply to contributions, and the sponsorship fees. This page reproduces the **full text** of the package, section by section in its own numbering, with the options selected for Appia marked ☑ and the options not selected marked ☐. Every clause has its own link, so other pages in this guide point to the exact clause.
+
+</Summary>
 
 :::caution The PDF is the authoritative text
 This page reproduces the Appia Membership Agreement Package (**JDF v6.0, APPIA 1.0, dated 2 April 2026**) for ease of reading and linking. If anything here differs from the PDF, or from an executed agreement, those control. This page is not legal advice; ask your own legal team about anything that affects your organisation.

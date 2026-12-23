@@ -6,9 +6,11 @@ sidebar_label: Overview
 
 import {IssueToBaseline, BranchModel} from '@site/src/components/GitFlow';
 
-## In short
+<Summary>
 
 GitHub is the record. Every contribution, comment, decision, working draft and baseline lives in the repository, so everyone sees the same thing and there is a trail of who proposed what, when, and what was decided. Email and chat are only for pointing people to it.
+
+</Summary>
 
 Everything can be done in the browser. If you are new to GitHub, see the [GitHub Quick Reference](how-to.md) and practise in the [Member Test Repository](member-test-repository.md).
 

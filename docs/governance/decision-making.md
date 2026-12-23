@@ -22,6 +22,18 @@ import QuickGuide from '@site/src/components/QuickGuide';
   ]}
 />
 
+## How a decision is reached {#how-a-decision-is-reached}
+
+<Decision
+  start="The Chair states the proposed outcome and calls for objections"
+  question="Is there Consensus (general agreement, no sustained objection)?"
+  yes="Decided. Recorded in the minutes and on the issue."
+  no="Allow more time, revise the proposal, or move to a vote."
+  question2="Supermajority Vote: do at least 75% of all Active Voting Members vote yes?"
+  yes2="Carried. Recorded with the vote count."
+  no2="Not carried. The proposal is not adopted."
+/>
+
 ## Consensus first
 
 The WG "will endeavor to make all decisions by Consensus" ([Appendix A §3.1](membership-agreement.md#app-a-3-1)) **(Charter)**.

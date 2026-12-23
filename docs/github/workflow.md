@@ -3,9 +3,11 @@ sidebar_position: 3
 title: Issues, Labels and Branches
 ---
 
-## In short
+<Summary>
 
 Each issue moves through `status:` labels from submission to decision. Agreed changes reach the working draft by pull request into the task force or specification branch, and the baseline by pull request into `dev`, merged by the Chair or Vice Chair after WG approval. `main` changes only after Steering Committee Final Approval. The diagrams are on [Working in GitHub](overview.md).
+
+</Summary>
 
 ## Issue status
 

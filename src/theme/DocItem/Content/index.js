@@ -2,6 +2,8 @@ import React, {useEffect} from 'react';
 import {useLocation} from '@docusaurus/router';
 import Admonition from '@theme/Admonition';
 import Content from '@theme-original/DocItem/Content';
+import {useDoc} from '@docusaurus/plugin-content-docs/client';
+import StageBar, {PAGE_STAGE} from '@site/src/components/StageBar';
 
 function toPlain(node) {
   if (node.tagName === 'UL' || node.tagName === 'OL') {
@@ -91,10 +93,14 @@ function useEmailCopyButtons() {
 
 // This guide is a draft for Working Group adoption. The banner is injected above every page,
 // rather than written into each file, so it can be removed in one place once the WG adopts it.
+// Pages in the meeting cycle also show which stage they belong to.
 export default function ContentWrapper(props) {
   useEmailCopyButtons();
+  const {metadata} = useDoc();
+  const stage = PAGE_STAGE[metadata.id];
   return (
     <>
+      {stage && <StageBar current={stage} />}
       <Admonition type="caution" title="Draft for Working Group adoption. Items marked TO CONFIRM are proposals, not agreed rules." />
       <Content {...props} />
     </>

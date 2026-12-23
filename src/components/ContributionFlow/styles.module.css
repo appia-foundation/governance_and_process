@@ -249,3 +249,16 @@
     color: var(--ifm-color-emphasis-600);
   }
 }
+
+/* Stage strip above the diagram: 4 steps before, 2 during, 3 after */
+.stageBar {
+  display: grid; grid-template-columns: 4fr 2fr 3fr; gap: 3px; margin: 0 0 0.75rem;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fff;
+}
+.stageBar span { padding: 0.3rem 0.6rem; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stageBar span:nth-child(1) { background: var(--before); }
+.stageBar span:nth-child(2) { background: var(--during); }
+.stageBar span:nth-child(3) { background: var(--after); }
+:global([data-theme='dark']) .stageBar { color: #0b1220; }
+.stage { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--stage); margin-bottom: 0.1rem; }
+@media (min-width: 997px) { .stageBar { grid-template-columns: 1fr 1fr 1fr; } }
