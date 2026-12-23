@@ -29,7 +29,7 @@ The specification repository on GitHub is the record: contributions, comments, d
 | --- | --- |
 | `core-specifications` | The six Appia core specifications, their issues, pull requests, project board and the repository's own `GOVERNANCE.md`, `CONTRIBUTING.md` and guides |
 | `TF-Conformity-Assessment` | The Conformity Assessment task force's documents, issues and pull requests |
-| `governance_and_process` | This guide |
+| `governance_and_process_guidelines` | This guide |
 | [`member-test-repository`](member-test-repository.md) | Sandbox to practise issues, branches, pull requests and reviews ([open on GitHub](https://github.com/appia-foundation/member-test-repository)) |
 | `Membership-Support` | How organisations join Appia |
 

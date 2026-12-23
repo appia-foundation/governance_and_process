@@ -30,7 +30,7 @@ If you change a timing (for example the contribution deadline), change it in `Me
 
 ```bash
 npm install
-npm start       # local preview at http://localhost:3000/governance_and_process/
+npm start       # local preview at http://localhost:3000/governance_and_process_guidelines/
 npm run build   # static output in build/
 ```
 
@@ -42,7 +42,7 @@ Broken internal links fail the build.
 
 ## Publishing
 
-Every push to `main` builds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`. In the repository settings, under Pages, set the source to **GitHub Actions**. The site is then at https://appia-foundation.github.io/governance_and_process/.
+Every push to `main` builds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`. In the repository settings, under Pages, set the source to **GitHub Actions**. The site is then at https://appia-foundation.github.io/governance_and_process_guidelines/.
 
 GitHub Pages is only available for a private repository on a paid GitHub plan. While this repository is private on the free plan, preview the site locally, or make the repository public once the Project agrees the content can be public.
 

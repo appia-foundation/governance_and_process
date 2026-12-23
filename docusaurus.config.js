@@ -1,7 +1,7 @@
 // @ts-check
 
 const SITE = 'https://appiafoundation.org';
-const REPO = 'https://github.com/appia-foundation/governance_and_process';
+const REPO = 'https://github.com/appia-foundation/governance_and_process_guidelines';
 const LOGO_WHITE = 'img/Appia-logo_horizontal-white.svg';
 const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
@@ -11,11 +11,11 @@ const config = {
   tagline: 'How Appia Working Groups make contributions, run meetings, take decisions and use GitHub',
   favicon: ICON_COLOUR,
 
-  // GitHub Pages: https://appia-foundation.github.io/governance_and_process/
+  // GitHub Pages: https://appia-foundation.github.io/governance_and_process_guidelines/
   url: 'https://appia-foundation.github.io',
-  baseUrl: '/governance_and_process/',
+  baseUrl: '/governance_and_process_guidelines/',
   organizationName: 'appia-foundation',
-  projectName: 'governance_and_process',
+  projectName: 'governance_and_process_guidelines',
   trailingSlash: false,
 
   onBrokenLinks: 'throw',

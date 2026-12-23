@@ -26,8 +26,8 @@ jobs:
           cache: npm
       - run: npm install
       - run: npm run build
-      # Serve the build under its base path so root-relative links (/governance_and_process/...) resolve.
-      - run: mkdir -p site && cp -r build site/governance_and_process
+      # Serve the build under its base path so root-relative links (/governance_and_process_guidelines/...) resolve.
+      - run: mkdir -p site && cp -r build site/governance_and_process_guidelines
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
@@ -42,7 +42,7 @@ jobs:
             --timeout 30
             --accept 200,203,206,429
             --exclude 'github\.com/appia-foundation/(core-specifications|TF-Conformity-Assessment|tf-conformity-assessment)'
-            --exclude 'appia-foundation\.github\.io/governance_and_process'
+            --exclude 'appia-foundation\.github\.io/governance_and_process_guidelines'
             --exclude '^https://www\.iso\.org/'
             --exclude '^https://(www\.)?ansi\.org/'
             --exclude '^https://github\.com/signup'

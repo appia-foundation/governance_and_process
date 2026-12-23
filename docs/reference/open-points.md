@@ -42,6 +42,6 @@ These are the proposals in this guide that need a WG decision before it is adopt
 ## Suggested route to adoption
 
 1. Share this draft with WG participants and spec editors, as a contribution, before the January follow-up meeting.
-2. Take comments on the `governance_and_process` repository issues.
+2. Take comments on the `governance_and_process_guidelines` repository issues.
 3. Agree the decisions above at the January meeting, and record them.
 4. Update the repositories (issue form, labels, links from `CONTRIBUTING.md`) and remove the draft banner.
