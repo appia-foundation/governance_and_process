@@ -50,3 +50,12 @@
   .item { grid-template-columns: 1fr; gap: 0.25rem; }
   .when { padding-top: 0; }
 }
+
+/* Wide screens (landing page): the cycle as a grid of cards, two rows of four */
+@media (min-width: 1200px) {
+  .wrap .timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; border: none; padding: 0; }
+  .wrap .item { grid-template-columns: 1fr; gap: 0.3rem; padding: 0; }
+  .wrap .item::before { display: none; }
+  .wrap .when { padding-top: 0; }
+  .wrap .card { height: 100%; }
+}

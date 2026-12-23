@@ -262,3 +262,10 @@
 :global([data-theme='dark']) .stageBar { color: #0b1220; }
 .stage { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--stage); margin-bottom: 0.1rem; }
 @media (min-width: 997px) { .stageBar { grid-template-columns: 1fr 1fr 1fr; } }
+
+/* Wide screens: step cards in two columns, so the list is half as long */
+@media (min-width: 1200px) {
+  .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.25rem; align-items: start; }
+  .step { padding-bottom: 0.8rem; }
+  .step::before { display: none; }
+}

@@ -131,3 +131,9 @@
   .tocLink { white-space: nowrap; padding: 0.3rem 0.6rem 0.3rem 0.3rem; font-size: 0.8rem; box-shadow: none; }
   .about { margin-top: 0; }
 }
+
+/* ---------- Use the full width: menu hard left, content fills the rest ---------- */
+@media (min-width: 997px) {
+  .layout { max-width: none; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.75rem; padding: 0 1.25rem 2rem 1rem; }
+  .sectionGrid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+}
