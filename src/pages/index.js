@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
@@ -58,7 +58,7 @@ function HomepageHeader() {
 
 function Situations() {
   return (
-    <section className={styles.situations}>
+    <section className={styles.situations} id="situations">
       <div className="container">
         <Heading as="h2">What do you need to do?</Heading>
         <p className={styles.lede}>Pick the situation you are in. Each page says who does what, by when, and how it is recorded.</p>
@@ -76,9 +76,9 @@ function Situations() {
   );
 }
 
-function Cards({title, items}) {
+function Cards({title, items, id}) {
   return (
-    <section className={styles.sections}>
+    <section className={styles.sections} id={id}>
       <div className="container">
         <Heading as="h2">{title}</Heading>
         <div className={styles.sectionGrid}>
@@ -94,17 +94,81 @@ function Cards({title, items}) {
   );
 }
 
+// "On this page" menu: numbered, sticky, and highlights the section you are reading.
+const TOC = [
+  {id: 'guide-sections', label: 'Guide sections'},
+  {id: 'situations', label: 'What do you need to do?'},
+  {id: 'how-contributions-work', label: 'How a contribution moves'},
+  {id: 'meeting-cycle', label: 'The meeting cycle'},
+];
+
+function OnThisPage() {
+  const [active, setActive] = useState(TOC[0].id);
+  useEffect(() => {
+    const onScroll = () => {
+      const offset = 140;
+      let current = TOC[0].id;
+      TOC.forEach(({id}) => {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top - offset <= 0) current = id;
+      });
+      // At the very bottom, the last section is the one being read.
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = TOC[TOC.length - 1].id;
+      setActive(current);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive: true});
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
+  const activeIndex = TOC.findIndex((s) => s.id === active);
+  const navRef = useRef(null);
+  // On small screens the menu scrolls sideways: keep the current item in view.
+  useEffect(() => {
+    const nav = navRef.current;
+    const link = nav && nav.querySelector('[aria-current="location"]');
+    if (nav && link && nav.scrollWidth > nav.clientWidth) {
+      nav.scrollTo({left: link.offsetLeft - 16, behavior: 'smooth'});
+    }
+  }, [active]);
+  return (
+    <nav className={styles.toc} aria-label="On this page" ref={navRef}>
+      <p className={styles.tocTitle}>On this page</p>
+      <ol className={styles.tocList}>
+        {TOC.map((s, i) => (
+          <li key={s.id}>
+            <a
+              href={`#${s.id}`}
+              className={clsx(styles.tocLink, i === activeIndex && styles.tocActive, i < activeIndex && styles.tocDone)}
+              aria-current={i === activeIndex ? 'location' : undefined}
+              style={{'--stage': `var(--stage-${Math.round(1 + (i * 8) / (TOC.length - 1))})`}}>
+              <span className={styles.tocNum}>{i + 1}</span>
+              <span>{s.label}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export default function Home() {
   return (
     <Layout
       title="Governance and Process"
       description="How Appia Foundation Working Groups make contributions, run meetings, take decisions and use GitHub.">
       <HomepageHeader />
-      <main>
-        <Cards title="Guide sections" items={SECTIONS} />
-        <Situations />
-        <ContributionFlow />
-        <MeetingCycle />
+      <main className={styles.layout}>
+        <OnThisPage />
+        <div className={styles.content}>
+          <Cards title="Guide sections" items={SECTIONS} id="guide-sections" />
+          <Situations />
+          <ContributionFlow />
+          <MeetingCycle />
+        </div>
       </main>
     </Layout>
   );
