@@ -58,6 +58,8 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: ICON_COLOUR,
+      // Sidebar sections start closed; opening one closes the others.
+      docs: { sidebar: { autoCollapseCategories: true } },
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
         title: 'Governance and Process',
