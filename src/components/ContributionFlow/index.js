@@ -23,7 +23,7 @@ function Diagram({filter, onPick}) {
             type="button"
             data-actor={s.actor}
             className={clsx(styles.dnode, dim && styles.dim)}
-            style={{'--r': POS[i][0], '--c': POS[i][1]}}
+            style={{'--r': POS[i][0], '--c': POS[i][1], '--stage': `var(--stage-${i + 1})`}}
             onClick={() => onPick(i)}>
             <span className={styles.dnum}>{i + 1}</span>
             <span className={styles.dtitle}>{s.title}</span>
@@ -95,6 +95,12 @@ export default function ContributionFlow() {
           </button>
         </div>
 
+        <div className="progress-key" aria-hidden="true">
+          <span>Start</span>
+          <span className="progress-key__bar" />
+          <span>Finish</span>
+          <span style={{fontWeight: 400}}>· number colour shows progress; card edge colour shows who acts</span>
+        </div>
         <Diagram filter={filter} onPick={pick} />
 
         <ol className={styles.steps}>
@@ -107,6 +113,7 @@ export default function ContributionFlow() {
                 key={s.title}
                 id={`step-${i + 1}`}
                 data-actor={s.actor}
+                style={{'--stage': `var(--stage-${i + 1})`}}
                 className={clsx(styles.step, dim && styles.dim, isOpen && styles.open)}>
                 <div className={styles.node} aria-hidden="true">{i + 1}</div>
                 <div className={styles.card}>

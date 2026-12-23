@@ -5,7 +5,7 @@ title: Editors
 
 ## Purpose
 
-Editors (and co-editors) are custodians of one specification's text. They keep the working draft technically coherent and make it reflect exactly what the Working Group has decided. They analyse, recommend and draft, in the open. They do not decide the content. The Charter does not define the role; this page sets it out for Appia WGs, based on common standards-body practice. **[TO CONFIRM]** that editors are designated by WG decision, recorded in the minutes.
+Editors (and co-editors) are custodians of one specification's text. They keep the working draft technically coherent and make it reflect exactly what the Working Group has decided. They analyse, recommend and draft, in the open. They do not decide the content. The Charter does not define the role; this page sets it out for Appia WGs, based on common standards-body practice. Editors are designated by WG decision for each specification, from open nominations, and recorded in the minutes **[TO CONFIRM]**. See [How people are appointed](index.md#how-people-are-appointed).
 
 ## Responsibilities
 
@@ -36,7 +36,7 @@ Editors (and co-editors) are custodians of one specification's text. They keep t
 
 ## Authority
 
-| Editors MAY | Editors MUST NOT |
+| Editors may | Editors must not |
 | --- | --- |
 | Make editorial changes: spelling, grammar, formatting, numbering, cross-references, consistent terms | Make a substantive change (one that alters a requirement, its scope or how it is implemented) without a WG decision |
 | Implement WG decisions, choosing wording where the decision leaves room | Go beyond or against what the WG decided |
@@ -47,15 +47,15 @@ Editors (and co-editors) are custodians of one specification's text. They keep t
 | Ask the WG to decide an open point | Treat an editors' discussion as a WG decision |
 | Merge into their own specification branch | Merge into `dev` or `main` |
 
-When in doubt whether a change is editorial or substantive, editors MUST treat it as substantive and refer it to the WG. A participant who considers an "editorial" change substantive MAY ask for it to be reverted and brought to the WG.
+When in doubt whether a change is editorial or substantive, editors must treat it as substantive and refer it to the WG. A participant who considers an "editorial" change substantive may ask for it to be reverted and brought to the WG.
 
 ## Editors' meetings
 
-Editors MAY meet to prepare drafts, triage and plan. These are working sessions, not WG meetings:
+Editors may meet to prepare drafts, triage and plan. These are working sessions, not WG meetings:
 
-- They MUST NOT take decisions on the WG's behalf.
-- Any proposal they produce MUST be brought to the WG as a contribution, circulated by the deadline.
-- A short note of what was discussed SHOULD be posted on the relevant issues, so participants are not surprised in the WG meeting. **[TO CONFIRM]**
+- They must not take decisions on the WG's behalf.
+- Any proposal they produce must be brought to the WG as a contribution, circulated by the deadline.
+- A short note of what was discussed should be posted on the relevant issues, so participants are not surprised in the WG meeting. **[TO CONFIRM]**
 
 ## Further reading
 

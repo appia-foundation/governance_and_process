@@ -7,7 +7,7 @@ title: Task Force Leads
 
 A Working Group can set up a **task force** (or ad hoc group) to work on a defined question, such as conformity assessment or evaluation criteria. A Task Force Lead runs it and brings its results back to the WG.
 
-The Charter does not mention task forces, so the role is working practice. A task force works **under** its Working Group: it prepares material and recommendations, and the WG decides. **[TO CONFIRM]** that task forces are set up, and their leads appointed, by WG decision recorded in the minutes.
+The Charter does not mention task forces, so the role is working practice. A task force works **under** its Working Group: it prepares material and recommendations, and the WG decides. Task forces are set up, and their leads appointed from open nominations, by WG decision recorded in the minutes **[TO CONFIRM]**. See [How people are appointed](index.md#how-people-are-appointed).
 
 ## Responsibilities
 
@@ -41,7 +41,7 @@ Task Force Leads follow the same process as the WG Chair, for their task force:
 
 ## Limits
 
-A Task Force Lead MUST NOT:
+A Task Force Lead must not:
 
 - Take decisions on the WG's behalf, or present a task force recommendation as a WG decision.
 - Change a Core Specification directly: changes go through the specification's editors and the WG.

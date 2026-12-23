@@ -31,8 +31,8 @@ The WG "will endeavor to make all decisions by Consensus" ([Appendix A §3.1](me
 | Position | Meaning | Effect on Consensus |
 | --- | --- | --- |
 | **Support** | The participant agrees, or can accept the proposal. | Contributes to Consensus. |
-| **Comment** | A concern the WG MUST consider. It MAY be addressed or, with a stated reason, not taken up. | Does not block. |
-| **Objection** | The participant cannot accept the proposal and states why. The WG MUST consider it and attempt to resolve it. | Blocks until resolved or withdrawn. |
+| **Comment** | A concern the WG must consider. It may be addressed or, with a stated reason, not taken up. | Does not block. |
+| **Objection** | The participant cannot accept the proposal and states why. The WG must consider it and attempt to resolve it. | Blocks until resolved or withdrawn. |
 | **Sustained objection** | An objection maintained after discussion. | While it stands, there is no Consensus. |
 | **Abstention** | The participant takes no position. | Does not block. |
 
@@ -40,10 +40,10 @@ Consensus is assessed on the **substance of objections, not the number of voices
 
 When assessing Consensus, the Chair:
 
-- MUST make sure each objection is heard and understood, and that the objector has had a fair opportunity to explain it, before declaring Consensus.
-- SHOULD ask a participant with a minority objection whether recording it in the minutes is sufficient, or whether they sustain it.
-- MUST NOT treat silence in a sparsely attended meeting as Consensus on a contested item.
-- MAY use informal tools (a show of hands, a straw poll) to gauge the room. These inform the assessment; they are not formal votes.
+- must make sure each objection is heard and understood, and that the objector has had a fair opportunity to explain it, before declaring Consensus.
+- should ask a participant with a minority objection whether recording it in the minutes is sufficient, or whether they sustain it.
+- must not treat silence in a sparsely attended meeting as Consensus on a contested item.
+- may use informal tools (a show of hands, a straw poll) to gauge the room. These inform the assessment; they are not formal votes.
 
 ## When Consensus cannot be reached: the Supermajority Vote
 
@@ -54,7 +54,7 @@ If Consensus cannot be reached, the WG decides by **Supermajority Vote** of the 
 | Threshold | Affirmative vote of at least **75% of all Active Voting Members** of the WG: the denominator is all eligible voters, not those present | [Project Charter §22.15](membership-agreement.md#pc-22-15) |
 | Electorate | Steering and General Members that are Active Voting Members; Contributor Members and non-members do not vote | [§22.1](membership-agreement.md#pc-22-1), [§5.3](membership-agreement.md#pc-5-3) |
 | Weight | One vote per Member, including its Affiliates | [§22.1](membership-agreement.md#pc-22-1) |
-| Question | MUST be answerable yes or no, for example "Shall the WG adopt contribution #61 as the baseline for clause 5?" | [Appendix A §3.3](membership-agreement.md#app-a-3-3) |
+| Question | must be answerable yes or no, for example "Shall the WG adopt contribution #61 as the baseline for clause 5?" | [Appendix A §3.3](membership-agreement.md#app-a-3-3) |
 | Electronic ballot | No advance notice required; yes/no options only; open for **at least 7 days** | [Appendix A §3.3](membership-agreement.md#app-a-3-3) |
 | Record | Votes for and against, non-voters and whether the threshold was met, in the minutes or a decision record | This guide |
 
@@ -73,7 +73,7 @@ The Charter notice requirements can be overridden only by unanimous consent of a
 
 ## Decisions outside a meeting
 
-Outside a meeting, every decision MUST be hosted in a **GitHub issue**; email carries the link only.
+Outside a meeting, every decision must be hosted in a **GitHub issue**; email carries the link only.
 
 - **Call for consensus.** The Chair opens a review issue stating the proposed decision and a closing time (at least 7 calendar days **[TO CONFIRM]**), and emails the link. Participants comment or object on the issue. At the close the issue is locked, the Chair responds to each comment and, if there is no sustained objection, records Consensus on the issue and in the next minutes.
 - **Electronic vote.** Used when Consensus cannot be reached, as above.
@@ -82,13 +82,13 @@ A decision taken this way has the same standing as one taken in a meeting, provi
 
 ## Reopening a decision
 
-A recorded decision stands. The Chair MAY reopen it when presented with **new information** the WG did not have at the time, such as a new contribution, an implementation finding or an external change. Restating arguments already considered is not grounds for reopening. A reopening MUST be minuted.
+A recorded decision stands. The Chair may reopen it when presented with **new information** the WG did not have at the time, such as a new contribution, an implementation finding or an external change. Restating arguments already considered is not grounds for reopening. A reopening must be minuted.
 
 ## If you think the process was not followed
 
 1. **Raise it at the time**, in the meeting or on the issue, stating what went wrong and the remedy sought (for example, "please list contribution #61 on the next agenda").
 2. **The Chair responds** in writing, on the issue or in the minutes, within a reasonable time.
-3. **Formal appeal.** If the matter is not resolved, a WG Participant MAY appeal **procedural errors only, including lack of due process**, in writing to the Steering Committee, no more than **30 days** after the alleged error. The Steering Committee resolves the appeal impartially, normally within 90 days ([Appendix A §3.2](membership-agreement.md#app-a-3-2)) **(Charter)**.
+3. **Formal appeal.** If the matter is not resolved, a WG Participant may appeal **procedural errors only, including lack of due process**, in writing to the Steering Committee, no more than **30 days** after the alleged error. The Steering Committee resolves the appeal impartially, normally within 90 days ([Appendix A §3.2](membership-agreement.md#app-a-3-2)) **(Charter)**.
 
 An appeal concerns process (notice, agenda, a fair hearing, how Consensus was assessed), not whether the technical outcome was right. A technical disagreement is addressed by a new contribution.
 

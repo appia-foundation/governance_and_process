@@ -9,13 +9,13 @@ Open with attendance and the antitrust reminder, adopt the agenda, take contribu
 
 ## Opening
 
-1. **Welcome and attendance.** Record who attends and for which Member organisation. Attendance determines who is an Active Voting Member ([Project Charter §22.1](../governance/membership-agreement.md#pc-22-1)), so the record MUST be complete.
-2. **Antitrust reminder.** Appia is a Joint Development Foundation project, and the [JDF Antitrust Policy](https://jointdevelopment.org/policies/antitrust-policy/) applies ([Project Charter §16](../governance/membership-agreement.md#pc-16)). The Chair MUST read or display a short reminder, for example (wording **[TO CONFIRM]** with the JDF and LF project team):
+1. **Welcome and attendance.** Record who attends and for which Member organisation. Attendance determines who is an Active Voting Member ([Project Charter §22.1](../governance/membership-agreement.md#pc-22-1)), so the record must be complete.
+2. **Antitrust reminder.** Appia is a Joint Development Foundation project, and the [JDF Antitrust Policy](https://jointdevelopment.org/policies/antitrust-policy/) applies ([Project Charter §16](../governance/membership-agreement.md#pc-16)). The Chair must read or display a short reminder, for example (wording **[TO CONFIRM]** with the JDF and LF project team):
 
    > This meeting is held under the Joint Development Foundation Antitrust Policy. Participants must not discuss prices, costs, bids, market allocation, product plans or other competitively sensitive information. Please raise any concerns with the Chair, and consult your own counsel on antitrust questions.
 
-3. **IP reminder.** Contributions are made under the Project Charter and [Working Group Charter](../governance/membership-agreement.md#working-group-charter). Anything presented in this meeting with the intent of inclusion in a deliverable may be a Contribution ([Appendix A §6.3](../governance/membership-agreement.md#app-a-6-3)). Material that is not intended as a Contribution MUST be marked as such in writing.
-4. **Recording.** If the meeting is recorded or transcribed, the Chair MUST say so at the start and state how the recording will be used.
+3. **IP reminder.** Contributions are made under the Project Charter and [Working Group Charter](../governance/membership-agreement.md#working-group-charter). Anything presented in this meeting with the intent of inclusion in a deliverable may be a Contribution ([Appendix A §6.3](../governance/membership-agreement.md#app-a-6-3)). Material that is not intended as a Contribution must be marked as such in writing.
+4. **Recording.** If the meeting is recorded or transcribed, the Chair must say so at the start and state how the recording will be used.
 5. **Adopt the agenda.** See [Setting the agenda](agenda.md).
 6. **Approve the previous minutes**, with any corrections.
 
@@ -30,10 +30,10 @@ Open with attendance and the antitrust reminder, adopt the agenda, take contribu
 
 ## Good practice for Chairs
 
-- **Be impartial.** When the Chair wants to argue for or against a proposal as a participant, they MUST say so, and SHOULD ask the Vice Chair to run that item.
+- **Be impartial.** When the Chair wants to argue for or against a proposal as a participant, they must say so, and should ask the Vice Chair to run that item.
 - **Keep to time**, but do not cut off an objection that has not been heard. Defer instead.
-- **Do not decide on unseen text.** If substantial new text appears in the meeting, the WG MAY discuss it, but the decision MUST wait until it has been circulated.
-- **Watch attendance.** If attendance is materially lower than usual and an item is contested, the meeting MUST NOT be used to push it through. Defer it, or confirm it by a [call for consensus](../governance/review-issues.md) on the issue.
+- **Do not decide on unseen text.** If substantial new text appears in the meeting, the WG may discuss it, but the decision must wait until it has been circulated.
+- **Watch attendance.** If attendance is materially lower than usual and an item is contested, the meeting must not be used to push it through. Defer it, or confirm it by a [call for consensus](../governance/review-issues.md) on the issue.
 - **Park side topics** as new issues rather than letting them take over the item.
 - **Summarise** at the end: decisions taken, actions, and the next contribution deadline.
 
@@ -46,4 +46,4 @@ Open with attendance and the antitrust reminder, adopt the agenda, take contribu
 
 ## Task forces and editors' meetings
 
-Task forces and editors' meetings follow the same basics (attendance, antitrust reminder, notes) but MUST NOT take WG decisions. Their output goes to the WG as a contribution. See [Task Force Leads](../roles/task-force-leads.md) and [Editors](../roles/editors.md#editors-meetings).
+Task forces and editors' meetings follow the same basics (attendance, antitrust reminder, notes) but must not take WG decisions. Their output goes to the WG as a contribution. See [Task Force Leads](../roles/task-force-leads.md) and [Editors](../roles/editors.md#editors-meetings).

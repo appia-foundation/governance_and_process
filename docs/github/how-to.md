@@ -5,9 +5,21 @@ title: GitHub Quick Reference
 
 ## In short
 
-Every participation task can be completed in GitHub's web interface; no local tooling is required. This page gives the exact UI paths for the operations used in Appia's process: raising an issue from a form, commenting, responding to a review or vote, proposing a change to the baseline, and reviewing a pull request, plus the operations editors and Chairs need. Participants who already use `git` and GitHub locally can use their usual workflow; the branch and approval rules in [Issues, labels and branches](workflow.md) still apply.
+Every task can be done in GitHub's web interface. Jump to the one you need:
 
-If GitHub's collaboration model is unfamiliar, GitHub's 15-minute [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) tutorial covers the same concepts (branch, commit, pull request) in a sandbox repository.
+| I want to… | Go to |
+| --- | --- |
+| Submit a contribution, comment on text or ask a question | [Raise an issue using a template](#raise-an-issue-using-a-template) |
+| Reply to a contribution | [Comment on an issue](#comment-on-an-issue) |
+| Comment or vote in a review | [Respond to a review or vote](#respond-to-a-review-or-vote) |
+| Suggest exact wording | [Propose a change to the baseline text](#propose-a-change-to-the-baseline-text) |
+| Review someone's proposed wording | [Review a pull request](#review-a-pull-request) |
+| Find what is on the next agenda | [Find things](#find-things) |
+| Maintain a specification (editors) | [For editors](#for-editors) |
+
+Every repository has **issue templates** (forms) for contributions, comments, questions, reviews and votes: **Issues → New issue**. See [Issue forms in every repository](../contributions/overview.md#issue-forms-in-every-repository).
+
+New to GitHub? GitHub's 15-minute [Hello World](https://docs.github.com/en/get-started/using-github/hello-world) covers branches, commits and pull requests, and the [Member Test Repository](member-test-repository.md) lets you practise safely.
 
 :::tip Button names change
 GitHub revises its UI periodically, so labels may differ slightly from those given here. Each section links to GitHub's own documentation for that task.

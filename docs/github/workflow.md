@@ -5,9 +5,7 @@ title: Issues, Labels and Branches
 
 ## In short
 
-An issue tracks each contribution from submission to decision through `status:` labels. Accepted changes reach the working draft by pull request into the spec branch, and the baseline by pull request into `dev`, merged by a Chair after WG approval. `main` changes only after Steering Committee Final Approval.
-
-This summarises the workflow already set up in the `core-specifications` repository. Its `CONTRIBUTING.md`, `GOVERNANCE.md` and guides have the detail.
+Each issue moves through `status:` labels from submission to decision. Agreed changes reach the working draft by pull request into the task force or specification branch, and the baseline by pull request into `dev`, merged by the Chair or Vice Chair after WG approval. `main` changes only after Steering Committee Final Approval. The diagrams are on [Working in GitHub](overview.md).
 
 ## Issue status
 
@@ -26,12 +24,7 @@ A decision label is only set after a WG decision, and the issue carries a commen
 
 ## Branches
 
-| Branch | What it holds | Who merges |
-| --- | --- | --- |
-| `spec/NN-<name>` | The **working draft** of one specification | Its editors |
-| `cross/<topic>` | A change touching several specifications | The editors involved |
-| `dev` | The **baseline**: WG-approved text only | WG Chairs, with `wg-approved` |
-| `main` | Final Deliverables only | WG Chairs, with `wg-approved` and `sc-approved` |
+See the [branch model](overview.md#branches). In short: work happens on task force or specification branches; only the Chair or Vice Chair merges into `dev` or `main`.
 
 ## From contribution to baseline
 
@@ -39,7 +32,7 @@ A decision label is only set after a WG decision, and the issue carries a commen
 2. **Decision** at the WG; issue labelled and commented.
 3. **Editors implement** the decision on the spec branch, in a pull request that says "Implements #NN" or "Closes #NN". The contributor reviews it.
 4. **Request WG approval**: when the working draft should become the new baseline, the editors open a Request WG approval issue and a pull request from the spec branch into `dev`.
-5. **WG approves**; a Chair records the date, applies `wg-approved` and merges.
+5. **WG approves** with no objections; the Chair or Vice Chair records the date, applies `wg-approved` and merges into `dev`.
 6. **Announce** the new baseline version.
 
 ## Pull requests from contributors

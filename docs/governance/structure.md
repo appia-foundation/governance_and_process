@@ -12,8 +12,8 @@ The Steering Committee governs the Project. Working Groups develop the specifica
 | Body | Function | Source |
 | --- | --- | --- |
 | **Steering Committee (SC)** | Governs the Project. Approves binding policies and procedures, Working Group Charters and changes to them. Gives Final Approval of deliverables. Hears procedural appeals from WG Participants. Approves any submission to another standards body. | [Project Charter §6](membership-agreement.md#pc-6), [§9](membership-agreement.md#pc-9); [Appendix A §3.2](membership-agreement.md#app-a-3-2), [§4.3](membership-agreement.md#app-a-4-3), [§4.5](membership-agreement.md#app-a-4-5) |
-| **Working Group (WG)** | Develops deliverables within its Scope. Approves the baseline (Draft Deliverable) and the WG Approved Deliverable. MUST have at least 2 Participants. | [Working Group Charter](membership-agreement.md#working-group-charter); [Appendix A §2](membership-agreement.md#app-a-2), [§4.1](membership-agreement.md#app-a-4-1), [§4.2](membership-agreement.md#app-a-4-2) |
-| **Task force or ad hoc group** | Set up by a WG to work on a defined question. Prepares material and recommendations, which it brings to the WG as a contribution. MUST NOT approve specification text on the WG's behalf. | Working practice **[TO CONFIRM]** |
+| **Working Group (WG)** | Develops deliverables within its Scope. Approves the baseline (Draft Deliverable) and the WG Approved Deliverable. must have at least 2 Participants. | [Working Group Charter](membership-agreement.md#working-group-charter); [Appendix A §2](membership-agreement.md#app-a-2), [§4.1](membership-agreement.md#app-a-4-1), [§4.2](membership-agreement.md#app-a-4-2) |
+| **Task force or ad hoc group** | Set up by a WG to work on a defined question. Prepares material and recommendations, which it brings to the WG as a contribution. must not approve specification text on the WG's behalf. | Working practice **[TO CONFIRM]** |
 
 ## Roles
 

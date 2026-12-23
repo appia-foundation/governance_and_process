@@ -13,7 +13,7 @@ The site uses the same Docusaurus setup and look as [Membership-Support](https:/
 | Path | Contents |
 | --- | --- |
 | `src/pages/index.js` | Home page: hero, section cards, situations, contribution lifecycle and meeting cycle |
-| `docs/getting-started.md` | Conventions (BCP 14 key words), the rules, reading path, and where the rules come from |
+| `docs/getting-started.md` | What the guide is, who it is for, the rules in brief, reading path, and where the rules come from |
 | `docs/governance/` | Governance structure, decision-making, the baseline and approval path, reviews and votes in GitHub issues, the full Membership Agreement Package |
 | `docs/roles/` | Roles and responsibilities: responsibility matrix and one page per role |
 | `docs/contributions/` | Overview, submitting, review and disposition |
@@ -49,7 +49,7 @@ GitHub Pages is only available for a private repository on a paid GitHub plan. W
 ## Conventions
 
 - British English and UK date formats (for example, 19 December 2026). Meeting times in UTC.
-- Requirement key words (MUST, SHOULD, MAY) follow BCP 14 (RFC 2119, RFC 8174) when in capitals.
+- Plain English: "must", "should" and "may" in lower case. The binding wording is in the Appia Working Group Procedures, which use the ISO verbal forms (shall, should, may, can).
 - Roles, not names: do not add the names of individual participants to these pages.
 - Clause references are to the non-executable preview of the agreement package (JDF v6.0, Appia 1.0). The executed documents control.
 - The draft banner is added by `src/theme/DocItem/Content/index.js`. Remove it there when the WG adopts the guide.

@@ -37,7 +37,7 @@ These were used to calibrate the proposals. Appia is not bound by them.
 
 | Topic | Practice elsewhere | Proposed for Appia | Applied in |
 | --- | --- | --- | --- |
-| Normative language | IETF BCP 14 (RFC 2119, RFC 8174): MUST, SHOULD, MAY have defined meanings only when in capitals | Same convention throughout this guide | [Getting started](../getting-started.md#conventions) |
+| Normative language | ISO/IEC Directives, Part 2: "shall", "should", "may" and "can" | Used in the Appia Working Group Procedures; this guide explains them in plain English | [Getting started](../getting-started.md#where-the-rules-come-from) |
 | Due process | ANSI Essential Requirements: openness, lack of dominance, balance, notification, prompt consideration of written views and objections, appeals | Mirrored in the Charter's due-process clause and the review, disposition and appeal procedures | [Decision-making](../governance/decision-making.md), [Review and disposition](../contributions/review-and-disposition.md) |
 | Documents before meetings | ISO: a meeting's final agenda and documents, especially those for decision, at least six weeks ahead | 7 calendar days, because Appia WGs meet every week or two | [The meeting cycle](../meetings/cycle.md) |
 | Contribution deadline | 3GPP: a document deadline before each meeting, so delegates can review contributions with colleagues first | Deadline for all contributions to be discussed; late items for information | [Submitting](../contributions/submitting.md#deadlines) |
@@ -45,7 +45,7 @@ These were used to calibrate the proposals. Appia is not bound by them.
 | Reopening decisions | W3C: the Chair may reopen a decision when presented with new information | Same | [Decision-making](../governance/decision-making.md#reopening-a-decision) |
 | Minutes | Linux Foundation Antitrust Policy: minutes prepared, distributed and accurate | Draft within 2 working days, approved at the next meeting | [Minutes](../meetings/minutes.md) |
 | Comment resolution | ISO commenting template: one row per comment, typed ge/te/ed, with an observation (resolution) per comment | Comment resolution table for formal reviews | [Comment resolution](../templates/comment-resolution.md) |
-| Repository-based specification work | GitHub's documented collaboration model: issues, pull requests, reviews, locked conversations | Issues as the record of authority; reviews locked at the close | [Where things live](../github/overview.md), [Reviews and votes](../governance/review-issues.md) |
+| Repository-based specification work | GitHub's documented collaboration model: issues, pull requests, reviews, locked conversations | Issues as the record of authority; reviews locked at the close | [Working in GitHub](../github/overview.md), [Reviews and votes](../governance/review-issues.md) |
 
 ## Links
 
@@ -56,7 +56,7 @@ These were used to calibrate the proposals. Appia is not bound by them.
 
 **Standards process**
 
-- [BCP 14: RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174): requirement key words
+- [ISO/IEC Directives, Part 2](https://www.iso.org/sites/directives/current/part2/index.xhtml): principles and rules for the structure and drafting of documents, including verbal forms
 - [RFC 7282: On Consensus and Humming in the IETF](https://www.rfc-editor.org/rfc/rfc7282)
 - [ANSI Essential Requirements: due process requirements for American National Standards](https://www.ansi.org/american-national-standards/ans-introduction/essential-requirements)
 - [ISO/IEC Directives, Part 1](https://www.iso.org/sites/directives/current/consolidated/index.html)

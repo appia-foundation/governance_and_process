@@ -39,6 +39,21 @@ const config = {
     ],
   ],
 
+  // Site-wide search box in the navbar (built at compile time; no external service).
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['en'],
+        indexBlog: false,
+        docsRouteBasePath: '/docs',
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -51,6 +66,7 @@ const config = {
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/templates', label: 'Templates', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
+          { type: 'search', position: 'right' },
           { href: SITE, label: 'Appia Foundation', position: 'right', target: '_blank', rel: 'noopener noreferrer' },
           { href: REPO, position: 'right', className: 'header-github-link', 'aria-label': 'GitHub repository' },
           { to: '/docs/contributions/submitting', label: 'Make a contribution', position: 'right', className: 'navbar-cta' },

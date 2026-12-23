@@ -23,9 +23,13 @@ import QuickGuide from '@site/src/components/QuickGuide';
   ]}
 />
 
+## Why it matters
+
+The agenda tells participants, and the organisations they represent, what the WG will discuss and what it will decide. The earlier it is out, the better prepared the meeting. Circulate it as early as you can, and no later than the contribution deadline; circulate each contribution as soon as it is registered, rather than waiting for the agenda.
+
 ## What goes on the agenda
 
-Every agenda MUST include these standing items, in this order:
+Every agenda must include these standing items, in this order:
 
 1. Opening, attendance and apologies
 2. Antitrust and IP reminder
@@ -38,17 +42,17 @@ Every agenda MUST include these standing items, in this order:
 9. Any other business
 10. Next meeting and contribution deadline
 
-Each contribution item MUST show: the issue number and title, the contributor, the specification and section, whether a decision is sought or the item is for discussion or information (the Chair determines this from the summary; the contributor MAY ask for it to be changed), and the time allocated.
+Each contribution item must show: the issue number and title, the contributor, the specification and section, whether a decision is sought or the item is for discussion or information (the Chair determines this from the summary; the contributor may ask for it to be changed), and the time allocated.
 
 ## Rules for the Chair
 
-- **List every on-time contribution.** The Chair MAY group, sequence or time-box items, but MUST NOT omit one. If an item cannot be reached, the agenda MUST say so and name the meeting it moves to.
-- **Prioritise transparently.** The RECOMMENDED order is: decisions that block other work; contributions to the current baseline in clause order; competing proposals together; new topics. Contributions circulated in advance MUST take precedence over material presented for the first time in the meeting.
+- **List every on-time contribution.** The Chair may group, sequence or time-box items, but must not omit one. If an item cannot be reached, the agenda must say so and name the meeting it moves to.
+- **Prioritise transparently.** The recommended order is: decisions that block other work; contributions to the current baseline in clause order; competing proposals together; new topics. Contributions circulated in advance must take precedence over material presented for the first time in the meeting.
 - **No surprises.** A new draft, structure or substantive proposal not on the draft agenda is a [late item](../contributions/submitting.md#late-contributions), for information only, unless the WG agrees otherwise at the start of the meeting.
-- **The Chair proposes, the WG adopts.** At the start of the meeting, the Chair proposes the agenda. Participants MAY ask for items to be added, moved or removed. If nobody objects, the change is made. If there is an objection, the Chair decides and the minutes MUST record it.
+- **The Chair proposes, the WG adopts.** At the start of the meeting, the Chair proposes the agenda. Participants may ask for items to be added, moved or removed. If nobody objects, the change is made. If there is an objection, the Chair decides and the minutes must record it.
 
 ## Where the agenda lives
 
 - Posted as a GitHub issue (or Discussion) in the specification repository, using the [agenda template](../templates/agenda.md), with links to each contribution issue. **[TO CONFIRM: issue or Discussions]**
 - Linked from the meeting notice and the email to the WG list.
-- The **WG agenda** view of the project board (issues labelled `status:needs-wg-decision`) shows what is awaiting a decision, and SHOULD match the agenda. See [Issues, labels and branches](../github/workflow.md#issue-status).
+- The **WG agenda** view of the project board (issues labelled `status:needs-wg-decision`) shows what is awaiting a decision, and should match the agenda. See [Issues, labels and branches](../github/workflow.md#issue-status).

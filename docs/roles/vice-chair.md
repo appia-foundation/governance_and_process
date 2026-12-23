@@ -5,35 +5,31 @@ title: WG Vice Chair
 
 ## Purpose
 
-The Vice Chair supports the WG Chair and takes the Chair's place when needed. The Charter provides for a WG Chair ([Appendix A §1](../governance/membership-agreement.md#app-a-1)) but not for a Vice Chair, so the role is working practice. **[TO CONFIRM]** that the WG designates the Vice Chair in the same way as the Chair, and records it in the minutes.
+The Vice Chair supports the WG Chair and stands in for them, with the same authority, including merging into `dev` after WG approval. The Charter provides for a Chair ([Appendix A §1](../governance/membership-agreement.md#app-a-1)) but not a Vice Chair, so the role is working practice. Appointment and term are the same as for the Chair: see [How people are appointed](index.md#how-people-are-appointed).
 
-## Responsibilities
+## When the Vice Chair acts as Chair
 
-### Deputising
+| Situation | Vice Chair… |
+| --- | --- |
+| The Chair is absent | Chairs the meeting, review or vote |
+| The Chair is acting as a contributor, or has an interest in an item | Runs that item, including judging consensus and recording the decision |
+| A change has been approved by the WG | May merge it into `dev`, as the Chair may |
 
-- Chair meetings, run reviews and call votes when the Chair is absent, or when the Chair is acting as a contributor or has an interest in an item.
-- When deputising, take on all the [WG Chair's responsibilities](wg-chair.md) for that meeting or item, including assessing Consensus and recording the decision.
+When standing in, the Vice Chair has all the [Chair's responsibilities](wg-chair.md) for that meeting or item.
 
-### Sharing the workload
+## Shared workload
 
-As agreed with the Chair, for example:
+As agreed with the Chair:
 
-- Prepare and circulate agendas, and check every on-time contribution is listed.
-- Take or check minutes, and copy decisions onto the GitHub issues.
-- Track actions and follow up with owners.
-- Monitor review issues and lock them at the closing time.
-- Review pull requests and, after WG approval, merge into `dev` with the `wg-approved` label.
-- Keep the project board's WG agenda view in step with the agenda.
-
-### Continuity
-
-- Keep up to date with open contributions, decisions and the current baseline, so the WG can continue without delay if the Chair is unavailable.
-- Act as a second point of contact for contributors and editors on process questions.
-
-## Conduct
-
-The same as for the Chair: impartial, transparent and consistent. When the Vice Chair makes a contribution, the Chair runs that item.
+| Area | Typical tasks |
+| --- | --- |
+| Agenda | Prepare and circulate it; check every on-time contribution is listed |
+| Minutes | Take or check minutes; copy decisions onto the issues |
+| Actions | Track actions and follow up with owners |
+| Reviews | Monitor review issues and lock them at the closing time |
+| Repository | Review pull requests; merge approved changes into `dev` |
+| Continuity | Stay up to date on open contributions and the current baseline; second contact for process questions |
 
 ## Limits
 
-The [Chair's limits](wg-chair.md#limits) apply. In addition, the Vice Chair MUST NOT overrule the Chair's handling of an item. A disagreement between them about process MUST be resolved openly with the WG, or referred to the Steering Committee.
+The [Chair's limits](wg-chair.md#limits) apply. The Vice Chair does not overrule the Chair's handling of an item; a disagreement on process is resolved openly with the WG or referred to the Steering Committee. When the Vice Chair makes a contribution, the Chair runs that item.

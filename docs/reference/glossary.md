@@ -11,7 +11,6 @@ Terms defined in the [Membership Agreement Package](../governance/membership-agr
 | **Agenda** | The list of items for a meeting, proposed by the Chair and adopted by the WG. | [Setting the agenda](../meetings/agenda.md) |
 | **Approval** | A decision of the WG under Appendix A §3 (Consensus, or Supermajority Vote). | [Appendix A §6.1](../governance/membership-agreement.md#app-a-6-1) |
 | **Baseline** | The version of a specification the WG has approved as the basis for further work; formally, the current Draft Deliverable. | [The baseline](../governance/baseline.md) |
-| **BCP 14 key words** | MUST, SHOULD, MAY and related words, with the meanings in RFC 2119 and RFC 8174 when in capitals. | [Conventions](../getting-started.md#conventions) |
 | **Call for consensus** | A proposed decision put to the WG in a review issue with a closing time; adopted if no sustained objection is raised. | [Decision-making](../governance/decision-making.md#decisions-outside-a-meeting) |
 | **Comment** | A concern the WG must consider. It may be addressed or, with a stated reason, not taken up. | [Decision-making](../governance/decision-making.md#consensus-first) |
 | **Comment resolution table** | A table recording each comment in a formal review and its resolution, in the ISO commenting template format. | [Comment resolution](../templates/comment-resolution.md) |

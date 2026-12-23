@@ -20,7 +20,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## Purpose
 
-Each Working Group designates a Chair ([Appendix A §1](../governance/membership-agreement.md#app-a-1)). The Chair runs the Working Group's process. They are responsible for **how** decisions are made, not for **what** the specification says: the content is decided by the WG.
+Each Working Group designates a Chair ([Appendix A §1](../governance/membership-agreement.md#app-a-1)). The Chair runs the Working Group's process. They are responsible for **how** decisions are made, not for **what** the specification says: the content is decided by the WG. The Chair normally serves a 2-year term, after which nominations reopen **[TO CONFIRM]**. See [How people are appointed](index.md#how-people-are-appointed).
 
 ## Responsibilities
 
@@ -83,7 +83,7 @@ See [Reviews and votes in GitHub issues](../governance/review-issues.md).
 
 ## Limits
 
-The Chair MUST NOT:
+The Chair must not:
 
 - Decide the content of a specification alone.
 - Overrule a sustained objection outside the WG.

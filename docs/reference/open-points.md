@@ -5,18 +5,18 @@ title: Points to Confirm
 
 ## In short
 
-These are the proposals in this guide that need a WG decision before it is adopted. They respond to the points in `core-specifications` issue #56 (Clarify governance and process for submitting, reviewing and dispositioning contributions).
+These are the proposals in this guide, marked **[TO CONFIRM]**, that need a WG decision before it is adopted, and the common process questions the guide answers.
 
-## Issue #56 points and where they are answered
+## Common questions and where they are answered
 
-| Point raised in #56 | Answer in this guide |
+| Question | Answer in this guide |
 | --- | --- |
 | How contributions are submitted, and the deadline | [Submitting](../contributions/submitting.md): GitHub issue; 7 calendar days before the meeting |
 | How contributions are prioritised and placed on the agenda, including advance versus in-meeting | [Setting the agenda](../meetings/agenda.md): every on-time contribution listed; advance contributions before in-meeting material; late items for information |
 | The basis for comment disposition, and competing drafts | [Review and disposition](../contributions/review-and-disposition.md): outcomes with reasons; competing proposals taken together |
 | Who decides the base text for the working draft, and how it is recorded | [The baseline](../governance/baseline.md): the WG decides; the Chair records the version |
 | How the agenda is set and amended | [Setting the agenda](../meetings/agenda.md): the Chair proposes; the WG adopts; changes made if nobody objects |
-| Where feedback is given (repository or email) | [Where things live](../github/overview.md) and [Reviews and votes in GitHub issues](../governance/review-issues.md): on the issue; email carries the link only; the issue is locked at the close |
+| Where feedback is given (repository or email) | [Working in GitHub](../github/overview.md) and [Reviews and votes in GitHub issues](../governance/review-issues.md): on the issue; email carries the link only; the issue is locked at the close |
 
 ## Decisions needed
 
@@ -37,7 +37,10 @@ These are the proposals in this guide that need a WG decision before it is adopt
 | 13 | Whether the SC adopts this guide as a binding procedure under [Project Charter §6.7](../governance/membership-agreement.md#pc-6-7) | [Getting started](../getting-started.md) |
 | 14 | Every review, call for consensus and vote hosted in a GitHub issue; locked at the close; Chair or lead responds to each comment. Labels `review-open`, `review-closed`, `vote`; Review and Vote issue forms | [Reviews and votes](../governance/review-issues.md) |
 | 15 | Whether electronic votes are cast as comments on the issue or through a separate ballot with the result posted on the issue | [Reviews and votes](../governance/review-issues.md#electronic-votes-in-an-issue) |
-| 16 | Whether this site is made public, or kept for members only (GitHub Pages on a private repository needs a paid GitHub plan) | |
+| 16 | Chair and Vice Chair terms of **2 years**, with open nominations at the end of each term; nominations open for at least 14 days | [How people are appointed](../roles/index.md#how-people-are-appointed) |
+| 17 | When more than one person is nominated: who runs the election, and how a winner is chosen given that electronic ballots are yes/no only ([App. A §3.3](../governance/membership-agreement.md#app-a-3-3)) | [How people are appointed](../roles/index.md#how-people-are-appointed) |
+| 18 | Meeting calendar published for at least the next quarter; in-person meetings announced 3 months ahead where possible | [The meeting cycle](../meetings/cycle.md#rhythm-of-business) |
+| 19 | Contribution issue form added to every task force repository | [Contributions overview](../contributions/overview.md#issue-forms-in-every-repository) |
 
 ## Suggested route to adoption
 

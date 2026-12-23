@@ -1,18 +1,11 @@
 /* Colour per role. Edit here to change the palette. */
 .flow {
-  --c-sc: #16a34a;
-  --c-editor: #2563eb;
-  --c-wg: #0d9488;
-  --c-chair: #7c3aed;
-  --c-contrib: #d97706;
+  --c-sc: var(--role-sc);
+  --c-editor: var(--role-editor);
+  --c-wg: var(--role-wg);
+  --c-chair: var(--role-chair);
+  --c-contrib: var(--role-contrib);
   padding: 3rem 0 1rem;
-}
-:global([data-theme='dark']) .flow {
-  --c-sc: #4ade80;
-  --c-editor: #60a5fa;
-  --c-wg: #2dd4bf;
-  --c-chair: #a78bfa;
-  --c-contrib: #fbbf24;
 }
 
 .heading { margin-bottom: 0.25rem; }
@@ -82,7 +75,7 @@
   bottom: -0.1rem;
   width: 3px;
   margin-left: -1.5px;
-  background: linear-gradient(var(--actor), var(--ifm-color-emphasis-300));
+  background: linear-gradient(var(--stage, var(--actor)), var(--ifm-color-emphasis-300));
   border-radius: 2px;
 }
 .step:last-child::before { display: none; }
@@ -92,13 +85,13 @@
   flex: 0 0 2.4rem;
   height: 2.4rem;
   border-radius: 50%;
-  background: var(--actor);
+  background: var(--stage, var(--actor));
   color: #fff;
   font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--actor) 22%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--stage, var(--actor)) 22%, transparent);
   z-index: 1;
 }
 :global([data-theme='dark']) .node { color: #0b1220; }
@@ -218,7 +211,7 @@
   width: 1.7rem;
   height: 1.7rem;
   border-radius: 50%;
-  background: var(--actor);
+  background: var(--stage, var(--actor));
   color: #fff;
   font-weight: 700;
   font-size: 0.9rem;

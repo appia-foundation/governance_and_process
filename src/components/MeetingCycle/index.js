@@ -25,9 +25,14 @@ export default function MeetingCycle({compact}) {
             a week before the meeting. Tags show whether a timing comes from the Charter or is proposed here.
           </p>
         )}
+        <div className="progress-key" aria-hidden="true">
+          <span>Notice</span>
+          <span className="progress-key__bar" />
+          <span>Minutes approved</span>
+        </div>
         <ol className={styles.timeline}>
-          {CYCLE.map((c) => (
-            <li key={c.label} className={styles.item}>
+          {CYCLE.map((c, i) => (
+            <li key={c.label} className={styles.item} style={{'--stage': `var(--stage-${Math.round(1 + (i * 8) / (CYCLE.length - 1))})`}}>
               <span className={styles.when}>{c.when}</span>
               <div className={styles.card}>
                 <div className={styles.head}>

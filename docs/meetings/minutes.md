@@ -21,7 +21,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## What the minutes record
 
-The [Linux Foundation Antitrust Policy](https://www.linuxfoundation.org/legal/antitrust-policy) asks participants to insist that minutes are prepared, distributed to all participants and accurately reflect what happened. Appia minutes MUST record:
+The [Linux Foundation Antitrust Policy](https://www.linuxfoundation.org/legal/antitrust-policy) asks participants to insist that minutes are prepared, distributed to all participants and accurately reflect what happened. Appia minutes must record:
 
 | Section | Content |
 | --- | --- |
@@ -34,11 +34,11 @@ The [Linux Foundation Antitrust Policy](https://www.linuxfoundation.org/legal/an
 | **Actions** | What, owner, due date, link to the issue |
 | **Next meeting** | Date, time and the contribution deadline |
 
-Minutes are a record of decisions and reasons, not a transcript. Discussion summaries SHOULD be short and neutral, and SHOULD attribute positions to organisations or individuals only where they ask, or where attribution explains an objection.
+Minutes are a record of decisions and reasons, not a transcript. Discussion summaries should be short and neutral, and should attribute positions to organisations or individuals only where they ask, or where attribution explains an objection.
 
 ## Decision records
 
-Each decision MUST also be recorded where people will look for it:
+Each decision must also be recorded where people will look for it:
 
 - **On the GitHub issue**: a comment from the Chair or editor, for example:
 
@@ -50,8 +50,8 @@ Each decision MUST also be recorded where people will look for it:
 
 - Posted in the specification repository (for example `meetings/YYYY-MM-DD-wg.md`) or as a comment on the meeting's agenda issue. **[TO CONFIRM]**
 - Linked from the email to the WG list.
-- Kept private, like the repository, until the Project decides otherwise. Members MUST NOT publicly disclose Project material that has not been made public without Steering Committee or WG approval ([Project Charter §14](../governance/membership-agreement.md#pc-14)).
+- Kept private, like the repository, until the Project decides otherwise. Members must not publicly disclose Project material that has not been made public without Steering Committee or WG approval ([Project Charter §14](../governance/membership-agreement.md#pc-14)).
 
 ## Corrections
 
-Any attendee MAY request a correction to draft minutes, on the issue or at the next meeting. The Chair accepts the correction or puts it to the WG, and the approved minutes MUST list the corrections made.
+Any attendee may request a correction to draft minutes, on the issue or at the next meeting. The Chair accepts the correction or puts it to the WG, and the approved minutes must list the corrections made.

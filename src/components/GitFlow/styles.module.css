@@ -1,0 +1,54 @@
+.wrap { margin: 1rem 0 2rem; }
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), 1fr);
+  gap: 0.9rem;
+  counter-reset: none;
+}
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem 0.85rem 0.85rem;
+  margin: 0;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-top: 6px solid var(--stage);
+  background: var(--ifm-background-surface-color);
+}
+/* arrow between steps on wide screens */
+.step:not(:last-child)::after {
+  content: '➜';
+  position: absolute;
+  right: -0.85rem;
+  top: 1.2rem;
+  font-size: 1rem;
+  color: var(--stage);
+  z-index: 1;
+}
+.num {
+  width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: var(--stage); color: #fff; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+:global([data-theme='dark']) .num { color: #0b1220; }
+.title { font-weight: 800; color: var(--stage); line-height: 1.25; }
+.who { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ifm-color-emphasis-700); }
+.text { font-size: 0.88rem; color: var(--ifm-color-emphasis-800); }
+.step[data-rowend='true']::after { display: none; }
+@media (max-width: 700px) {
+  .steps { grid-template-columns: 1fr; }
+  .step:not(:last-child)::after,
+  .step[data-rowend='true']:not(:last-child)::after { display: block; content: '↓'; right: auto; left: 1rem; top: auto; bottom: -1.05rem; }
+}
+
+.figure { margin: 1rem 0 2rem; }
+.svg { width: 100%; height: auto; max-width: 860px; display: block; font-family: var(--ifm-font-family-base); }
+.lane text { font-size: 13px; fill: var(--ifm-color-emphasis-700); }
+.lane .laneName { font-size: 16px; font-weight: 800; font-family: var(--ifm-font-family-monospace); }
+.note text { font-size: 13px; font-weight: 700; fill: var(--ifm-color-emphasis-800); }
+.caption { font-size: 0.9rem; color: var(--ifm-color-emphasis-700); margin-top: 0.4rem; }
